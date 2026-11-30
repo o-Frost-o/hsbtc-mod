@@ -24,3 +24,7 @@
 
 你從Charlie獲得了1 wood！ --> 你從查理(Charlie)獲得了1塊木頭！
 
+
+
+# 此模組為Vibe coding產物，可能會出現不相容情況及bug。
+
