@@ -2,7 +2,6 @@
 
 適用 **Minecraft 26.2 (Fabric)** 的 Hypixel SkyBlock 非破壞性繁體中文顯示層翻譯模組，並搭配獨立運作的 GitHub Pages 共用翻譯平台。
 
-- 作者：`o.frost.o` (`o-Frost-o`)
 - 協助翻譯：[https://o-frost-o.github.io/hsbtc-mod/](https://o-frost-o.github.io/hsbtc-mod/)
 
 最近發現我AI的額度用不完了，有一天邀請朋友玩Hypixel Skyblock被以不會英文為由回絕後靈感乍現，對阿我把它翻成中文不就行了！ :D
