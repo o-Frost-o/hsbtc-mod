@@ -20300,19 +20300,12 @@
     "[BOSS] Wither King: I hope you'll become the Heroes I could never be.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：但願你們能成為我始終當不成的英雄。",
     "[BOSS] Wither King: So long champions of this mad world!": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：再會了，這瘋狂世界的勇士們！",
     "[BOSS] Wither King: My strengths are depleting, this... this is it...": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我的力量正在消散，這……就是終點了……",
-    "[BOSS] The Watcher: Ah, we meet again. As I foresaw...": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：啊，我們又見面了。正如我所預見的那樣……",
+    "[BOSS] The Watcher: Ah, we meet again. As I foresaw...": "[BOSS] {BOSS_THE_WATCHER}：啊，我們又見面了。正如我所預見的那樣……",
     "Ah, we meet again. As I foresaw...": "啊，我們又見面了。正如我所預見的那樣……",
-    "[BOSS] The Watcher: Things look a bit different down here.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：下面看起來似乎有點不太一樣了。",
+    "[BOSS] The Watcher: Things look a bit different down here.": "[BOSS] {BOSS_THE_WATCHER}：下面看起來似乎有點不太一樣了。",
     "Things look a bit different down here.": "下面看起來似乎有點不太一樣了。",
-    "[BOSS] The Watcher: That should be enough for now.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：現在這些應該夠了。",
+    "[BOSS] The Watcher: That should be enough for now.": "[BOSS] {BOSS_THE_WATCHER}：現在這些應該夠了。",
     "That should be enough for now.": "現在這些應該夠了。",
-    "[BOSS] The Watcher: I sense many dead spirits eager to return to the living...": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：我感覺到許多亡靈正迫不及待地想重返人世……",
-    "[BOSS] The Watcher: Oh... hello?": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：喔……你們好？",
-    "[BOSS] The Watcher: You've arrived too early, I haven't even set up...": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：你們來得太早了，我都還沒布置好……",
-    "[BOSS] The Watcher: Anyway, let's fight... I guess.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：算了……那就開打吧？",
-    "[BOSS] The Watcher: Ouch... just kidding.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：哎唷……騙你們的。",
-    "[BOSS] The Watcher: My Watchful Eyes are keeping their... eyes... on you!": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：我的監視之眼……會睜大眼睛盯著你們的！",
-    "[BOSS] The Watcher: I've knocked down those pillars to go for a more... open concept.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：我拆掉了那幾根柱子，想換成……開放式格局。",
     "Congratulations, you made it through the Entrance.": "恭喜，你們成功通過入口了。",
     "I have been watching you closely...": "我一直在密切觀察你們……",
     "I sense many dead spirits eager to return to the living..": "我感覺到許多亡靈正迫不及待地想重返人世……",
@@ -20576,8 +20569,6 @@
     "[NPC] Loras: We must be prepared for whatever comes.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：無論將來發生什麼，我們都必須做好準備。",
     "[NPC] Loras: Thank you for lending an ear to my life's work.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：謝謝你願意傾聽我畢生的研究成果。",
     "[NPC] Loras: Now, I must return to my studies.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：現在，我得回去繼續研究了。",
-    "[BOSS] The Watcher: I'm starting to get tired of seeing you around here..": "[BOSS] {BOSS_THE_WATCHER}：老是看到你們在這裡晃，我都快看膩了……",
-    "[BOSS] The Watcher: Ah, we meet again. As I foresaw..": "[BOSS] {BOSS_THE_WATCHER}：啊，我們又見面了。正如我所預見的那樣……",
     "[BOSS] The Watcher: Let's see how you can handle this!": "[BOSS] {BOSS_THE_WATCHER}：看你們這回要怎麼應付！",
     "[BOSS] The Watcher: Not bad...": "[BOSS] {BOSS_THE_WATCHER}：還不賴……",
     "[BOSS] The Watcher: You have failed to prove yourself, and have paid with your lives.": "[BOSS] {BOSS_THE_WATCHER}：你們沒能證明自己的實力，為此賠上了性命。",
@@ -22224,7 +22215,7 @@
       "verbatim": true
     },
     {
-      "regex": "^\\Q[NPC] Ugo: You too \\E(?<player>[A-Za-z0-9_]{1,16})\\Q, you and your friends fought bravely, we couldn't have done it without you\\E$",
+      "regex": "^\\Q[NPC] Ugo: You too \\E(?<player>[A-Za-z0-9_]{1,16})\\Q, you and your friends fought bravely, we couldn't have done it without you\\E\\.?$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_UGO}: 還有你，${player}。你和朋友們都很勇敢。多虧有你們，我們才辦得到。",
       "verbatim": true
     },
@@ -22741,11 +22732,6 @@
       "verbatim": true
     },
     {
-      "regex": "^Checkpoint #(?<num>\\d+)$",
-      "zh_tw": "檢查點 #${num}",
-      "verbatim": true
-    },
-    {
       "regex": "^> EXTRA STATS <$",
       "zh_tw": "> 額外屬性資訊 <",
       "verbatim": true
@@ -22763,11 +22749,6 @@
     {
       "regex": "^Click to share this egg's location in chat!$",
       "zh_tw": "點擊在聊天室分享這顆彩蛋的位置！",
-      "verbatim": true
-    },
-    {
-      "regex": "^You finished this part of the parkour in (?<time>[0-9:.]+)(?: \\(personal best: (?<pb>[0-9:.]+)\\))?\\.$",
-      "zh_tw": "你完成此段跑酷耗時 ${time}！",
       "verbatim": true
     },
     {
@@ -22905,7 +22886,7 @@
       "zh_tw": "[NPC] {DIALOGUE_NPC_BARTENDER}（Bartender）：${player}，我真不知道該怎麼謝你才好。"
     },
     {
-      "regex": "^\\[NPC\\]\\ Lucius:\\ You've\\ purchased\\ (?<number>(?:[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+))\\ items\\ from\\ the\\ Dark\\ Auction\\.$",
+      "regex": "^\\[NPC\\]\\ Lucius:\\ You've\\ purchased\\ (?<number>(?:[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+))\\ items?\\ from\\ the\\ Dark\\ Auction\\.$",
       "sample_en": "[NPC] Lucius: You've purchased %number:\"2\" items from the Dark Auction.",
       "zh_tw": "[NPC] {NPC_LUCIUS}（Lucius）：你已經在{LOC_DARK_AUCTION}（Dark Auction）買了 ${number} 件道具。"
     },
@@ -22997,7 +22978,7 @@
       "zh_tw": "[NPC] {DIALOGUE_NPC_CHIEF_SCORN}（Chief Scorn）：${player}，我欠你一份人情。"
     },
     {
-      "regex": "^\\[NPC\\]\\ Captain\\ Ahone:\\ (?<player>[A-Za-z0-9_]{1,16})!\\ Perfect\\ timing$",
+      "regex": "^\\[NPC\\]\\ Captain\\ Ahone:\\ (?<player>[A-Za-z0-9_]{1,16})!\\ Perfect\\ timing\\.?$",
       "sample_en": "[NPC] Captain Ahone: %player:\"MoonCove\"! Perfect timing",
       "zh_tw": "[NPC] {DIALOGUE_NPC_CAPTAIN_AHONE}（Captain Ahone）：${player}！來得正好。"
     },
@@ -23454,36 +23435,6 @@
       "sample_en": "+8x Bacte Fragment"
     },
     {
-      "regex": "^\\[NPC\\] Beth: (?<player>[A-Za-z0-9_]{1,16}), thank you so much for telling me what you saw here\\. I'll be forever grateful\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_BETH}（Beth）：${player}，真的太感謝你願意告訴我這裡的真相了。這份恩情我一輩子都不會忘記。",
-      "sample_en": "[NPC] Beth: <player>, thank you so much for telling me what you saw here. I'll be forever grateful."
-    },
-    {
-      "regex": "^\\[NPC\\] Jake: That was a close one, thank you (?<player>[A-Za-z0-9_]{1,16}) for having my back\\. Anyway, I need to go back to my business\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_JAKE}（Jake）：好險差點穿幫……多謝你挺身替我說話，${player}。好了，我該回去繼續忙正事囉。",
-      "sample_en": "[NPC] Jake: That was a close one, thank you <player> for having my back. Anyway, I need to go back to my business."
-    },
-    {
-      "regex": "^\\[NPC\\] Beth: Jake, you've done incredible work here\\. But you don't have to do it alone anymore\\. Let me and (?<player>[A-Za-z0-9_]{1,16}) help you\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_BETH}（Beth）：{DIALOGUE_NPC_JAKE}，你在這裡的研究已經十分了不起了。但你不必再獨自苦撐——讓我跟 ${player} 一起幫你吧。",
-      "sample_en": "[NPC] Beth: Jake, you've done incredible work here. But you don't have to do it alone anymore. Let me and <player> help you."
-    },
-    {
-      "regex": "^\\[NPC\\] Jake: And you, (?<player>[A-Za-z0-9_]{1,16}), you've been instrumental in getting us to this point\\. You should have access to the Crop Analyzer\\. You've earned my trust\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_JAKE}（Jake）：至於你，${player}，若不是你一路協助，我們也走不到今天。這台「作物分析儀（Crop Analyzer）」就開放給你使用吧——你已經完全贏得我的信任了。",
-      "sample_en": "[NPC] Jake: And you, <player>, you've been instrumental in getting us to this point. You should have access to the Crop Analyzer. You've earned my trust."
-    },
-    {
-      "regex": "^\\[NPC\\] Brigette: Sorry (?<player>[A-Za-z0-9_]{1,16}), I'll go grab a chair real quick, and get someone to clean up this mess\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：抱歉了 ${player}，我去趕緊搬張椅子過來，再找人把這裡的狼藉收拾乾淨。",
-      "sample_en": "[NPC] Brigette: Sorry <username>, I'll go grab a chair real quick, and get someone to clean up this mess."
-    },
-    {
-      "regex": "^\\+ (?<coins>[0-9,]+) coins$",
-      "zh_tw": "+ ${coins} 枚金幣",
-      "sample_en": "+ # coins"
-    },
-    {
       "regex": "^PARTY! (?<player>[A-Za-z0-9_]{1,16})'s SkyBlock level color is \\[(?<levelMin>\\d+)\\] - \\[(?<levelMax>\\d+)\\] (?<color>.+)!$",
       "zh_tw": "派對同樂！${player} 的 SkyBlock 等級配色是 [${levelMin}] - [${levelMax}]「${color}」！",
       "sample_en": "PARTY! <player>'s SkyBlock level color is [<level>] - [<level>] <color>!"
@@ -23514,31 +23465,6 @@
       "sample_en": "Gemstone Powder <Amount>"
     },
     {
-      "regex": "^\\[NPC\\] Dalir: Hey, (?<player>[A-Za-z0-9_]{1,16})! Glad you came to our cult meeting!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_DALIR}（Dalir）：嘿，${player}！真高興你能來參加我們的教團聚會！",
-      "sample_en": "[NPC] Dalir: Hey, <Player>! Glad you came to our cult meeting!"
-    },
-    {
-      "regex": "^\\[NPC\\] Dalir: Hi again, (?<player>[A-Za-z0-9_]{1,16})\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_DALIR}（Dalir）：又見面了，${player}。",
-      "sample_en": "[NPC] Dalir: Hi again, <Player>."
-    },
-    {
-      "regex": "^\\[NPC\\] Dalir: ✆ Thank you so very much, (?<player>[A-Za-z0-9_]{1,16})\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_DALIR}（Dalir）：✆ 真的非常感謝你，${player}。",
-      "sample_en": "[NPC] Dalir: ✆ Thank you so very much, <Player>."
-    },
-    {
-      "regex": "^\\[NPC\\] Dalir: Ah, (?<player>[A-Za-z0-9_]{1,16})! Nice to see you at our cult meeting!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_DALIR}（Dalir）：啊，${player}！很高興在我們的教團聚會上見到你！",
-      "sample_en": "[NPC] Dalir: Ah, <Player>! Nice to see you at our cult meeting!"
-    },
-    {
-      "regex": "^\\[NPC\\] Thondin: Please don't leave, (?<player>[A-Za-z0-9_]{1,16}), I don't want to die!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_THONDIN}（Thondin）：拜託別走呀，${player}，我還不想死啊！",
-      "sample_en": "[NPC] Thondin: Please don't leave, <Player>, I don't want to die!"
-    },
-    {
       "regex": "^\\[NPC\\] Detective Amog: Courage, (?<player>[A-Za-z0-9_]{1,16})\\. I know that you are more than capable to see this through to the end\\.$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_DETECTIVE_AMOG}（Detective Amog）：振作起來，${player}。我相信你絕對有能力將這宗案件查個水落石出。",
       "sample_en": "[NPC] Detective Amog: Courage, [player]. I know that you are more than capable to see this through to the end."
@@ -23559,34 +23485,19 @@
       "sample_en": "[NPC] Detective Amog: Your instincts were indeed correct, [player]."
     },
     {
-      "regex": "^\\[NPC\\] Elizabeth: ✆ Hey, (?<player>[A-Za-z0-9_]{1,16})! I just wanted to let you know that your (?<upgrade>.+?) (?<upgradeType>Profile|Account) Upgrade has finished!$",
-      "zh_tw": "[NPC] {NPC_ELIZABETH}（Elizabeth）：✆ 嗨，${player}！特地通知你一聲，你進行的「${upgrade}」升級已經完成了喔！",
-      "sample_en": "[NPC] Elizabeth: ✆ Hey, <player>! I just wanted to let you know that your <upgrade> <Profile/Account> Upgrade has finished!"
-    },
-    {
-      "regex": "^\\[NPC\\] Elizabeth: ✆ Hey, (?<player>[A-Za-z0-9_]{1,16})! I just wanted to let you know that a new FIRE Sale has started!$",
-      "zh_tw": "[NPC] {NPC_ELIZABETH}（Elizabeth）：✆ 嗨，${player}！跟你通報一下——新一波「限時特賣（FIRE Sale）」已經開跑囉！",
-      "sample_en": "[NPC] Elizabeth: ✆ Hey, <player>! I just wanted to let you know that a new FIRE Sale has started!"
-    },
-    {
-      "regex": "^\\[NPC\\] Elizabeth: Hey (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {NPC_ELIZABETH}（Elizabeth）：嗨，${player}！",
-      "sample_en": "[NPC] Elizabeth: Hey <username>!"
-    },
-    {
       "regex": "^You have found (?<found>\\d+)/(?<total>\\d+) Souls in the Rift Dimension!$",
       "zh_tw": "你已在{LOC_THE_RIFT}（Rift Dimension）中尋獲 ${found}/${total} 個謎團之魂！",
-      "sample_en": "You have found #/52 Souls in the Rift Dimension!"
+      "sample_en": "You have found 12/52 Souls in the Rift Dimension!"
     },
     {
       "regex": "^\\[NPC\\] Fann: ✆ \\[#(?<slot>\\d+)\\] (?<trainingType>.+?) (?<pet>.+?) has concluded and is now \\[Lvl (?<level>\\d+)\\]$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_FANN}（Fann）：✆ 第 #${slot} 欄位的「${trainingType}」訓練已完成——你的「${pet}」現已升至 [Lv ${level}]！",
-      "sample_en": "[NPC] Fann: ✆ [#[Slot Number]] [Training Type] [Pet] has concluded and is now [Lvl #]"
+      "sample_en": "[NPC] Fann: ✆ [#1] Ultra Training Golden Dragon has concluded and is now [Lvl 200]"
     },
     {
       "regex": "^You have consumed (?<count>\\d+)/(?<total>\\d+) Feast Burgers\\.$",
       "zh_tw": "你已經享用了 ${count}/${total} 份盛宴漢堡（Feast Burgers）。",
-      "sample_en": "You have consumed #/5 Feast Burgers."
+      "sample_en": "You have consumed 3/5 Feast Burgers."
     },
     {
       "regex": "^\\[NPC\\] Feast Chef Ted: ✆ Yo! Just wanted to let you know that (?<crop1>.+?), (?<crop2>.+?), and (?<crop3>.+?) are now in their harvesting season!$",
@@ -23729,11 +23640,6 @@
       "sample_en": "[NPC] Ikrus: Hmmm, [#], huh? Sounds like a plan!"
     },
     {
-      "regex": "^\\[NPC\\] Juliette: You're the best, (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_JULIETTE}（Juliette）：你簡直太棒了，${player}！",
-      "sample_en": "[NPC] Juliette: You're the best, <player>!"
-    },
-    {
       "regex": "^\\[NPC\\] Kat: I'm currently taking care of your (?<pet>.+?)!$",
       "zh_tw": "[NPC] {NPC_KAT}（Kat）：你的「${pet}」目前正交給我細心照料著呢！",
       "sample_en": "[NPC] Kat: I'm currently taking care of your <pet>!"
@@ -23749,24 +23655,19 @@
       "sample_en": "[NPC] Kat: I was able to upgrade your pet <pet> to <rarity>."
     },
     {
-      "regex": "^\\[NPC\\] King (?<king>[A-Za-z]+): I see you've found yourself in my cavernous kingdom\\.$",
+      "regex": "^\\[NPC\\] King (?<king>[A-Za-z ]+): I see you've found yourself in my cavernous kingdom\\.$",
       "zh_tw": "[NPC] ${king}國王：看來你已經踏入我這座幽邃輝煌的地下王國了。",
-      "sample_en": "[NPC] King <name>: I see you've found yourself in my cavernous kingdom."
+      "sample_en": "[NPC] King Brammor: I see you've found yourself in my cavernous kingdom."
     },
     {
-      "regex": "^\\[NPC\\] King (?<king>[A-Za-z]+): All work here is rewarded, complete commissions and I will bestow you with riches!$",
+      "regex": "^\\[NPC\\] King (?<king>[A-Za-z ]+): All work here is rewarded, complete commissions and I will bestow you with riches!$",
       "zh_tw": "[NPC] ${king}國王：在這裡流下的每分汗水皆有回報——只要完成委託，本王定當賞賜你無盡財富！",
-      "sample_en": "[NPC] King <name>: All work here is rewarded, complete commissions and I will bestow you with riches!"
+      "sample_en": "[NPC] King Brammor: All work here is rewarded, complete commissions and I will bestow you with riches!"
     },
     {
-      "regex": "^\\[NPC\\] (?<speaker>[A-Za-z]+): Today the King is (?<king>[A-Za-z]+)\\.$",
+      "regex": "^\\[NPC\\] (?<speaker>[A-Za-z ]+): Today the King is (?<king>[A-Za-z ]+)\\.$",
       "zh_tw": "[NPC] ${speaker}：今天的在位國王是「${king}」喔。",
-      "sample_en": "[NPC] <name>: Today the King is <name>."
-    },
-    {
-      "regex": "^\\[NPC\\] Kutral: Today's code is (?<code>\\d+)\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_KUTRAL}（Kutral）：今天的密碼是 ${code}。",
-      "sample_en": "[NPC] Kutral: Today's code is <####>."
+      "sample_en": "[NPC] Royal Guard: Today the King is Brammor."
     },
     {
       "regex": "^Ranking you #(?<rank>[0-9,]+)$",
@@ -23934,21 +23835,6 @@
       "sample_en": "[NPC] Oringo: ✆ • <pet> Pet"
     },
     {
-      "regex": "^\\[NPC\\] Pesthunter Phillip: Howdy, (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {NPC_PESTHUNTER_PHILLIP}（Pesthunter Phillip）：安安呀，${player}！",
-      "sample_en": "[NPC] Pesthunter Phillip: Howdy, Player!"
-    },
-    {
-      "regex": "^\\[NPC\\] Phillip: Thanks for the Pest, (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_PHILLIP}（Phillip）：謝啦，${player}，這批害蟲就交給我處理吧！",
-      "sample_en": "[NPC] Phillip: Thanks for the Pest, Player!"
-    },
-    {
-      "regex": "^\\[NPC\\] Pesthunter Phillip: ✆ Howdy, (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {NPC_PESTHUNTER_PHILLIP}（Pesthunter Phillip）：✆ 安安呀，${player}！",
-      "sample_en": "[NPC] Pesthunter Phillip: ✆ Howdy, Player!"
-    },
-    {
       "regex": "^GROSS! A \\ue07f Pest has appeared in Plot - (?<plot>.+)!$",
       "zh_tw": "好噁！地塊「${plot}」出現了 1 隻  害蟲！",
       "sample_en": "GROSS! A  Pest has appeared in Plot - [name]!"
@@ -23994,29 +23880,9 @@
       "sample_en": "<player> has started a tournament!"
     },
     {
-      "regex": "^\\[NPC\\] Romero: It's you, (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_ROMERO}（Romero）：是你呀，${player}！",
-      "sample_en": "[NPC] Romero: It's you, <player>!"
-    },
-    {
-      "regex": "^\\[NPC\\] Romero: (?<player>[A-Za-z0-9_]{1,16})! You're the best person to turn the day into something memorable!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_ROMERO}（Romero）：${player}！這世上再沒有比你更擅長把今天變成難忘回憶的人了！",
-      "sample_en": "[NPC] Romero: <Player>! You're the best person to turn the day into something memorable!"
-    },
-    {
       "regex": "^\\[NPC\\] Rosetta: Hey (?<player>[A-Za-z0-9_]{1,16})!!!$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_ROSETTA}（Rosetta）：嘿，${player}！！！",
       "sample_en": "[NPC] Rosetta: Hey <player name>!!!"
-    },
-    {
-      "regex": "^\\[NPC\\] Royal Resident: (?<player>[A-Za-z0-9_]{1,16})\\? That's an awful name$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_ROYAL_RESIDENT}（Royal Resident）：「${player}」？這名字也太難聽了吧。",
-      "sample_en": "[NPC] Royal Resident: <Player Name>? That's an awful name"
-    },
-    {
-      "regex": "^\\[NPC\\] No Name: (?<count>\\d+)$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_NO_NAME}：${count}",
-      "sample_en": "[NPC] No Name: 10"
     },
     {
       "regex": "^\\[NPC\\] Ryan: A Campfire Initiate Badge I, for our latest initiate, (?<player>[A-Za-z0-9_]{1,16})!$",
@@ -24074,11 +23940,6 @@
       "sample_en": "[NPC] The Lost Adventurer: <player>, you there! Where am I?"
     },
     {
-      "regex": "^\\[NPC\\] Tia the Fairy: Welcome to the Fairy Pond, (?<player>[A-Za-z0-9_]{1,16})! I am Tia\\.$",
-      "zh_tw": "[NPC] {NPC_TIA_THE_FAIRY}（Tia the Fairy）：歡迎來到仙女池塘（Fairy Pond），${player}！我是蒂亞。",
-      "sample_en": "[NPC] Tia the Fairy: Welcome to the Fairy Pond, <player>! I am Tia."
-    },
-    {
       "regex": "^\\[NPC\\] Tornora: Currently the reigning king is (?<king>[A-Za-z]+)\\. I think\\.\\.\\.$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_TORNORA}（Tornora）：目前在位的國王應該是「${king}」……我想啦……",
       "sample_en": "[NPC] Tornora: Currently the reigning king is <king>. I think..."
@@ -24089,14 +23950,9 @@
       "sample_en": "Quickly aim at the particles on the chest <x> times in a row to unlock it."
     },
     {
-      "regex": "^\\[NPC\\] Trevor: Try coming back in (?<seconds>\\d+)s!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_TREVOR}（Trevor）：請過 ${seconds} 秒再回來找我接任務吧！",
-      "sample_en": "[NPC] Trevor: Try coming back in [#]s!"
-    },
-    {
       "regex": "^You are the #?(?<rank>[0-9,]+)(?:st|nd|rd|th)? player to obtain this item!$",
       "zh_tw": "你是全服第 ${rank} 位取得此物品的玩家！",
-      "sample_en": "You are the <number> player to obtain this item!"
+      "sample_en": "You are the 1st player to obtain this item!"
     },
     {
       "regex": "^\\[NPC\\] Ubik Von Neumann: Welcome back, (?<player>[A-Za-z0-9_]{1,16})\\. The game awaits your strategic touch\\.$",
@@ -24106,12 +23962,12 @@
     {
       "regex": "^\\[NPC\\] Ubik Von Neumann: You selected the (?<boxOrd>first|second|third) box\\.$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN_RIFT_NPC}（Ubik Von Neumann）：你選擇了 ${boxOrd} 個箱子。",
-      "sample_en": "[NPC] Ubik Von Neumann: You selected the [first/second/third] box."
+      "sample_en": "[NPC] Ubik Von Neumann: You selected the first box."
     },
     {
       "regex": "^\\[NPC\\] Ubik Von Neumann: You chose the (?<boxOrd>first|second|third) box\\. Let's open another box\\.$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN_RIFT_NPC}（Ubik Von Neumann）：你選了 ${boxOrd} 個箱子。我們來揭曉另一個箱子吧。",
-      "sample_en": "[NPC] Ubik Von Neumann: You chose the [first/second/third] box. Let's open another box."
+      "sample_en": "[NPC] Ubik Von Neumann: You chose the second box. Let's open another box."
     },
     {
       "regex": "^\\[NPC\\] Ubik Von Neumann: Hello, (?<player>[A-Za-z0-9_]{1,16})\\.$",
@@ -24332,7 +24188,7 @@
     {
       "regex": "^\\[NPC\\] Elizabeth: ✆ Hey, (?<player>[A-Za-z0-9_]{1,16})! I just wanted to let you know that your (?<upgrade>.+?) (?<scope>Profile|Account) Upgrade has finished!$",
       "zh_tw": "[NPC] {NPC_ELIZABETH}（Elizabeth）：✆ 嗨，${player}！跟你通知一聲，你的「${upgrade}」${scope}升級已經完成囉！",
-      "sample_en": "[NPC] Elizabeth: ✆ Hey, O_Frost_O! I just wanted to let you know that your Island Size Profile Upgrade has finished!",
+      "sample_en": "[NPC] Elizabeth: ✆ Hey, O_Frost_O! I just wanted to let you know that your Co-op Bank Account Upgrade has finished!",
       "capture_tokens": {
         "upgrade": "community_upgrade",
         "scope": "community_upgrade_scope"
@@ -24354,24 +24210,9 @@
       "sample_en": "O_Frost_O is now ready!"
     },
     {
-      "regex": "^Starting in (?<seconds>\\d+) seconds?\\.$",
-      "zh_tw": "將在 ${seconds} 秒後開始。",
-      "sample_en": "Starting in 1 second."
-    },
-    {
       "regex": "^☠ Defeated (?<boss>.+?) in (?<time>(?:\\d+h ?)?(?:\\d+m ?)?\\d+s)(?<record> \\(NEW RECORD!\\))?$",
       "zh_tw": "☠ 已於 ${time} 內擊敗 ${boss}${record}",
       "sample_en": "☠ Defeated The Watcher in 01m 00s (NEW RECORD!)"
-    },
-    {
-      "regex": "^This ability is on cooldown for (?<seconds>[0-9.]+)s\\.$",
-      "zh_tw": "此技能正在冷卻中，剩餘 ${seconds} 秒。",
-      "sample_en": "This ability is on cooldown for 15s."
-    },
-    {
-      "regex": "^(?<ability>.+?) is ready to use! Press DROP to activate it!$",
-      "zh_tw": "${ability} 已可使用！按下丟棄鍵（DROP）即可發動！",
-      "sample_en": "Thunderstorm is ready to use! Press DROP to activate it!"
     },
     {
       "regex": "^You have (?<count>[0-9,]+) items? stashed away!$",
@@ -24442,8 +24283,8 @@
       "sample_en": "Flight Duration: 1:44:23"
     },
     {
-      "regex": "^You placed a Trap near a Shard location! \\((?<count>\\d+)/5 traps placed\\)$",
-      "zh_tw": "你在碎片出沒點附近設置了陷阱！（已設置 ${count}/5 個陷阱）",
+      "regex": "^You placed a Trap near a Shard location! \\((?<count>\\d+)/(?<max>\\d+) traps placed\\)$",
+      "zh_tw": "你在碎片出沒點附近設置了陷阱！（已設置 ${count}/${max} 個陷阱）",
       "sample_en": "You placed a Trap near a Shard location! (2/5 traps placed)"
     },
     {
@@ -24452,18 +24293,8 @@
       "sample_en": "You have the maximum number of this block allowed on your island. (1000/1000)"
     },
     {
-      "regex": "^You have found (?<count>\\d+)/(?<total>\\d+) Souls in the Rift Dimension!$",
-      "zh_tw": "你已在虛空裂隙次元尋獲 ${count}/${total} 顆靈魂！",
-      "sample_en": "You have found 12/52 Souls in the Rift Dimension!"
-    },
-    {
-      "regex": "^You have consumed (?<count>\\d+)/5 Feast Burgers\\.$",
-      "zh_tw": "你已享用 ${count}/5 份饗宴漢堡。",
-      "sample_en": "You have consumed 3/5 Feast Burgers."
-    },
-    {
-      "regex": "^You dug out a Griffin Burrow! \\((?<count>\\d+)/4\\)$",
-      "zh_tw": "你挖出了一個獅鷲洞穴！（${count}/4）",
+      "regex": "^You dug out a Griffin Burrow! \\((?<count>\\d+)/(?<max>\\d+)\\)$",
+      "zh_tw": "你挖出了一個獅鷲洞穴！（${count}/${max}）",
       "sample_en": "You dug out a Griffin Burrow! (2/4)"
     },
     {
@@ -24515,11 +24346,6 @@
       "regex": "^Sup, (?<player>[A-Za-z0-9_]{1,16})\\? I am Geonathan Greatforge, your one stop shop for refueling and upgrading Drills\\.$",
       "zh_tw": "安安啊，${player}！我是{DIALOGUE_NPC_GEONATHAN_GREATFORGE}（Geonathan Greatforge），鑽頭補油與升級改裝找我就對了。",
       "sample_en": "Sup, O_Frost_O? I am Geonathan Greatforge, your one stop shop for refueling and upgrading Drills."
-    },
-    {
-      "regex": "^\\[NPC\\] Jotraeline Greatforge: Sup, (?<player>[A-Za-z0-9_]{1,16})\\? I am Jotraeline Greatforge, your one stop shop for refueling and upgrading Drills\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_JOTRAELINE_GREATFORGE}（Jotraeline Greatforge）：嗨，${player}！我是{DIALOGUE_NPC_JOTRAELINE_GREATFORGE}，要替鑽頭補油或升級零件找我就對了！",
-      "sample_en": "[NPC] Jotraeline Greatforge: Sup, O_Frost_O? I am Jotraeline Greatforge, your one stop shop for refueling and upgrading Drills."
     },
     {
       "regex": "^That's quite an excessive amount of carrots, but it'll do! Thanks, (?<player>[A-Za-z0-9_]{1,16})!$",
@@ -24592,14 +24418,12 @@
       "sample_en": "[NPC] Tia the Fairy: You are currently missing 42 Fairy Souls. Better get to work!"
     },
     {
-      "regex": "^\\[NPC\\] Lucius: You've purchased (?<count>[0-9,]+) items? from the Dark Auction\\.$",
-      "zh_tw": "[NPC] {NPC_LUCIUS}（Lucius）：你已在{LOC_DARK_AUCTION}（Dark Auction）購買了 ${count} 件拍品。",
-      "sample_en": "[NPC] Lucius: You've purchased 14 items from the Dark Auction."
-    },
-    {
       "regex": "^\\[NPC\\] Sirius: First up we have a (?<item>.+?), the starting bid is (?<coins>[0-9,]+) Coins!$",
       "zh_tw": "[NPC] {NPC_SIRIUS}（Sirius）：第一件拍品是 ${item}，起標價為 ${coins} 硬幣！",
-      "sample_en": "[NPC] Sirius: First up we have a Ender Artifact, the starting bid is 500,000 Coins!"
+      "sample_en": "[NPC] Sirius: First up we have a Spirit Mask, the starting bid is 500,000 Coins!",
+      "capture_types": {
+        "item": "item"
+      }
     },
     {
       "regex": "^\\[NPC\\] Sirius: Next up we have a (?<item>.+?), the starting bid is (?<coins>[0-9,]+) Coins!$",
@@ -24672,31 +24496,6 @@
       "sample_en": "[NPC] Terry: Ahoy, O_Frost_O! People always tell me they like ice cream, but ice never really tastes like anything for me!"
     },
     {
-      "regex": "^\\[NPC\\] Elle: (?<player>[A-Za-z0-9_]{1,16}) make sure monsters don't attack us on the way there\\.$",
-      "zh_tw": "[NPC] {NPC_ELLE}（Elle）：${player}，路上務必注意別讓怪物偷襲我們。",
-      "sample_en": "[NPC] Elle: O_Frost_O make sure monsters don't attack us on the way there."
-    },
-    {
-      "regex": "^\\[NPC\\] Elle: Say no more, that's a perfect job for (?<player>[A-Za-z0-9_]{1,16})\\.$",
-      "zh_tw": "[NPC] {NPC_ELLE}（Elle）：別多說了，這差事交給 ${player} 再適合不過了。",
-      "sample_en": "[NPC] Elle: Say no more, that's a perfect job for O_Frost_O."
-    },
-    {
-      "regex": "^\\[NPC\\] Ugo: You too (?<player>[A-Za-z0-9_]{1,16}), you and your friends fought bravely, we couldn't have done it without you\\.?$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_UGO}（Ugo）：你也是，${player}，你和你的夥伴們英勇奮戰，沒有你們我們絕不可能成功。",
-      "sample_en": "[NPC] Ugo: You too O_Frost_O, you and your friends fought bravely, we couldn't have done it without you"
-    },
-    {
-      "regex": "^\\[NPC\\] Ugo: See you around (?<player>[A-Za-z0-9_]{1,16})\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_UGO}（Ugo）：回頭見了，${player}。",
-      "sample_en": "[NPC] Ugo: See you around O_Frost_O."
-    },
-    {
-      "regex": "^\\[NPC\\] Bartender: Words cannot describe how thankful I am, (?<player>[A-Za-z0-9_]{1,16})\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_BARTENDER}（Bartender）：千言萬語都難以表達我的感激之情，${player}。",
-      "sample_en": "[NPC] Bartender: Words cannot describe how thankful I am, O_Frost_O."
-    },
-    {
       "regex": "^\\[NPC\\] Kat: Come back in (?<time>.+?) to pick it up!$",
       "zh_tw": "[NPC] {NPC_KAT}（Kat）：請於 ${time} 後回來領取！",
       "sample_en": "[NPC] Kat: Come back in 3 days to pick it up!"
@@ -24712,79 +24511,9 @@
       "sample_en": "[NPC] Beth: Hey, O_Frost_O, I've been thinking a lot about that lab we found... I think there's more to it than just the plushies."
     },
     {
-      "regex": "^\\[NPC\\] Jake: \\.\\.\\. BETH\\?\\? AND (?<player>[A-Za-z0-9_]{1,16}), WHAT ARE YOU GUYS DOING IN HERE\\?\\?\\?$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_JAKE}（Jake）：……{DIALOGUE_NPC_BETH}？？還有 ${player}，你們兩個在這裡幹嘛？？？",
-      "sample_en": "[NPC] Jake: ... BETH?? AND O_FROST_O, WHAT ARE YOU GUYS DOING IN HERE???"
-    },
-    {
-      "regex": "^\\[NPC\\] Bingo: Check back soon to join the (?<month>[A-Za-z]+) (?<year>\\d{4}) Bingo Event!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_BINGO}（Bingo）：請稍後再回來參加 ${year} 年 ${month} 的賓果活動！",
-      "sample_en": "[NPC] Bingo: Check back soon to join the April 2026 Bingo Event!"
-    },
-    {
-      "regex": "^\\[NPC\\] Bingo: Welcome to the (?<month>[A-Za-z]+) (?<year>\\d{4}) SkyBlock Bingo event!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_BINGO}（Bingo）：歡迎參加 ${year} 年 ${month} 的 SkyBlock 賓果活動！",
-      "sample_en": "[NPC] Bingo: Welcome to the April 2026 SkyBlock Bingo event!"
-    },
-    {
-      "regex": "^\\[NPC\\] Bingo: The (?<month>[A-Za-z]+) (?<year>\\d{4}) Bingo Event has concluded!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_BINGO}（Bingo）：${year} 年 ${month} 的賓果活動已經結束！",
-      "sample_en": "[NPC] Bingo: The April 2026 Bingo Event has concluded!"
-    },
-    {
-      "regex": "^\\[NPC\\] Odexar: Wait, that Loudmouth Bass of yours is (?<mass>[0-9,.]+) lbs\\.\\.\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_ODEXAR}（Odexar）：等等，你這條大嘴鱸魚居然重達 ${mass} 磅……",
-      "sample_en": "[NPC] Odexar: Wait, that Loudmouth Bass of yours is 42.5 lbs..."
-    },
-    {
-      "regex": "^\\[NPC\\] Dean: ✆ Oh (?<player>[A-Za-z0-9_]{1,16}) is that you again\\?$",
-      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：✆ 喔，${player}，又是你嗎？",
-      "sample_en": "[NPC] Dean: ✆ Oh O_Frost_O is that you again?"
-    },
-    {
-      "regex": "^\\[NPC\\] Dean: Oh, (?<player>[A-Za-z0-9_]{1,16}) is here! They're the one who retrieved the research!$",
-      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：喔，${player} 來了！就是這個人把研究資料找回來的！",
-      "sample_en": "[NPC] Dean: Oh, O_Frost_O is here! They're the one who retrieved the research!"
-    },
-    {
-      "regex": "^\\[NPC\\] Queen Nyx: Thank you very much, (?<player>[A-Za-z0-9_]{1,16})\\. Would you mind leaving us now, we have matters to discuss\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_QUEEN_NYX}（Queen Nyx）：非常感謝你，${player}。現在能請你先迴避一下嗎？我們有要事商議。",
-      "sample_en": "[NPC] Queen Nyx: Thank you very much, O_Frost_O. Would you mind leaving us now, we have matters to discuss."
-    },
-    {
-      "regex": "^\\[NPC\\] Dean: (?<player>[A-Za-z0-9_]{1,16}) please meet me back at the Academy, we have a lot to talk about!$",
-      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：${player}，請回學院找我，我們有很多事要談！",
-      "sample_en": "[NPC] Dean: O_Frost_O please meet me back at the Academy, we have a lot to talk about!"
-    },
-    {
       "regex": "^\\[NPC\\] Dean: Thank you very much (?<player>[A-Za-z0-9_]{1,16}), I will call you when I'm done\\.?$",
       "zh_tw": "[NPC] {NPC_DEAN}（Dean）：非常感謝你，${player}，我處理好後會再聯絡你。",
       "sample_en": "[NPC] Dean: Thank you very much O_Frost_O, I will call you when I'm done"
-    },
-    {
-      "regex": "^\\[NPC\\] Dean: Hello (?<player>[A-Za-z0-9_]{1,16})\\?$",
-      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：哈囉，${player}？",
-      "sample_en": "[NPC] Dean: Hello O_Frost_O?"
-    },
-    {
-      "regex": "^\\[NPC\\] Suus: Thank you so much (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_SUUS}（Suus）：真的非常謝謝你，${player}！",
-      "sample_en": "[NPC] Suus: Thank you so much O_Frost_O!"
-    },
-    {
-      "regex": "^\\[NPC\\] Suus: Thanks for finding his toy again, (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_SUUS}（Suus）：謝謝你再次幫他找回玩具，${player}！",
-      "sample_en": "[NPC] Suus: Thanks for finding his toy again, O_Frost_O!"
-    },
-    {
-      "regex": "^\\[NPC\\] Chief Scorn: (?<player>[A-Za-z0-9_]{1,16}) I am in your debt\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_CHIEF_SCORN}（Chief Scorn）：${player}，我欠你一個人情。",
-      "sample_en": "[NPC] Chief Scorn: O_Frost_O I am in your debt."
-    },
-    {
-      "regex": "^\\[NPC\\] Captain Ahone: (?<player>[A-Za-z0-9_]{1,16})! Perfect timing\\.?$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_CAPTAIN_AHONE}（Captain Ahone）：${player}！你來得正是時候。",
-      "sample_en": "[NPC] Captain Ahone: O_Frost_O! Perfect timing"
     },
     {
       "regex": "^\\[NPC\\] Maxwell: I've learned this power myself, (?<player>[A-Za-z0-9_]{1,16})\\.$",
@@ -24800,11 +24529,6 @@
       "regex": "^\\[NPC\\] Pesthunter Pamela: Great! I've been meaning to reforge (?<item>.+?) for a while now\\.$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_PESTHUNTER_PAMELA}（Pesthunter Pamela）：太好了！我早就想重鑄 ${item} 好一陣子了。",
       "sample_en": "[NPC] Pesthunter Pamela: Great! I've been meaning to reforge Biohazard Helmet for a while now."
-    },
-    {
-      "regex": "^\\[NPC\\] Fann: ✆ \\[#(?<slot>\\d+)\\] (?<training>.+?) (?<pet>.+?) has concluded and is now \\[Lvl (?<level>\\d+)\\]$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_FANN}（Fann）：✆ [#${slot}] ${training} 的 ${pet} 已完成訓練，現在達到 [Lvl ${level}]！",
-      "sample_en": "[NPC] Fann: ✆ [#1] Ultra Training Golden Dragon has concluded and is now [Lvl 200]"
     },
     {
       "regex": "^\\[NPC\\] Rabbit Uncle: (?<player>[A-Za-z0-9_]{1,16})\\.\\.\\.you have to hire me\\. Please\\.$",
@@ -24853,11 +24577,6 @@
       "capture_tokens": {
         "npc": "npc"
       }
-    },
-    {
-      "regex": "^\\[NPC\\] Kysha: Hi (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_KYSHA}（Kysha）：嗨，${player}！",
-      "sample_en": "[NPC] Kysha: Hi O_Frost_O!"
     },
     {
       "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): Take this Metal Detector to scavenge the ground for lost items!$",
@@ -25202,27 +24921,12 @@
       "sample_en": "[NPC] Dulin: Hey O_Frost_O! Have you found time to explore the Glacite Tunnels yet?"
     },
     {
-      "regex": "^\\[NPC\\] King (?<king>[A-Za-z ]+): I see you've found yourself in my cavernous kingdom\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_KING} ${king}：看來你已來到我的洞窟王國。",
-      "sample_en": "[NPC] King Brammor: I see you've found yourself in my cavernous kingdom."
-    },
-    {
-      "regex": "^\\[NPC\\] King (?<king>[A-Za-z ]+): All work here is rewarded, complete commissions and I will bestow you with riches!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_KING} ${king}：在這裡，付出就有回報。完成{UI_MINING_COMMISSIONS}，我會重重賞你！",
-      "sample_en": "[NPC] King Brammor: All work here is rewarded, complete commissions and I will bestow you with riches!"
-    },
-    {
-      "regex": "^\\[NPC\\] (?<dwarf>[A-Za-z ]+): Today the King is (?<king>[A-Za-z ]+)\\.$",
-      "zh_tw": "[NPC] ${dwarf}：今天是 ${king} 當{DIALOGUE_NPC_KING}。",
-      "sample_en": "[NPC] Emissary: Today the King is Brammor."
-    },
-    {
       "regex": "^\\[NPC\\] Pablo: ✆ Are you available\\? I desperately need a (?<item>.+?) today\\.$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_PABLO}：✆ 現在有空嗎？我今天急需一朵 ${item}！",
       "capture_types": {
         "item": "item"
       },
-      "sample_en": "[NPC] Pablo: ✆ Are you available? I desperately need a Enchanted Dandelion today."
+      "sample_en": "[NPC] Pablo: ✆ Are you available? I desperately need a Dandelion today."
     },
     {
       "regex": "^\\[NPC\\] Agatha: ✆ Hey, the results for my latest contest are in! You reached the (?<bracket>.+?) bracket with (?<points>[0-9,]+) points!$",
@@ -25238,16 +24942,6 @@
       "regex": "^\\[NPC\\] Ubik Von Neumann: Your choice was (?<choice>[0-9.,]+)\\.$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你的選擇是 ${choice}。",
       "sample_en": "[NPC] Ubik Von Neumann: Your choice was 22."
-    },
-    {
-      "regex": "^\\[NPC\\] Ubik Von Neumann: You selected the (?<ord>first|second|third) box\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你選定了第 ${ord} 個盒子。",
-      "sample_en": "[NPC] Ubik Von Neumann: You selected the first box."
-    },
-    {
-      "regex": "^\\[NPC\\] Ubik Von Neumann: You chose the (?<ord>first|second|third) box\\. Let's open another box\\.$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你選擇了第 ${ord} 個盒子。我們再開另一個盒子吧。",
-      "sample_en": "[NPC] Ubik Von Neumann: You chose the second box. Let's open another box."
     },
     {
       "regex": "^\\[NPC\\] Researcher Timmy: Sadly it'll stop raining in about (?<mins>[0-9,]+) minutes? from now\\.$",
@@ -25288,31 +24982,6 @@
       "regex": "^\\[NPC\\] Hungry Hiker: Could you get me (?<count>[0-9,]+) of this food\\?$",
       "zh_tw": "[NPC] {DIALOGUE_NPC_HUNGRY_HIKER}：可以麻煩你幫我拿 ${count} 份這種食物嗎？",
       "sample_en": "[NPC] Hungry Hiker: Could you get me 16 of this food?"
-    },
-    {
-      "regex": "^\\[NPC\\] Simon: SkyBlock is turning (?<years>[0-9,]+) years old today!$",
-      "zh_tw": "[NPC] {DIALOGUE_NPC_SIMON}：SkyBlock 今天滿 ${years} 歲了！",
-      "sample_en": "[NPC] Simon: SkyBlock is turning 7 years old today!"
-    },
-    {
-      "regex": "^\\[NPC\\] Lone Adventurer: (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {NPC_LONE_ADVENTURER}：${player}！",
-      "sample_en": "[NPC] Lone Adventurer: O_Frost_O!"
-    },
-    {
-      "regex": "^\\[NPC\\] Lone Adventurer: Hey (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {NPC_LONE_ADVENTURER}：嗨，${player}！",
-      "sample_en": "[NPC] Lone Adventurer: Hey O_Frost_O!"
-    },
-    {
-      "regex": "^\\[NPC\\] Lone Adventurer: Hey (?<player>[A-Za-z0-9_]{1,16}), how are you doing\\?$",
-      "zh_tw": "[NPC] {NPC_LONE_ADVENTURER}：嗨，${player}，你最近過得如何？",
-      "sample_en": "[NPC] Lone Adventurer: Hey O_Frost_O, how are you doing?"
-    },
-    {
-      "regex": "^\\[NPC\\] Lone Adventurer: Greetings (?<player>[A-Za-z0-9_]{1,16})!$",
-      "zh_tw": "[NPC] {NPC_LONE_ADVENTURER}：問安，${player}！",
-      "sample_en": "[NPC] Lone Adventurer: Greetings O_Frost_O!"
     },
     {
       "regex": "^I suppose this is your very own kingdom in a sense, (?<player>[A-Za-z0-9_]{1,16})\\? Splendid\\.$",
@@ -25473,31 +25142,6 @@
       "regex": "^Visit Udium in the Hub's Wizard Tower to get them \\((?<count>[0-9,]+)\\) back!$",
       "zh_tw": "前往主城巫師塔找{DIALOGUE_NPC_UDIUM}即可領回全部（${count}）件物品！",
       "sample_en": "Visit Udium in the Hub's Wizard Tower to get them (4) back!"
-    },
-    {
-      "regex": "^You placed a Trap near a Shard location! \\((?<cur>[0-9]+)/(?<max>[0-9]+) traps placed\\)$",
-      "zh_tw": "你在碎片位置附近設置了陷阱！（已設置 ${cur}/${max} 個陷阱）",
-      "sample_en": "You placed a Trap near a Shard location! (2/5 traps placed)"
-    },
-    {
-      "regex": "^You have the maximum number of this block allowed on your island\\. \\((?<cur>[0-9,]+)/(?<max>[0-9,]+)\\)$",
-      "zh_tw": "你在此島嶼上放置此種方塊已達上限。（${cur}/${max}）",
-      "sample_en": "You have the maximum number of this block allowed on your island. (1000/1000)"
-    },
-    {
-      "regex": "^You have found (?<cur>[0-9]+)/(?<max>[0-9]+) Souls in the Rift Dimension!$",
-      "zh_tw": "你已在{LOC_THE_RIFT}尋獲 ${cur}/${max} 顆靈魂！",
-      "sample_en": "You have found 12/52 Souls in the Rift Dimension!"
-    },
-    {
-      "regex": "^You have consumed (?<cur>[0-9]+)/(?<max>[0-9]+) Feast Burgers\\.$",
-      "zh_tw": "你已享用 ${cur}/${max} 份饗宴漢堡。",
-      "sample_en": "You have consumed 3/5 Feast Burgers."
-    },
-    {
-      "regex": "^You dug out a Griffin Burrow! \\((?<cur>[0-9]+)/(?<max>[0-9]+)\\)$",
-      "zh_tw": "你挖出了一個獅鷲洞穴！（${cur}/${max}）",
-      "sample_en": "You dug out a Griffin Burrow! (2/4)"
     },
     {
       "regex": "^SPLASH! Your rabbit (?<name>.+?) has been squashed!$",

@@ -35,6 +35,8 @@ public class DialogueDictionary {
             "^(?:§[0-9a-fk-orA-FK-OR])*[\\[【](?:NPC|BOSS|STATUE)[\\]】]\\s*((?:§[0-9a-fk-orA-FK-OR])*[^:：\\n]+?)([:：].*)$",
             Pattern.DOTALL);
     private static final Pattern MULTI_SPACE = Pattern.compile("\\s+");
+    private static final Pattern ELLIPSIS_SPACING = Pattern.compile("\\s*\\.{2,}\\s*");
+    private static final Pattern MULTI_DOTS = Pattern.compile("\\.{2,}");
 
     public static final String TOKEN_SETS = "capture_token_sets";
     private static final Map<String, DialogueDictionary> BUNDLED_CACHE = new ConcurrentHashMap<>();
@@ -44,6 +46,7 @@ public class DialogueDictionary {
 
     private final Map<String, String> exactDialogues = new ConcurrentHashMap<>();
     private final Map<String, String> exactLowerDialogues = new ConcurrentHashMap<>();
+    private final Map<String, String> exactEllipsisDialogues = new ConcurrentHashMap<>();
     private final Set<String> manualLowerDialogues = ConcurrentHashMap.newKeySet();
     private final List<DialogueRule> patternRules = new CopyOnWriteArrayList<>();
     private final ReviewedPatterns reviewed = new ReviewedPatterns();
@@ -79,6 +82,9 @@ public class DialogueDictionary {
         exactDialogues.put(cleanEn, zhTw);
         String lower = cleanEn.toLowerCase(Locale.ROOT);
         exactLowerDialogues.put(lower, zhTw);
+        if (lower.contains("..")) {
+            exactEllipsisDialogues.put(canonicalEllipsisKey(lower), zhTw);
+        }
         if (manual) {
             manualLowerDialogues.add(lower);
         }
@@ -120,6 +126,7 @@ public class DialogueDictionary {
     public void clear() {
         exactDialogues.clear();
         exactLowerDialogues.clear();
+        exactEllipsisDialogues.clear();
         manualLowerDialogues.clear();
         patternRules.clear();
         reviewed.clear();
@@ -143,6 +150,7 @@ public class DialogueDictionary {
         if (src == null) return;
         exactDialogues.putAll(src.exactDialogues);
         exactLowerDialogues.putAll(src.exactLowerDialogues);
+        exactEllipsisDialogues.putAll(src.exactEllipsisDialogues);
         manualLowerDialogues.addAll(src.manualLowerDialogues);
         mergePatternRules(src.patternRules);
         reviewed.mergeFrom(src.reviewed);
@@ -470,7 +478,10 @@ public class DialogueDictionary {
         if (cleanKey == null || cleanKey.isEmpty()) return null;
         String hit = exactDialogues.get(cleanKey);
         if (hit != null) return hit;
-        return exactLowerDialogues.get(cleanKey.toLowerCase(Locale.ROOT));
+        String lower = cleanKey.toLowerCase(Locale.ROOT);
+        hit = exactLowerDialogues.get(lower);
+        if (hit != null) return hit;
+        return lower.contains("..") ? exactEllipsisDialogues.get(canonicalEllipsisKey(lower)) : null;
     }
 
     private String matchReviewed(String cleanText) {
@@ -479,6 +490,13 @@ public class DialogueDictionary {
     }
 
     private String matchPattern(String cleanText) {
+        String hit = matchPatternOnce(cleanText);
+        if (hit != null || !cleanText.contains("..")) return hit;
+        String normalized = MULTI_DOTS.matcher(cleanText).replaceAll("...");
+        return normalized.equals(cleanText) ? null : matchPatternOnce(normalized);
+    }
+
+    private String matchPatternOnce(String cleanText) {
         for (DialogueRule rule : patternRules) {
             Matcher m = rule.pattern().matcher(cleanText);
             if (m.matches()) {
@@ -531,6 +549,10 @@ public class DialogueDictionary {
                     .replace('\u00A0', ' ');
         }
         return MULTI_SPACE.matcher(stripped.trim()).replaceAll(" ");
+    }
+
+    private static String canonicalEllipsisKey(String lowerCleanKey) {
+        return ELLIPSIS_SPACING.matcher(lowerCleanKey).replaceAll("...");
     }
 
     private static String stripColor(String text) {

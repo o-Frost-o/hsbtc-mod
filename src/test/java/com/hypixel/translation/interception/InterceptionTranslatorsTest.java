@@ -551,4 +551,61 @@ public class InterceptionTranslatorsTest extends BaseE2ETest {
             config.setEnableAltShiftPreview(prevAlt);
         }
     }
+
+    @Test
+    @DisplayName("Verify ellipsis resilience (.. vs ... and spacing), unified Watcher format, and deduplicated fallback patterns")
+    void testEllipsisResilienceAndDeduplicatedFallbackPatterns() {
+        com.hypixel.translation.core.TranslationCore core = com.hypixel.translation.core.TranslationCore.getInstance();
+        DialogueDictionary prod = core.getDialogueDictionary();
+
+        // 1. Watcher 2-dot vs 3-dot and ellipsis spacing variants resolve without duplicate entries
+        String foresaw3 = prod.translate("[BOSS] The Watcher: Ah, we meet again. As I foresaw...");
+        assertTrue(foresaw3.contains("守望者（The Watcher）") && !foresaw3.contains("（The Watcher）（The Watcher）"),
+                "Watcher bilingual reference should appear exactly once: " + foresaw3);
+        assertEquals(foresaw3, prod.translate("[BOSS] The Watcher: Ah, we meet again. As I foresaw.."));
+
+        assertTrue(prod.translate("[BOSS] The Watcher: Oh... hello?").contains("你們好"));
+        assertTrue(prod.translate("[BOSS] The Watcher: Oh.. hello?").contains("你們好"));
+        assertTrue(prod.translate("[BOSS] The Watcher: You've arrived too early, I haven't even set up...").contains("布置好"));
+        assertTrue(prod.translate("[BOSS] The Watcher: Anyway, let's fight... I guess.").contains("開打"));
+        assertTrue(prod.translate("[BOSS] The Watcher: Ouch... just kidding.").contains("騙你們"));
+        assertTrue(prod.translate("[BOSS] The Watcher: I sense many dead spirits eager to return to the living...").contains("亡靈"));
+        assertTrue(prod.translate("[BOSS] The Watcher: My Watchful Eyes are keeping their... eyes... on you!").contains("監視之眼"));
+        assertTrue(prod.translate("[BOSS] The Watcher: My Watchful Eyes are keeping their.. eyes.. on you!").contains("監視之眼"));
+        assertTrue(prod.translate("[BOSS] The Watcher: I've knocked down those pillars to go for a more... open concept.").contains("開放式格局"));
+        assertTrue(prod.translate("[BOSS] The Watcher: I'm starting to get tired of seeing you around here..").contains("看膩"));
+
+        // 2. Other boss ellipsis variants & exact-match precedence preserved (Goldor ... vs ....)
+        String bonzoWait = prod.translate("[BOSS] Bonzo: Wait...");
+        assertTrue(bonzoWait.contains("邦佐") && bonzoWait.contains("等等"), "Bonzo Wait... ellipsis fallback failed: " + bonzoWait);
+        String scarfTech = prod.translate("[BOSS] Scarf: His technique... is too advanced...");
+        assertTrue(scarfTech.contains("斯卡夫") && scarfTech.contains("招式"), "Scarf ellipsis fallback failed: " + scarfTech);
+        String goldor3 = prod.translate("[BOSS] Goldor: ...");
+        String goldor4 = prod.translate("[BOSS] Goldor: ....");
+        assertTrue(goldor3.contains("……") && !goldor3.contains("…………"), "Exact 3-dot Goldor must win: " + goldor3);
+        assertTrue(goldor4.contains("…………"), "Exact 4-dot Goldor must win: " + goldor4);
+
+        // 3. Dynamic pattern 2-dot ellipsis fallback & single-dot negative boundary
+        assertTrue(prod.translate("[NPC] Jake: .. BETH?? AND O_Frost_O, WHAT ARE YOU GUYS DOING IN HERE???").contains("O_Frost_O"));
+        DialogueDictionary isolated = new DialogueDictionary();
+        isolated.registerDialogue("Hello... World", "哈囉……世界");
+        assertEquals("哈囉……世界", isolated.translate("Hello.. World"));
+        assertEquals("哈囉……世界", isolated.translate("Hello...World"));
+        assertEquals("哈囉……世界", isolated.translate("Hello ... World"));
+        assertEquals("Hello. World", isolated.translate("Hello. World"), "Single period must never match ellipsis fallback");
+
+        // 4. Folded & genuine broader fallback patterns after shadow deduplication
+        assertTrue(prod.translate("[NPC] Lucius: You've purchased 1 item from the Dark Auction.").contains("1"));
+        assertTrue(prod.translate("[NPC] Lucius: You've purchased 14 items from the Dark Auction.").contains("14"));
+        assertTrue(prod.translate("[NPC] Ugo: You too O_Frost_O, you and your friends fought bravely, we couldn't have done it without you.").contains("O_Frost_O"));
+        assertTrue(prod.translate("[NPC] Ugo: You too O_Frost_O, you and your friends fought bravely, we couldn't have done it without you").contains("O_Frost_O"));
+        assertTrue(prod.translate("[NPC] Captain Ahone: O_Frost_O! Perfect timing.").contains("O_Frost_O"));
+        assertTrue(prod.translate("[NPC] Royal Guard: Today the King is Brammor.").contains("Brammor"));
+        assertTrue(prod.translate("[NPC] Sirius: First up we have a Spirit Mask, the starting bid is 500,000 Coins!").contains("500,000"));
+        assertTrue(prod.translate("[NPC] Elizabeth: ✆ Hey, O_Frost_O! I just wanted to let you know that your Co-op Bank Account Upgrade has finished!").contains("Co-op Bank"));
+        assertTrue(prod.translate("[NPC] Pablo: ✆ Are you available? I desperately need a Dandelion today.").contains("急需"));
+        assertTrue(prod.translate("You are the 1st player to obtain this item!").contains("1"));
+        assertTrue(prod.translate("You placed a Trap near a Shard location! (6/10 traps placed)").contains("6/10"));
+        assertTrue(prod.translate("You dug out a Griffin Burrow! (3/5)").contains("3/5"));
+    }
 }
