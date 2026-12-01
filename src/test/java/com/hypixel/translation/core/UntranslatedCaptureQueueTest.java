@@ -110,4 +110,25 @@ public class UntranslatedCaptureQueueTest extends BaseE2ETest {
         untranslatedQueue.clear();
         assertEquals(0, untranslatedQueue.size());
     }
+
+    @Test
+    @DisplayName("Verify CHAT priority eviction prevents hologram saturation from dropping untranslated dialogues")
+    void testChatPriorityEvictionAndUppercaseColorStrip() {
+        UntranslatedCaptureQueue smallQueue = new UntranslatedCaptureQueue(10);
+        for (int i = 0; i < 10; i++) {
+            smallQueue.capture("Hologram Entry " + i, "hologram");
+        }
+        assertEquals(10, smallQueue.size());
+
+        // Another hologram is dropped when full
+        smallQueue.capture("Hologram Overflow", "hologram");
+        assertEquals(10, smallQueue.size());
+        assertTrue(smallQueue.getRecords().values().stream().noneMatch(r -> r.cleanText().equals("Hologram Overflow")));
+
+        // High-priority CHAT dialogue evicts a low-priority hologram and stays strictly bounded
+        smallQueue.capture("§C[BOSS] The Watcher§F: §RNew unseen boss line!", ComponentCategory.CHAT);
+        assertEquals(10, smallQueue.size());
+        assertTrue(smallQueue.getRecords().values().stream()
+                .anyMatch(r -> r.cleanText().equals("[BOSS] The Watcher: New unseen boss line!") && "CHAT".equals(r.category())));
+    }
 }

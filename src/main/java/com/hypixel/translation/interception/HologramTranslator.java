@@ -1,5 +1,6 @@
 package com.hypixel.translation.interception;
 
+import com.hypixel.translation.config.ComponentCategory;
 import com.hypixel.translation.config.ModConfig;
 import com.hypixel.translation.core.DialogueDictionary;
 import com.hypixel.translation.core.ItemDictionary;
@@ -92,8 +93,9 @@ public class HologramTranslator {
                 }
             }
 
-            // Capture untranslated NPC/hologram strings if enabled
-            if (translated.equals(s) && ModConfig.getInstance().isUntranslatedCapture()) {
+            // Capture untranslated NPC/hologram strings if enabled (filtered to avoid username/counter flood)
+            if (translated.equals(s) && ModConfig.getInstance().isUntranslatedCapture()
+                    && TranslationCore.shouldCaptureUntranslated(s, ComponentCategory.ENTITY_TAGS)) {
                 if (core != null) {
                     UntranslatedCaptureQueue queue = core.getUntranslatedQueue();
                     if (queue != null) {

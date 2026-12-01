@@ -380,4 +380,68 @@ public class InterceptionTranslatorsTest extends BaseE2ETest {
         assertInstanceOf(HoverEvent.ShowText.class, traversed.getStyle().getHoverEvent());
         assertEquals("傷害", ((HoverEvent.ShowText) traversed.getStyle().getHoverEvent()).value().getString());
     }
+
+    @Test
+    @DisplayName("Verify [BOSS] prefix fallback, typographic normalization, Watcher 0.27.2 & supplemented dialogues")
+    void testBossPrefixNormalizationAndSupplementedDialogues() {
+        com.hypixel.translation.core.TranslationCore core = com.hypixel.translation.core.TranslationCore.getInstance();
+        DialogueDictionary prod = core.getDialogueDictionary();
+
+        // 1. The Watcher 0.27.2 shortened greeting + Alt preview toggle
+        String watcherRaw = "§c[BOSS] The Watcher§f: §rAh, we meet again. As I foresaw...";
+        String watcherZh = prod.translate(watcherRaw);
+        assertTrue(watcherZh.contains("守望者"), "Expected Watcher name translated: " + watcherZh);
+        assertTrue(watcherZh.contains("預見"), "Expected Watcher 0.27.2 greeting translated: " + watcherZh);
+        assertEquals(watcherRaw, ChatTranslator.translateChatMessage(Component.literal(watcherRaw), true).getString());
+
+        // 2. Typographic normalization (ASCII ' and ... match curly ’ and … in dictionary)
+        String bonzoZh = prod.translate("[BOSS] Bonzo: Gratz for making it this far, but I'm basically unbeatable.");
+        assertNotEquals("[BOSS] Bonzo: Gratz for making it this far, but I'm basically unbeatable.", bonzoZh);
+        assertTrue(bonzoZh.matches(".*[\\u4e00-\\u9fff].*"), "Bonzo ASCII apostrophe must match: " + bonzoZh);
+
+        String goldorZh = prod.translate("[BOSS] Goldor: Little ants, plotting and scheming, thinking they are invincible...");
+        assertTrue(goldorZh.matches(".*[\\u4e00-\\u9fff].*"), "Goldor ASCII ellipsis must match: " + goldorZh);
+
+        // 3. Wither King (no "The"), Livid opening + clone patterns, Maxor, Sadan, Arachne
+        assertTrue(prod.translate("[BOSS] Wither King: You... again?").contains("凋零之王"));
+        assertTrue(prod.translate("[BOSS] Livid: Welcome, you've arrived right on time. I am Livid, the Master of Shadows.").contains("暗影之主"));
+        String hockeyLivid = prod.translate("[BOSS] Hockey Livid: Impossible! How did you figure out which one I was?!");
+        assertTrue(hockeyLivid.contains("冰球蒼白") && hockeyLivid.contains("真身"), "Livid clone pattern failed: " + hockeyLivid);
+        assertTrue(prod.translate("[BOSS] Maxor: WELL! WELL! WELL! LOOK WHO'S HERE!").contains("麥克索"));
+        assertTrue(prod.translate("[BOSS] Sadan: You weren't supposed to wake up that Golem, O_Frost_O!").contains("O_Frost_O"));
+        assertTrue(prod.translate("[BOSS] Arachne: Ahhhh...A calling...").contains("阿拉克妮"));
+
+        // 4. [BOSS] prefix fallback for unknown body translates boss name and preserves capture; bare [BOSS] unchanged
+        assertEquals("[BOSS]", prod.translate("[BOSS]"));
+        assertEquals("[BOSS] UnknownBoss: Unmapped body text", prod.translate("[BOSS] UnknownBoss: Unmapped body text"));
+        String watcherPartial = prod.translate("[BOSS] The Watcher: Completely brand new unmapped watcher line.");
+        assertTrue(watcherPartial.contains("守望者") && watcherPartial.contains("Completely brand new unmapped watcher line."),
+                "Expected [BOSS] fallback to translate known boss name: " + watcherPartial);
+
+        // 5. Gameplay-log & wiki supplemented NPC / system dialogues
+        assertTrue(prod.translate("[NPC] Elizabeth: Hey O_Frost_O!").contains("O_Frost_O"));
+        assertTrue(prod.translate("[NPC] Elizabeth: Hello, welcome to the Community Center!").contains("社區中心"));
+        assertTrue(prod.translate("[NPC] Susan: Awesome! You're our 330974th volunteer!").contains("330974"));
+        assertTrue(prod.translate("[NPC] Brigette: Sorry O_Frost_O, I'll go grab a chair real quick, and get someone to clean up this mess.").contains("O_Frost_O"));
+        assertTrue(prod.translate("[NPC] Frozen Alex: Brrrrr, it's so cold around here.").contains("冰凍艾力克斯"));
+        assertTrue(prod.translate("[NPC] Gulliver: Buk bawk bakok!").contains("格列佛"));
+        assertTrue(prod.translate("[NPC] Gary: It's me. I'm Gary.").contains("蓋瑞"));
+        assertTrue(prod.translate("[NPC] Maaike: Keep an eye out, I see all sorts of treasure in these walls throughout the day.").contains("瑪艾克"));
+        assertTrue(prod.translate("[NPC] Piggy: You buy Shiny Orb from me, plop it on pig - oink!").contains("閃亮寶珠"));
+        assertTrue(prod.translate("[NPC] Salesman: If you want to support us, head over to the Hypixel Store at store.hypixel.net!").contains("store.hypixel.net"));
+        assertTrue(prod.translate("[NPC] Mort: Right-click the Orb for spells, and Left-click (or Drop) to use your Ultimate!").contains("莫特"));
+        assertTrue(prod.translate("The BLOOD DOOR has been opened!").contains("鮮血之門"));
+        assertTrue(prod.translate("O_Frost_O opened a WITHER door!").contains("凋零之門"));
+        assertTrue(prod.translate("[NPC] Scorpius: Funny how life works, huh?").contains("史考皮斯"));
+        assertTrue(prod.translate("[NPC] Angler Marvin: Come on down kid, come on down!").contains("釣客馬文"));
+        assertTrue(prod.translate("[NPC] Loras: Greetings, traveler.").contains("洛拉斯"));
+        assertTrue(prod.translate("[Absolutely]").contains("當然沒問題"));
+
+        // 6. Hologram capture noise filter prevents username/counter starvation
+        assertFalse(TranslationCore.shouldCaptureUntranslated("BxttleReaper133", ComponentCategory.ENTITY_TAGS));
+        assertFalse(TranslationCore.shouldCaptureUntranslated("131 Players", ComponentCategory.ENTITY_TAGS));
+        assertFalse(TranslationCore.shouldCaptureUntranslated("172ms", ComponentCategory.ENTITY_TAGS));
+        assertFalse(TranslationCore.shouldCaptureUntranslated("[127]", ComponentCategory.ENTITY_TAGS));
+        assertTrue(TranslationCore.shouldCaptureUntranslated("Mysterious Floating Lore", ComponentCategory.ENTITY_TAGS));
+    }
 }

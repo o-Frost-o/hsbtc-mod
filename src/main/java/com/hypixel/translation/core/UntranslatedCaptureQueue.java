@@ -16,6 +16,7 @@ import java.security.MessageDigest;
 import java.util.Collections;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.regex.Pattern;
 
 /**
  * Thread-safe bounded capture queue for collecting untranslated gameplay text.
@@ -23,6 +24,7 @@ import java.util.concurrent.ConcurrentHashMap;
  */
 public class UntranslatedCaptureQueue {
     public static final int DEFAULT_CAPACITY = 5000;
+    private static final Pattern COLOR_CODE_PATTERN = Pattern.compile("§[0-9a-fklmnorA-FKLMNOR]");
 
     private final int maxCapacity;
     private final Map<String, UntranslatedRecord> queue = new ConcurrentHashMap<>();
@@ -45,17 +47,19 @@ public class UntranslatedCaptureQueue {
             return;
         }
 
-        String clean = rawText.replaceAll("§[0-9a-fk-or]", "").trim();
+        String clean = COLOR_CODE_PATTERN.matcher(rawText).replaceAll("").trim();
         if (clean.isEmpty()) {
             return;
         }
 
+        String tag = (categoryTag != null && !categoryTag.isBlank()) ? categoryTag : "GENERAL";
         String hash = sha256(clean);
         if (queue.size() >= maxCapacity && !queue.containsKey(hash)) {
-            return; // Gracefully drop excess entries to avoid memory leaks
+            if (!"CHAT".equalsIgnoreCase(tag) || !evictLowPriorityEntry()) {
+                return; // Gracefully drop excess entries to avoid memory leaks
+            }
         }
 
-        String tag = (categoryTag != null && !categoryTag.isBlank()) ? categoryTag : "GENERAL";
         long now = System.currentTimeMillis();
 
         queue.compute(hash, (k, old) -> {
@@ -113,7 +117,7 @@ public class UntranslatedCaptureQueue {
             String rawText = o.has("rawText") ? o.get("rawText").getAsString()
                     : (o.has("cleanText") ? o.get("cleanText").getAsString() : "");
             if (rawText.isBlank()) continue;
-            String clean = rawText.replaceAll("§[0-9a-fk-or]", "").trim();
+            String clean = COLOR_CODE_PATTERN.matcher(rawText).replaceAll("").trim();
             if (clean.isEmpty()) continue;
 
             String hash = sha256(clean);
@@ -134,6 +138,19 @@ public class UntranslatedCaptureQueue {
             loaded++;
         }
         return loaded;
+    }
+
+    private boolean evictLowPriorityEntry() {
+        for (Map.Entry<String, UntranslatedRecord> entry : queue.entrySet()) {
+            UntranslatedRecord rec = entry.getValue();
+            if (rec != null && ("hologram".equalsIgnoreCase(rec.category())
+                    || "scoreboard".equalsIgnoreCase(rec.category()))) {
+                if (queue.remove(entry.getKey(), rec)) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
     private String sha256(String text) {

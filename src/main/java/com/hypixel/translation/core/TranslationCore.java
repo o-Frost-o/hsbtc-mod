@@ -210,6 +210,8 @@ public class TranslationCore {
     private static final Pattern CJK_CHAR_PATTERN = Pattern.compile("[\\u4e00-\\u9fff]");
     private static final Pattern SCOREBOARD_META_PATTERN = Pattern.compile("^\\d{2}/\\d{2}/\\d{2}(?:\\s+[mML][\\w-]+)?$");
     private static final Pattern PLAYER_CHAT_PATTERN = Pattern.compile("^(?:\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3})\\]\\s+)?[A-Za-z0-9_]{2,16}:\\s+.*");
+    private static final Pattern HOLOGRAM_SINGLE_TOKEN_PATTERN = Pattern.compile("^[A-Za-z0-9_]{3,16}$");
+    private static final Pattern HOLOGRAM_COUNTER_PATTERN = Pattern.compile("^(?:\\d[\\d,.]*\\s*(?:ms|s|Players?)|\\[\\d+\\])$", Pattern.CASE_INSENSITIVE);
 
     private final TokenDictionary tokenDictionary;
     private final ItemDictionary itemDictionary;
@@ -551,6 +553,11 @@ public class TranslationCore {
         if (SCOREBOARD_META_PATTERN.matcher(clean).matches()) return false;
         if (category == ComponentCategory.CHAT && !clean.startsWith("[NPC]") && !clean.startsWith("[BOSS]")
                 && PLAYER_CHAT_PATTERN.matcher(clean).matches()) {
+            return false;
+        }
+        if (category == ComponentCategory.ENTITY_TAGS
+                && (HOLOGRAM_SINGLE_TOKEN_PATTERN.matcher(clean).matches()
+                || HOLOGRAM_COUNTER_PATTERN.matcher(clean).matches())) {
             return false;
         }
         int letters = 0;

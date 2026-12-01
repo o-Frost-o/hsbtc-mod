@@ -32,7 +32,8 @@
       "https://hypixelskyblock.minecraft.wiki/w/Smite",
       "https://hypixelskyblock.minecraft.wiki/w/Storage/UI?oldid=426749",
       "https://hypixelskyblock.minecraft.wiki/w/Thunderbolt",
-      "https://hypixelskyblock.minecraft.wiki/w/Thunderlord"
+      "https://hypixelskyblock.minecraft.wiki/w/Thunderlord",
+      "Hypixel SkyBlock 0.27.2+ Dungeon Bosses (The Watcher, Livid, Wither King, Sadan, Maxor/Storm/Goldor/Necron), Gameplay Logs & Full Wiki Dialogue Audit (2026-12-01)"
     ]
   },
   "dialogues": {
@@ -20275,7 +20276,345 @@
     "[Vargul]: You dare return?!": "[{DIALOGUE_NPC_VARGUL}]：你竟然還敢回來？！",
     "[Vargul]: Ah, it's you again. Have you brought more Dark Candies?": "[{DIALOGUE_NPC_VARGUL}]：啊，原來是你呀。這回有沒有多帶點「黑暗糖果（Dark Candies）」來進貢？",
     "[NPC] Weird Sailor: ...": "[NPC] {DIALOGUE_NPC_WEIRD_SAILOR}：……",
-    "WOOSH!": "呼——！"
+    "WOOSH!": "呼——！",
+    "You currently have one or more Legacy Items in your inventory or sacks that are no longer used throughout the game! Exchange them in the Legacy Trades menu, accessed through /legacytrades!": "你目前的物品欄或收納袋中含有一件或多件已於遊戲中停用的舊版物品！可輸入 /legacytrades 開啟「舊版交易（Legacy Trades）」選單進行兌換！",
+    "[NPC] Centauri: Froggers tip: use /centauri": "[NPC] {DIALOGUE_NPC_CENTAURI}：呱呱小撇步——輸入 /centauri 就對了！",
+    "[NPC] Centauri: Pro tip: use /centauri": "[NPC] {DIALOGUE_NPC_CENTAURI}：高階玩家祕訣——輸入 /centauri！",
+    "[NPC] Centauri: MMMMMMMMM... (pro tip: use /centauri)": "[NPC] {DIALOGUE_NPC_CENTAURI}：唔唔唔唔唔……（高階玩家祕訣：輸入 /centauri）",
+    "[NPC] Fishing Merchant: Or, you can type /equipment to access your equipment menu.": "[NPC] {DIALOGUE_NPC_FISHING_MERCHANT}：或者，你也可以輸入 /equipment 來開啟裝備選單。",
+    "[NPC] Enid: I know that Gavin uses /scg instead of looking in his Fishing Skill menu.": "[NPC] {DIALOGUE_NPC_ENID}：我知道 {DIALOGUE_NPC_GAVIN}（Gavin）都偷用 /scg 指令，根本懶得打開{SKILL_FISHING}技能選單查看。",
+    "[NPC] Gavin: Don't tell mum this, but I just use /scg to open it.": "[NPC] {DIALOGUE_NPC_GAVIN}：別跟老媽說，其實我平常都是直接輸入 /scg 來打開的。",
+    "You placed a Trap near a Shard location! (#/5 traps placed)": "你在碎片出沒點附近設置了陷阱！(已設置 #/5 個陷阱)",
+    "[NPC] Jerry: Your SkyBlock island is part of a much larger universe... [1/2]": "[NPC] {NPC_JERRY}：你的空島只是更龐大宇宙的一小部分…… [1/2]",
+    "[NPC] Jerry: Wait, how did I get here? [2/2]": "[NPC] {NPC_JERRY}：等等，我是怎麼到這裡的？ [2/2]",
+    "You have the maximum number of this block allowed on your island. (#/1000)": "你在此島嶼上放置此種方塊已達上限。(#/1000)",
+    "[NPC] Ubik Von Neumann: You selected the [first/second/third] box.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你選定了第 [first/second/third] 個盒子。",
+    "[NPC] Ubik Von Neumann: You chose the [first/second/third] box. Let's open another box.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你選擇了第 [first/second/third] 個盒子。我們再開另一個盒子吧。",
+    "BUFF! You have gained [potion effect]! Press TAB or type /effects to view your active effects!": "增益！你獲得了 [potion effect]！按下 TAB 或輸入 /effects 查看你目前的生效效果！",
+    "☄ You placed an Arachne's Calling! (1/4)": "☄ 你放下了「阿拉克妮的呼喚（Arachne's Calling）」！(1/4)",
+    "☄ You placed an Arachne's Calling! (2/4)": "☄ 你放下了「阿拉克妮的呼喚（Arachne's Calling）」！(2/4)",
+    "☄ You placed an Arachne's Calling! (3/4)": "☄ 你放下了「阿拉克妮的呼喚（Arachne's Calling）」！(3/4)",
+    "☄ You placed an Arachne's Calling! Something is awakening! (4/4)": "☄ 你放下了「阿拉克妮的呼喚（Arachne's Calling）」！某股力量正在甦醒！(4/4)",
+    "[NPC] Don Expresso: 0/10, WOULD NOT RECOMMEND, TAKING TOO LONG": "[NPC] {DIALOGUE_NPC_DON_EXPRESSO}：0/10 負評，絕不推薦，出餐未免也等太久了！",
+    "You have found #/52 Souls in the Rift Dimension!": "你已在虛空裂隙次元尋獲 #/52 顆靈魂！",
+    "You have consumed #/5 Feast Burgers.": "你已享用 #/5 份饗宴漢堡。",
+    "You dug out a Griffin Burrow! (#/4)": "你挖出了一個獅鷲洞穴！ (#/4)",
+    "You finished the Griffin burrow chain! (4/4)": "你完成了獅鷲洞穴鏈！ (4/4)",
+    "Requires /secretentrancetothemountaintop to enter!": "需要輸入 /secretentrancetothemountaintop 才能進入！",
+    "[NPC] Weird Sailor: bai (⌐■_■)/": "[NPC] {DIALOGUE_NPC_WEIRD_SAILOR}：掰囉 (⌐■_■)/",
+    "[The /report command. Noted.]": "[/report 指令，我記下了。]",
+    "/sh fast fairy souls": "/sh 快速精靈之魂路徑",
+    "/skyblocker config fairy souls helper": "/skyblocker 設定精靈之魂助手",
+    "Can't find your SkyBlock info! Try /play skyblock!": "找不到你的 SkyBlock 資訊！試試/play SkyBlock！",
+    "This item can be reclaimed! Use /reclaim to take back what's rightfully yours!": "此物品可以領回！使用 /reclaim 取回本就屬於你的東西吧！",
+    "[BOSS] Wither King: Ohh?": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：哦？",
+    "[BOSS] Wither King: Awakening me from my slumber, what a strange choice.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：把我從沉睡中喚醒，真是奇怪的選擇。",
+    "[BOSS] Wither King: I have nothing left to fight for, I finally had peace.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我已經沒有什麼值得一戰的了。我好不容易才得到安寧。",
+    "[BOSS] Wither King: You... again?": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：又是……你們？",
+    "[BOSS] Wither King: I no longer wish to fight, but I know that will not stop you.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我已不想再戰，但我知道這阻止不了你們。",
+    "[BOSS] Wither King: We will decide it all, here, now.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：就在這裡、現在，做個了斷。",
+    "[BOSS] Wither King: My enemies are now my strongest allies!": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我的敵人如今成了我最強大的盟友！",
+    "[BOSS] Wither King: Does that mean Necron is no more? I have been a mediocre master.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：這麼說來，{BOSS_NECRON}已經不在了？我果然算不上好師父。",
+    "[BOSS] Wither King: Storm was my favorite sparring partner, you must have enjoyed fighting him!": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：{BOSS_STORM}是我最喜歡的練武對手，你們跟他交手想必也很痛快！",
+    "[BOSS] Wither King: This world isn't worth fighting for, how can you be so determined?": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：這個世界不值得奮戰，你們怎麼還能如此堅定？",
+    "[BOSS] Wither King: Mortals fighting against supreme beings, what a moving spectacle.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：凡人對抗至高存在，真是感人的景象。",
+    "[BOSS] Wither King: I enjoy your passion, if the circumstances had been different, we could have been friends.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我欣賞你們的熱情。若情況不同，我們或許能成為朋友。",
+    "[BOSS] Wither King: I have worked on this spell for centuries.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我花了幾個世紀研究這個法術。",
+    "[BOSS] Wither King: Some of you do have some talent, I can feel it, the other ones not so much.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：你們之中有些人確實有天分，我感覺得出來。至於其他人嘛，就不怎麼樣了。",
+    "[BOSS] Wither King: You are wasting your time.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：你是在浪費時間。",
+    "[BOSS] Wither King: Did you forget? I am invincible!": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：忘了嗎？我是無敵的！",
+    "[BOSS] Wither King: You don't have your sword this time!": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：這次你可沒有那把劍了！",
+    "[BOSS] Wither King: Futile.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：徒勞無功。",
+    "[BOSS] Wither King: You just made a terrible mistake!": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：你剛才犯下了大錯！",
+    "[BOSS] Wither King: I am not impressed.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我不為所動。",
+    "[BOSS] Wither King: Your skills have faded, humans.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：人類，你們的技藝已經退步了。",
+    "[BOSS] Wither King: Oh, this one hurts!": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：喔，這下真痛！",
+    "[BOSS] Wither King: My soul is disposable.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：碎了一份靈魂也無妨。",
+    "[BOSS] Wither King: I have more of those.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我還多的是。",
+    "[BOSS] Wither King: Thank you for coming all the way here.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：謝謝你們特地來到這裡。",
+    "[BOSS] Wither King: Now I will truly have peace.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：現在我終於能真正得到平靜。",
+    "[BOSS] Wither King: Let's enjoy your final moments in silence.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：讓我們在寂靜中度過你們最後的時刻。",
+    "[BOSS] Wither King: Incredible. You did what I couldn't do myself.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：不可思議。你們做到了我自己也辦不到的事。",
+    "[BOSS] Wither King: In a way I should thank you, I lost all hopes centuries ago that it would ever end.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我倒該謝謝你們。好幾百年前，我就不再奢望這一切能有個了結。",
+    "[BOSS] Wither King: I hope you'll become the Heroes I could never be.": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：但願你們能成為我始終當不成的英雄。",
+    "[BOSS] Wither King: So long champions of this mad world!": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：再會了，這瘋狂世界的勇士們！",
+    "[BOSS] Wither King: My strengths are depleting, this... this is it...": "[BOSS] {DIALOGUE_NPC_THE_WITHER_KING}：我的力量正在消散，這……就是終點了……",
+    "[BOSS] The Watcher: Ah, we meet again. As I foresaw...": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：啊，我們又見面了。正如我所預見的那樣……",
+    "Ah, we meet again. As I foresaw...": "啊，我們又見面了。正如我所預見的那樣……",
+    "[BOSS] The Watcher: Things look a bit different down here.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：下面看起來似乎有點不太一樣了。",
+    "Things look a bit different down here.": "下面看起來似乎有點不太一樣了。",
+    "[BOSS] The Watcher: That should be enough for now.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：現在這些應該夠了。",
+    "That should be enough for now.": "現在這些應該夠了。",
+    "[BOSS] The Watcher: I sense many dead spirits eager to return to the living...": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：我感覺到許多亡靈正迫不及待地想重返人世……",
+    "[BOSS] The Watcher: Oh... hello?": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：喔……你們好？",
+    "[BOSS] The Watcher: You've arrived too early, I haven't even set up...": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：你們來得太早了，我都還沒布置好……",
+    "[BOSS] The Watcher: Anyway, let's fight... I guess.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：算了……那就開打吧？",
+    "[BOSS] The Watcher: Ouch... just kidding.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：哎唷……騙你們的。",
+    "[BOSS] The Watcher: My Watchful Eyes are keeping their... eyes... on you!": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：我的監視之眼……會睜大眼睛盯著你們的！",
+    "[BOSS] The Watcher: I've knocked down those pillars to go for a more... open concept.": "[BOSS] {BOSS_THE_WATCHER}（The Watcher）：我拆掉了那幾根柱子，想換成……開放式格局。",
+    "Congratulations, you made it through the Entrance.": "恭喜，你們成功通過入口了。",
+    "I have been watching you closely...": "我一直在密切觀察你們……",
+    "I sense many dead spirits eager to return to the living..": "我感覺到許多亡靈正迫不及待地想重返人世……",
+    "I will bring some of them back. Watch this.": "我就讓其中幾個回來。看好了。",
+    "Ah, you've finally arrived.": "啊，你們總算來了。",
+    "I have been watching you closely since we last met.": "自從上次見面後，我就一直在密切觀察你們。",
+    "I don't know if you are ready for what's behind this door.": "我還不知道你們是否準備好面對這扇門後的東西。",
+    "So I will decide if you are strong enough.": "所以，就由我來判斷你們夠不夠強。",
+    "Ah, we meet again...": "啊，我們又見面了……",
+    "I have done some experiments to develop new abilities for my Skulls.": "我做了些實驗，讓我的骷髏頭獲得新能力。",
+    "Let's see how you handle this!": "就讓我看看你們怎麼應付這招！",
+    "So you made it this far... interesting.": "居然能闖到這裡……有意思。",
+    "You are much stronger than I was expecting.": "你們比我想像的強多了。",
+    "Not to worry, I recently added a very fine piece to my collection!": "不過沒關係，我最近正好新收了一件上好的藏品！",
+    "You've managed to scratch and claw your way here, eh?": "你們還真是拼了命才闖到這裡啊？",
+    "Don't even think about trying to outwit me this time!": "這回休想耍花招瞞過我！",
+    "My Watchful Eyes are keeping their...eyes...on you!": "我的監視之眼……會睜大眼睛盯著你們的！",
+    "I'm starting to get tired of seeing you around here...": "老是看到你們在這裡晃，我都快看膩了……",
+    "This time I've imbued my minions with special properties!": "這回我給手下添了點新本事！",
+    "This guy looks like a fighter.": "這傢伙看起來很會打。",
+    "Go and live again!": "去吧，重返人間！",
+    "Hmmm... this one!": "嗯……就這個！",
+    "Let's see how you can handle this.": "看你們這回要怎麼應付。",
+    "That one was weak anyway.": "反正那傢伙本來就不強。",
+    "Aw, I liked that one.": "唉，我還挺喜歡那傢伙的。",
+    "That will be enough for now.": "先召喚到這裡吧。",
+    "You have proven yourself. You may pass.": "你們證明了自己的實力。現在可以通過了。",
+    "You have failed to prove yourselves, and have paid with your lives.": "你們沒能證明自己的實力，為此賠上了性命。",
+    "[BOSS] Livid: Welcome, you've arrived right on time. I am Livid, the Master of Shadows.": "[BOSS] {BOSS_LIVID}（Livid）：歡迎，你們來得正好。我是{BOSS_LIVID}，暗影之主。",
+    "[BOSS] Livid: Welcome, you arrive right on time. I am Livid, the Master of Shadows.": "[BOSS] {BOSS_LIVID}（Livid）：歡迎，你們來得正好。我是{BOSS_LIVID}，暗影之主。",
+    "[BOSS] Livid: This Orb you see, is Thorn, or what is left of him.": "[BOSS] {BOSS_LIVID}（Livid）：你們看到的這顆寶珠，就是{BOSS_THORN}（Thorn），或者說他殘存的一切。",
+    "[BOSS] Livid: In a way, I have to thank you for getting rid of him.": "[BOSS] {BOSS_LIVID}（Livid）：從某方面來說，我還得謝謝你們幫我除掉了他。",
+    "[BOSS] Livid: I can now turn those Spirits into shadows of myself, identical to their creator.": "[BOSS] {BOSS_LIVID}（Livid）：現在我能把那些靈魂化為我自己的暗影分身，與創造者如出一轍。",
+    "[BOSS] Livid: I respect you for making it to here, but I'll be your undoing.": "[BOSS] {BOSS_LIVID}（Livid）：我佩服你們能闖到這裡，但我也將成為你們的終結。",
+    "[BOSS] Maxor: WELL! WELL! WELL! LOOK WHO'S HERE!": "[BOSS] {BOSS_MAXOR}（Maxor）：喲！喲！喲！看看是誰來了！",
+    "[BOSS] Storm: Don't boast about beating this simple-minded Wither.": "[BOSS] {BOSS_STORM}（Storm）：別因為打倒這隻頭腦簡單的凋零就洋洋得意。",
+    "[BOSS] Storm: Fool, I'd hide under something...": "[BOSS] {BOSS_STORM}（Storm）：蠢貨，我勸你最好找個地方躲起來……",
+    "[BOSS] Goldor: I will replace that gate with a stronger one!": "[BOSS] {BOSS_GOLDOR}（Goldor）：我會把那扇門換成更堅固的！",
+    "[BOSS] Goldor: ....": "[BOSS] {BOSS_GOLDOR}（Goldor）：…………",
+    "[BOSS] Necron: Let's make some space!": "[BOSS] {BOSS_NECRON}（Necron）：讓我們清出點空間吧！",
+    "[BOSS] Necron: YOUR END IS NEAR!!": "[BOSS] {BOSS_NECRON}（Necron）：你們的死期到了！！",
+    "[BOSS] Arachne: Ahhhh...A calling...": "[BOSS] {BOSS_ARACHNE}（Arachne）：啊啊啊……一聲呼喚……",
+    "[BOSS] Arachne: For me...": "[BOSS] {BOSS_ARACHNE}（Arachne）：是在呼喚我嗎……",
+    "[BOSS] Arachne: That smell...human flesh...and blood.": "[BOSS] {BOSS_ARACHNE}（Arachne）：這股氣味……人類的血肉……還有鮮血。",
+    "[BOSS] Arachne: Fresh meat, raw and juicy.": "[BOSS] {BOSS_ARACHNE}（Arachne）：新鮮的肉，生嫩多汁。",
+    "[BOSS] Arachne: A rough fight!": "[BOSS] {BOSS_ARACHNE}（Arachne）：真是場硬仗！",
+    "[BOSS] Arachne: I have to stretch my legs.": "[BOSS] {BOSS_ARACHNE}（Arachne）：我得活動一下筋骨了。",
+    "[BOSS] Arachne: Arise my children!": "[BOSS] {BOSS_ARACHNE}（Arachne）：起來吧，我的孩子們！",
+    "[BOSS] Arachne: No, this is impossible...": "[BOSS] {BOSS_ARACHNE}（Arachne）：不，這不可能……",
+    "[BOSS] Arachne: I will be back, even stronger!": "[BOSS] {BOSS_ARACHNE}（Arachne）：我會回來的，而且會變得更強！",
+    "[NPC] Mort: Right-click the Orb for spells, and Left-click (or Drop) to use your Ultimate!": "[NPC] {NPC_MORT}（Mort）：對地城寶珠按右鍵可施放法術，按左鍵（或丟棄鍵）可施放你的終極技能！",
+    "The BLOOD DOOR has been opened!": "鮮血之門（BLOOD DOOR）已經開啟！",
+    "The Core entrance is opening!": "核心入口正在開啟！",
+    "RIGHT CLICK on a WITHER door to open it. This key can only be used to open 1 door!": "右鍵點擊凋零之門（WITHER door）即可開啟。此鑰匙僅能開啟 1 扇門！",
+    "RIGHT CLICK on the BLOOD DOOR to open it. This key can only be used to open 1 door!": "右鍵點擊鮮血之門（BLOOD DOOR）即可開啟。此鑰匙僅能開啟 1 扇門！",
+    "The dungeon has already started!": "這場地下城已經開始了！",
+    "You can't change your class once the dungeon has started!": "地下城開始後無法更改職業！",
+    "A Spirit Bear has appeared!": "一隻靈魂熊（Spirit Bear）現身了！",
+    "There are no reachable enemies nearby!": "附近沒有可攻擊的敵人！",
+    "There are blocks in the way!": "前方有方塊阻擋！",
+    "This message can be disabled in the settings.": "此訊息可在設定中關閉。",
+    ">>> CLICK HERE to pick them up! <<<": ">>> 點擊此處領取！ <<<",
+    ">>> CLICK HERE to claim them! <<<": ">>> 點擊此處領取獎勵！ <<<",
+    "Click here or talk to Jerry to claim them!": "點擊此處或與{NPC_JERRY}（Jerry）交談即可領取！",
+    "One or more items didn't fit in your inventory and were added to your item stash! Click here to pick them up!": "有一件或多件物品無法放入背包，已存入物品暫存箱！點擊此處領取！",
+    "Inventory full? Don't forget to check out your Storage inside the SkyBlock Menu!": "背包滿了嗎？別忘了查看 SkyBlock 選單中的「儲物箱（Storage）」！",
+    "You don't have enough space in your inventory to pick up this item!": "你的背包空間不足，無法拾取此物品！",
+    "You have already found this Gift this year!": "你今年已經找到過這份禮物了！",
+    "Hoppity's Hunt has begun! Help Hoppity find his Chocolate Rabbit Eggs across SkyBlock each day during the Spring!": "霍皮蒂尋蛋活動開始了！在春季期間每天協助{NPC_HOPPITY}（Hoppity）在 SkyBlock 各處尋找巧克力兔蛋吧！",
+    "☃ The Snow Cannon is reloading!": "☃ 雪加農砲正在裝填中！",
+    "☃ You mounted a Snow Cannon!": "☃ 你已坐上雪加農砲！",
+    "RIGHT-CLICK to shoot. Move cursor to aim.": "按右鍵發射。移動準心瞄準。",
+    "☃ You dismounted the Snow Cannon!": "☃ 你已離開雪加農砲！",
+    "Catch a fish!": "釣起一條魚吧！",
+    "Absolutely": "當然沒問題",
+    "[Absolutely]": "[當然沒問題]",
+    "Let me think about it a bit more.": "讓我再多想想。",
+    "[Let me think about it a bit more.]": "[讓我再多想想。]",
+    "Select an option: [Absolutely] [Let me think about it a bit more.]": "請選擇一個選項：[當然沒問題] [讓我再多想想。]",
+    "[NPC] Elizabeth: Hello, welcome to the Community Center!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：你好，歡迎來到{LOC_COMMUNITY_CENTER}（Community Center）！",
+    "[NPC] Elizabeth: Here, you can purchase a variety of useful items using Gems and Bits!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：在這裡，你可以用寶石（Gems）和天幣（Bits）購買各式實用的物品！",
+    "[NPC] Elizabeth: Gems are Hypixel SkyBlock's premium currency, and can be purchased at store.hypixel.net": "[NPC] {NPC_ELIZABETH}（Elizabeth）：寶石（Gems）是 Hypixel SkyBlock 的付費貨幣，可在 store.hypixel.net 購買。",
+    "[NPC] Elizabeth: Gems are Hypixel SkyBlock's premium currency, and can be purchased at store.hypixel.net!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：寶石（Gems）是 Hypixel SkyBlock 的付費貨幣，可在 store.hypixel.net 購買！",
+    "[NPC] Elizabeth: Bits, on the other hand, can only be obtained by playing with a Booster Cookie!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：至於天幣（Bits），則只能在使用{ITEM_BOOSTER_COOKIE}（Booster Cookie）遊玩時獲得！",
+    "[NPC] Elizabeth: Take a look at my shop, I'll let you claim your first Booster Cookie for free!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：來看看我的商店吧，你的第一塊{ITEM_BOOSTER_COOKIE}（Booster Cookie）我免費送你領取！",
+    "[NPC] Elizabeth: Also, here's 75 Gems to start out!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：另外，這 75 顆寶石先送你當作起步資金！",
+    "[NPC] Frozen Alex: Brrrrr, it's so cold around here.": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：嘶——這裡真是冷得要命。",
+    "[NPC] Frozen Alex: ✆ Hmphhh, it's absolutely freezing round here!": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 呼唔……這附近簡直冷到結凍了！",
+    "[NPC] Frozen Alex: ✆ I can't feel my legs, toes, or hands!": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 我的雙腿、腳趾和雙手都凍到沒知覺了！",
+    "[NPC] Frozen Alex: ✆ Hey, could you get me something to heat me up a bit?": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 嘿，你能幫我找點東西來暖暖身子嗎？",
+    "[NPC] Frozen Alex: ✆ I'll give you my ...brr... Abiphone Contact in return.": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 作為回報，我會給你我的……嘶……阿比手機聯絡人。",
+    "[NPC] Frozen Alex: ✆ Bring me an Enchanted Lava Bucket, please.": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 請幫我帶一桶附魔岩漿桶（Enchanted Lava Bucket）來。",
+    "[NPC] Frozen Alex: ✆ If I dunk it over myself it should get rid of all the cold.": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 只要往身上一澆，應該就能把寒氣全驅散了吧。",
+    "[NPC] Frozen Alex: ✆ Brr...": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 嘶……好冷……",
+    "[NPC] Frozen Alex: ✆ Whew, that's the stuff.": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 呼，就是這個感覺！",
+    "[NPC] Frozen Alex: ✆ ...": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ ……",
+    "[NPC] Frozen Alex: ✆ Now I'm cold again.": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 現在我又冷起來了。",
+    "[NPC] Frozen Alex: ✆ You know, another dozen or so Enchanted Lava Buckets should be enough to thaw me out completely.": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 說真的，再來個一打左右的附魔岩漿桶（Enchanted Lava Bucket），應該就夠把我徹底解凍了。",
+    "[NPC] Frozen Alex: ✆ Don't worry though - I'll give that job to whoever asks for my contact next.": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 不過別擔心，這差事我就交給下一個來要我聯絡方式的人吧。",
+    "[NPC] Frozen Alex: ✆ Here's my ...brr... contact...": "[NPC] {DIALOGUE_NPC_FROZEN_ALEX}（Frozen Alex）：✆ 這是我的……嘶……聯絡方式……",
+    "[NPC] Gulliver: Buk bawk bakok!": "[NPC] {DIALOGUE_NPC_GULLIVER}（Gulliver）：咯咯咕咕咯！",
+    "[NPC] Gulliver: Coot Coot Cluck, Puk Puk Pukaaak.": "[NPC] {DIALOGUE_NPC_GULLIVER}（Gulliver）：咕咕咯咯，噗噗噗咕啊——",
+    "[NPC] Gary: It's me. I'm Gary.": "[NPC] {DIALOGUE_NPC_GARY}（Gary）：是我。我就是蓋瑞。",
+    "[NPC] Maaike: Keep an eye out, I see all sorts of treasure in these walls throughout the day.": "[NPC] {DIALOGUE_NPC_MAAIKE}（Maaike）：多留心點，我一整天都在這些冰牆裡看見各式各樣的寶藏呢。",
+    "[NPC] Maaike: I heard there are bioluminescent creatures living in this ice! It's amazing!": "[NPC] {DIALOGUE_NPC_MAAIKE}（Maaike）：我聽說這片冰層裡棲息著會發光的生物！太神奇了！",
+    "[NPC] Piggy: You buy Shiny Orb from me, plop it on pig - oink!": "[NPC] {DIALOGUE_NPC_PIGGY}（Piggy）：你跟我買閃亮寶珠（Shiny Orb），往豬身上一放——哼哼！",
+    "[NPC] Salesman: If you want to support us, head over to the Hypixel Store at store.hypixel.net!": "[NPC] {DIALOGUE_NPC_SALESMAN}（Salesman）：如果你想支持我們，請前往 Hypixel 商店 store.hypixel.net！",
+    "[NPC] Fishing Merchant: Impaling is a useful enchantment. It deals more damage to Sea Creatures.": "[NPC] {DIALOGUE_NPC_FISHING_MERCHANT}（Fishing Merchant）：穿刺（Impaling）是很實用的附魔，能對海洋生物造成更高傷害。",
+    "[NPC] Fishing Merchant: You can apply it to your own weapons using the Enchantment Table.": "[NPC] {DIALOGUE_NPC_FISHING_MERCHANT}（Fishing Merchant）：你可以透過附魔台將它附加到自己的武器上。",
+    "[NPC] Guy: Come back later, I'm too busy working for a bigger client at the moment.": "[NPC] {DIALOGUE_NPC_GUY}（Guy）：晚點再來吧，我現在忙著伺候一位大客戶呢。",
+    "[NPC] St. Jerry: ✆ You've already recieved a gift this year!": "[NPC] {DIALOGUE_NPC_ST_JERRY}（St. Jerry）：✆ 你今年已經收過一份禮物了！",
+    "[NPC] St. Jerry: ✆ You've already received a gift this year!": "[NPC] {DIALOGUE_NPC_ST_JERRY}（St. Jerry）：✆ 你今年已經收過一份禮物了！",
+    "[NPC] Stella: Enter /coop followed by the name of all the friends you want to invite!": "[NPC] {DIALOGUE_NPC_STELLA}（Stella）：輸入 /coop 並加上你想邀請的所有好友名稱即可！",
+    "[NPC] Gerald: If you're interested in Fishing, you should talk to Fisherwoman Enid first.": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：如果你對釣魚有興趣，應該先去找漁婦伊妮德（Fisherwoman Enid）聊聊。",
+    "[NPC] Gerald: Wanting to sail the Seven Seas, are you?": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：想揚帆闖蕩七海，是吧？",
+    "[NPC] Gerald: Unfortunately, those days are long behind me. The Fishing Outpost is my home now.": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：可惜那些日子早已成為過去，現在釣魚前哨站就是我的家。",
+    "[NPC] Gerald: However, a good friend of mine, Captain Baha, is looking for a new Captain for his Ship.": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：不過，我的一位好朋友{NPC_CAPTAIN_BAHA}（Captain Baha）正在替他的船找一位新船長。",
+    "[NPC] Gerald: I'll recommend you to him if you can complete my Fishing Outpost Chapters - that'll prove you're ready for the responsibility of you own Ship.": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：只要你能完成我的釣魚前哨站章節任務，我就向他推薦你——這能證明你已經準備好承擔掌舵一艘船的責任了。",
+    "[NPC] Gerald: I'll recommend you to him if you can complete my Fishing Outpost Chapters - that'll prove you're ready for the responsibility of your own Ship.": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：只要你能完成我的釣魚前哨站章節任務，我就向他推薦你——這能證明你已經準備好承擔掌舵一艘船的責任了。",
+    "[NPC] Gerald: Chapters are sets of bite-sized tasks that help you understand otherwise complex parts of the world of SkyBlock.": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：章節任務是由一連串簡短小目標組成，能幫助你一步步認識 SkyBlock 世界中較複雜的系統。",
+    "[NPC] Gerald: Hmm, looks like you've already got yer own Ship, so you won't be needing another Rusty Ship Engine!": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：嗯，看來你已經有自己的船了，所以應該不需要另一具生鏽船用引擎（Rusty Ship Engine）囉！",
+    "[NPC] Gerald: You can alread head on over to the Backwater Bayou whenever you want!": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：你隨時都可以直接前往{LOC_BACKWATER_BAYOU}（Backwater Bayou）！",
+    "[NPC] Gerald: You can already head on over to the Backwater Bayou whenever you want!": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：你隨時都可以直接前往{LOC_BACKWATER_BAYOU}（Backwater Bayou）！",
+    "[NPC] Sirius: Oh, and you can only enter if you've voted INNOCENT on the ongoing trial of Scorpius.": "[NPC] {NPC_SIRIUS}（Sirius）：喔對了，只有在進行中的{MAYOR_SCORPIUS}審判中投下「無罪（INNOCENT）」的人才能入場。",
+    "[NPC] Sirius: According to our records, you haven't voted.": "[NPC] {NPC_SIRIUS}（Sirius）：根據我們的紀錄，你還沒有投票。",
+    "[NPC] Sirius: Exercising your right to vote is extremely important - head over to the Security Hall to cast yours!": "[NPC] {NPC_SIRIUS}（Sirius）：行使投票權可是非常重要的——快去{LOC_SECURITY_HALL}（Security Hall）投下你的一票吧！",
+    "[NPC] Sirius: According to our records, you voted GUILTY...": "[NPC] {NPC_SIRIUS}（Sirius）：根據我們的紀錄，你投的是「有罪（GUILTY）」……",
+    "[NPC] Sirius: Might want to change that. Or else you're not getting in.": "[NPC] {NPC_SIRIUS}（Sirius）：建議你最好改一下票，否則別想進去。",
+    "[NPC] Sirius: However, before we begin, let's spare a moment to think of Scorpius, who has recently been unjustly imprisoned.": "[NPC] {NPC_SIRIUS}（Sirius）：不過在正式開始之前，請各位先默念一下近日蒙受冤獄的{MAYOR_SCORPIUS}（Scorpius）。",
+    "[NPC] Sirius: With that, let's get down to business.": "[NPC] {NPC_SIRIUS}（Sirius）：言歸正傳，我們開始辦正事吧。",
+    "[NPC] Diana: I bonded with a legendary creature once, they sometimes follow me.": "[NPC] {MAYOR_DIANA}（Diana）：我曾經與一隻傳說生物締結羈絆，牠有時還會跟著我呢。",
+    "[NPC] Mayor Diana: I saw Scorpius getting hauled over to the Security Hall earlier...": "[NPC] {DIALOGUE_NPC_MAYOR_DIANA}（Mayor Diana）：我剛才看到{MAYOR_SCORPIUS}（Scorpius）被押進{LOC_SECURITY_HALL}（Security Hall）了……",
+    "[NPC] Mayor Diana: I wonder what all of that was about?": "[NPC] {DIALOGUE_NPC_MAYOR_DIANA}（Mayor Diana）：真好奇這到底是怎麼一回事？",
+    "[NPC] Mayor Nancy: Hi!": "[NPC] {DIALOGUE_NPC_MAYOR_NANCY}（Mayor Nancy）：嗨！",
+    "[NPC] Mayor Nancy: Hi|": "[NPC] {DIALOGUE_NPC_MAYOR_NANCY}（Mayor Nancy）：嗨！",
+    "[NPC] Nancy: I'm just a placeholder because there is no Minister this election.": "[NPC] {DIALOGUE_NPC_NANCY}（Nancy）：我只是來代班的，因為這次選舉沒有部長。",
+    "[NPC] Nancy: I'm just a placeholder because the Special Mayor that came in second place doesn't want to be a Minister.": "[NPC] {DIALOGUE_NPC_NANCY}（Nancy）：我只是來代班的，因為拿下第二名的特別市長不想當部長。",
+    "[NPC] Minister Nancy: Scorpius was supposed to be Minister but got arrested, so now I'm here. Looks like all his shady dealings finally caught up with him...": "[NPC] {DIALOGUE_NPC_MINISTER_NANCY}（Minister Nancy）：原本應該是{MAYOR_SCORPIUS}（Scorpius）當部長的，但他被逮捕了，所以換我上陣。看來他那些見不得光的勾當總算自食惡果了……",
+    "[NPC] Scorpius: So it seems Diana is taking the lead... might a prettier penny pique your interest?": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：看來是{MAYOR_DIANA}（Diana）佔了上風……或許更豐厚的酬勞能引起你的興趣？",
+    "[NPC] Scorpius: The decision that you are making is one you'll regret for a generation.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：你現在做出的決定，將會讓你後悔一輩子。",
+    "[NPC] Scorpius: You do not understand the consequences of what you're doing to me!": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：你根本不明白這樣對我會有什麼後果！",
+    "[NPC] Scorpius: They seized the keys to the Dark Auction. Good thing I made everyone a copy.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：他們查扣了{LOC_DARK_AUCTION}（Dark Auction）的鑰匙。還好我早就幫每個人都備份了一把。",
+    "[NPC] Scorpius: They took my incentives for years without a single complaint, and now they do this to me.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：他們收了我的好處這麼多年一句怨言都沒有，現在竟然這樣對我。",
+    "[NPC] Scorpius: Funny how life works, huh?": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：人生還真是諷刺啊，對吧？",
+    "[NPC] Scorpius: They put me in here because I wouldn't sell them a Hegemony Artifact for cheap.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：他們把我關在這裡，只是因為我不肯便宜賣給他們一件霸權神器（Hegemony Artifact）。",
+    "[NPC] Scorpius: I see they have given you two choices. I can make one of them a little more... appealing.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：我看見他們給了你兩個選項。我可以讓其中一個變得更加……誘人。",
+    "[NPC] Scorpius: Sirius is working on my defence campaign. Hopefully it goes better than my election campaign did.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：{NPC_SIRIUS}（Sirius）正在幫我籌劃辯護行動，希望結果會比我的競選活動順利些。",
+    "[NPC] Scorpius: You read the list of charges? Which one is your favourite?": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：你看過起訴清單了嗎？哪一條罪名你最喜歡？",
+    "[NPC] Scorpius: Do the right thing today and I will pay you back double tomorrow - with interest.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：今天做出明智的選擇，明天我會加倍奉還——連本帶利。",
+    "[NPC] Scorpius: You want to learn more about what remains? Does the lake not tell you enough? Vote me Innocent and I am sure you and your hunter buddies will be awarded.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：你想知道還剩下什麼嗎？那座湖還不夠說明一切嗎？投我無罪，我保證你和你的獵人夥伴都會得到回報。",
+    "[NPC] Scorpius: A fancy red name. It is you and your people who are responsible for this media casualty against me.": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：好一個顯眼的紅名字。就是你和你那群人一手策劃了這場針對我的輿論風波。",
+    "[NPC] Election Official: 2 BILLION VOTES?": "[NPC] {DIALOGUE_NPC_ELECTION_OFFICIAL}（Election Official）：二十億票？！",
+    "[NPC] Election Official: We're going to need a recount...": "[NPC] {DIALOGUE_NPC_ELECTION_OFFICIAL}（Election Official）：我們得重新計票了……",
+    "[NPC] Election Official: They're not even trying to make it believable...": "[NPC] {DIALOGUE_NPC_ELECTION_OFFICIAL}（Election Official）：他們連演得像一點都懶得演了……",
+    "[NPC] Election Official: Something seems fishy...": "[NPC] {DIALOGUE_NPC_ELECTION_OFFICIAL}（Election Official）：這件事怎麼看都很有問題……",
+    "[NPC] Election Official: Our records show that some guy named \"Scopius\" has quadrillions of votes.": "[NPC] {DIALOGUE_NPC_ELECTION_OFFICIAL}（Election Official）：我們的紀錄顯示，有個叫「Scopius」的傢伙拿了好幾千兆票。",
+    "[NPC] Election Official: But I don't see anyone here with that name...": "[NPC] {DIALOGUE_NPC_ELECTION_OFFICIAL}（Election Official）：但我在這裡根本沒看到叫這個名字的人……",
+    "[NPC] Election Official: I wonder where he went.": "[NPC] {DIALOGUE_NPC_ELECTION_OFFICIAL}（Election Official）：真好奇他跑到哪裡去了。",
+    "[NPC] Scorpius' Lawyer: My client, Scorpius, has been unjustly incarcerated, and we are working on busting him out.": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：我的當事人{MAYOR_SCORPIUS}（Scorpius）遭到不公監禁，我們正全力設法救他出來。",
+    "[NPC] Scorpius' Lawyer: In the meantime, thought, an INNOCENT vote would go a long way.": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：不過在此期間，一張「無罪（INNOCENT）」選票就能幫上大忙。",
+    "[NPC] Scorpius' Lawyer: In the meantime, though, an INNOCENT vote would go a long way.": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：不過在此期間，一張「無罪（INNOCENT）」選票就能幫上大忙。",
+    "[NPC] Scorpius' Lawyer: And if those INNOCENT voters end up comprising the majority, my client is perpared to show his gratitude.": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：如果投無罪的選民最終佔了多數，我的當事人也準備好表達他的謝意。",
+    "[NPC] Scorpius' Lawyer: And if those INNOCENT voters end up comprising the majority, my client is prepared to show his gratitude.": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：如果投無罪的選民最終佔了多數，我的當事人也準備好表達他的謝意。",
+    "[NPC] Scorpius' Lawyer: Why not take a look at what's on offer?": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：何不來看看有什麼條件呢？",
+    "[NPC] Scorpius' Lawyer: Scorpius promises that, if found INNOCENT, all starting bids in the Dark Auction will be permanently reduced by 10%.": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：{MAYOR_SCORPIUS}（Scorpius）承諾，只要獲判無罪，{LOC_DARK_AUCTION}（Dark Auction）的所有起標價都將永久降低 10%。",
+    "[NPC] Scorpius' Lawyer: So be it.": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：既然如此，那就罷了。",
+    "[NPC] Scorpius' Lawyer: Let the Darker Auction die by your stubborn nature.": "[NPC] {DIALOGUE_NPC_SCORPIUS_LAWYER}（Scorpius' Lawyer）：就讓更黑暗的拍賣（Darker Auction）死在你的固執之下吧。",
+    "[NPC] Angler Marvin: Come on down kid, come on down!": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：快過來吧小子，快過來！",
+    "[NPC] Angler Marvin: Take your first step into proving yourself asa fisher capable of reaching World's End by completing my Hub Fishing Challenge!": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：完成我的主城釣魚挑戰，踏出證明自己有資格前往世界盡頭（World's End）的第一步吧！",
+    "[NPC] Angler Marvin: Take your first step into proving yourself as a fisher capable of reaching World's End by completing my Hub Fishing Challenge!": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：完成我的主城釣魚挑戰，踏出證明自己有資格前往世界盡頭（World's End）的第一步吧！",
+    "[NPC] Angler Marvin: The Hub is home to 6 different types of Sea Creatures.": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：主城水域裡棲息著 6 種不同的海洋生物。",
+    "[NPC] Angler Marvin: As part of my Challenge, I need you to catch 'em all for me!": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：作為挑戰的一部分，你得幫我把它們全數釣上來！",
+    "[NPC] Angler Marvin: If you catch the COMMON Sea Walker, I'll give you a COMMON Dolphin Pet.": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：只要你釣到普通（COMMON）級的海行者（Sea Walker），我就送你一隻普通海豚寵物（Dolphin Pet）。",
+    "[NPC] Angler Marvin: And then, for every higher-tier Sea Creature you catch after that, I'll give you something to upgrade your Dolphin Pet with.": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：之後每當你釣到更高階的海洋生物，我都會給你用來升級海豚寵物的材料。",
+    "[NPC] Angler Marvin: Catch all 6 different Hub Sea Creatures and you'll end up with a MYTHIC Dolphin Pet - not half bad eh?": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：集齊全部 6 種主城海洋生物，你就能擁有一隻神話（MYTHIC）級海豚寵物——挺不錯的吧？",
+    "[NPC] Angler Marvin: Here, take a look at what I need you to get for me!": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：來，看看我需要你幫我釣些什麼！",
+    "[NPC] Angler Marvin: Let's see how you've been progressing with my Hub Fishing Challenge!": "[NPC] {DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）：來看看你在我的主城釣魚挑戰中進展得如何了！",
+    "[NPC] Gavin: I'm currently taking part in the Hub Fishing Challenge!": "[NPC] {DIALOGUE_NPC_GAVIN}（Gavin）：我目前正在參加主城釣魚挑戰！",
+    "[NPC] Gavin: If you want to take part too, you should talk to Angler Marvin.": "[NPC] {DIALOGUE_NPC_GAVIN}（Gavin）：如果你想一起參加的話，記得去找{DIALOGUE_NPC_ANGLER_MARVIN}（Angler Marvin）聊聊。",
+    "[NPC] Gavin: Between you and me, I already made a list of all the Hub Sea Creatures.": "[NPC] {DIALOGUE_NPC_GAVIN}（Gavin）：偷偷告訴你，我早就整理好一份所有主城海洋生物的清單了。",
+    "[NPC] Gavin: Here, take a look!": "[NPC] {DIALOGUE_NPC_GAVIN}（Gavin）：來，瞧瞧看吧！",
+    "[NPC] Gavin: You can open your Sea Creature Guide through your Fishing Skill menu, or with /scg!": "[NPC] {DIALOGUE_NPC_GAVIN}（Gavin）：你可以從釣魚技能選單開啟海洋生物圖鑑，或直接輸入 /scg！",
+    "[NPC] Odger: Odger have no more wart.": "[NPC] {NPC_ODGER}（Odger）：奧傑沒疙瘩了。",
+    "[NPC] Odger: Well. Odger have wart. But not Nether Wart.": "[NPC] {NPC_ODGER}（Odger）：好吧，奧傑有疙瘩。但不是地獄疙瘩。",
+    "[NPC] Odger: You have?": "[NPC] {NPC_ODGER}（Odger）：你有嗎？",
+    "[NPC] Odger: Odger thank you.": "[NPC] {NPC_ODGER}（Odger）：奧傑謝謝你。",
+    "[NPC] Odger: Odger appreciate this.": "[NPC] {NPC_ODGER}（Odger）：奧傑很感激。",
+    "[NPC] Odger: Odger sad.": "[NPC] {NPC_ODGER}（Odger）：奧傑難過。",
+    "[NPC] Odger: Betrayal.": "[NPC] {NPC_ODGER}（Odger）：背叛。",
+    "[NPC] Odger: Such is life.": "[NPC] {NPC_ODGER}（Odger）：這就是人生啊。",
+    "[NPC] Elle: A monstruous creature was carrying the Sulphur, mountains of Sulphur!": "[NPC] {NPC_ELLE}（Elle）：一隻龐然巨獸正扛著硫磺，整座山一樣多的硫磺！",
+    "[NPC] Elle: A monstrous creature was carrying the Sulphur, mountains of Sulphur!": "[NPC] {NPC_ELLE}（Elle）：一隻龐然巨獸正扛著硫磺，整座山一樣多的硫磺！",
+    "[NPC] Royal Resident: Because everyone there only ever suffers from miner injuries!": "[NPC] {DIALOGUE_NPC_ROYAL_RESIDENT}（Royal Resident）：因為那裡的人全都只受過「礦（微）傷」啊！",
+    "[NPC] Wizardman: When we first met...": "[NPC] {DIALOGUE_NPC_WIZARDMAN}（Wizardman）：回想起我們初次相遇時……",
+    "[NPC] Kloon: Take this Visor, follow the cables and hack them back!!!": "[NPC] {DIALOGUE_NPC_KLOON}（Kloon）：拿上這副護目鏡，順著電纜把他們反駭回去！！！",
+    "[NPC] Jerry: >:[": "[NPC] {NPC_JERRY}（Jerry）：>:[",
+    "[NPC] Derpy: ◐_◑": "[NPC] {MAYOR_DERPY}（Derpy）：◐_◑",
+    "[NPC] Puzzler: (⌐■_■)✌": "[NPC] {DIALOGUE_NPC_PUZZLER}（Puzzler）：(⌐■_■)✌",
+    "[NPC] Puzzler: ╳ (ノಠ益ಠ)ノ彡┻━┻": "[NPC] {DIALOGUE_NPC_PUZZLER}（Puzzler）：╳ (ノಠ益ಠ)ノ彡┻━┻",
+    "[NPC] Researcher Gilbert: I love the smell of the ocean!": "[NPC] {DIALOGUE_NPC_RESEARCHER_GILBERT}（Researcher Gilbert）：我最喜歡大海的氣息了！",
+    "[NPC] Dante Goon: o7": "[NPC] {DIALOGUE_NPC_DANTE_GOON}（Dante Goon）：o7",
+    "[NPC] Vinyl Collector: Just total garbage. Pray For Me are only focused on numbers and success, not the art.": "[NPC] {DIALOGUE_NPC_VINYL_COLLECTOR}（Vinyl Collector）：根本是一堆垃圾。Pray For Me 只在乎數字和成敗，根本不懂藝術。",
+    "[NPC] The Lost Adventurer: You know, I've never been fond of crops...": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：你知道嗎，我從來就不怎麼喜歡農作物……",
+    "[NPC] The Lost Adventurer: Breaking blocks to find my home does not seem very appealing...": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：靠挖方塊來找回家的路聽起來可不太吸引人……",
+    "[NPC] The Lost Adventurer: Look at me! Those spiders would kill me without thinking twice...": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：看看我這副模樣！那些蜘蛛會毫不猶豫就把我幹掉的……",
+    "[NPC] The Lost Adventurer: I've never really liked bees, I've heard they stick around trees.": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：我向來不喜歡蜜蜂，聽說牠們老是盤踞在樹叢附近。",
+    "[NPC] The Lost Adventurer: So I could get sucked in to who knows what?? I pass. I do not want to be associated there.": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：所以我可能會被吸進天曉得什麼地方去？？免了，我才不想跟那裡扯上關係。",
+    "[NPC] The Lost Adventurer: So I can't survive spiders but I can survive wolves? No!": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：連蜘蛛都撐不住，你還指望我打得過狼群？才不要！",
+    "[NPC] The Lost Adventurer: I have never been very fond of heat, it's overrated.": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：我向來不喜歡炎熱的地方，簡直被高估了。",
+    "[NPC] The Lost Adventurer: I feel as though I wouldn't make it back all in one piece.": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：我有種預感，去那裡我大概無法全身而退。",
+    "[NPC] The Lost Adventurer: I would not like to join the unfortunate...": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：我可不想加入那些倒楣鬼的行列……",
+    "[NPC] The Lost Adventurer: I said I need to find my home, not get even more lost!": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：我說的是我想找到回家的路，可不是想迷得更慘！",
+    "[NPC] The Lost Adventurer:It sends shivers down my spine.": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：光想就讓我毛骨悚然。",
+    "[NPC] The Lost Adventurer: You have very much piqued my interest...": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：你徹底勾起我的興趣了……",
+    "[NPC] The Lost Adventurer: You will have to tell me how to travel there soon...": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：你之後可得告訴我怎麼去那裡……",
+    "[NPC] The Lost Adventurer: Preparation is key to success, leave me be.": "[NPC] {DIALOGUE_NPC_THE_LOST_ADVENTURER}（The Lost Adventurer）：萬全準備是成功之本，先讓我靜一靜吧。",
+    "[NPC] Loras: Greetings, traveler.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：你好，旅人。",
+    "[NPC] Loras: I'm Loras, a historian dedicated to uncovering the secrets of the Precursors.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：我是洛拉斯，一名致力於發掘先驅者（Precursors）秘密的歷史學家。",
+    "[NPC] Loras: Sadly, their history is shrouded in mystery, with scarce records surviving.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：遺憾的是，他們的歷史籠罩在重重迷霧之中，流傳下來的紀錄寥寥無幾。",
+    "[NPC] Loras: I've had to piece together their story through fieldwork and ancient relics.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：我只能透過田野調查與古老遺物，一點一滴拼湊出他們的故事。",
+    "[NPC] Loras: My dream? To pen a comprehensive tome about them, but the pieces are still falling into place.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：我的夢想？是為他們撰寫一部詳盡的典籍，但拼圖至今仍在逐步拼湊之中。",
+    "[NPC] Loras: Interested in what I've uncovered so far?": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：對我目前發掘出的線索有興趣嗎？",
+    "[NPC] Loras: Ah, a fellow history enthusiast! Excellent.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：啊，原來是同好歷史迷！太棒了。",
+    "[NPC] Loras: Through my research, I've deducted that the Precursors were this world's first inhabitants.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：經過研究，我推斷先驅者正是這座世界最早的居民。",
+    "[NPC] Loras: Remarkably, they lived under the watch of multiple entities called Starborns!": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：令人驚奇的是，他們生活在多位名為「星誕者（Starborns）」的存在看顧之下！",
+    "[NPC] Loras: I've identified at least eight Starborns, but I suspect there were more.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：我至少辨識出了八位星誕者，但我懷疑實際數量還不只如此。",
+    "[NPC] Loras: Each Starborn had a unique domain and wielded immense power.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：每位星誕者都有專屬的權能領域，並掌握著無窮偉力。",
+    "[NPC] Loras: From the Starborn of the Forests or the Sea, even a Starborn of Life!": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：從森林星誕者、海洋星誕者，甚至還有生命星誕者！",
+    "[NPC] Loras: It's unclear whether the Precursors were creations of these Starborns, but they certainly revered them.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：目前尚不清楚先驅者是否為星誕者所造，但他們確實對星誕者懷抱崇高敬意。",
+    "[NPC] Loras: My studies led me to distinguish two categories: Old and New Starborns.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：我的研究讓我將他們區分為兩類：舊星誕者與新星誕者。",
+    "[NPC] Loras: Ah, but the names reflect a theory.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：啊，不過這些稱呼反映的是我的一項假說。",
+    "[NPC] Loras: The Old Starborns seemen indifferent to mortal affairs, transcending earthly desires.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：舊星誕者似乎對凡塵俗事漠不關心，超脫於世俗慾望之外。",
+    "[NPC] Loras: The Old Starborns seemed indifferent to mortal affairs, transcending earthly desires.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：舊星誕者似乎對凡塵俗事漠不關心，超脫於世俗慾望之外。",
+    "[NPC] Loras: Conversely, the New Starborns engaged actively with the Precursors, reveling in their advancements and guiding their progress.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：相反地，新星誕者積極參與先驅者的生活，樂見他們的進步並引導其發展。",
+    "[NPC] Loras: I believe that immortals who maintain worldly interests and desire could be considered 'young' in a divine sense.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：我認為，仍對紅塵懷抱興趣與渴望的不朽存在，在神性層面上或許稱得上是「年輕」。",
+    "[NPC] Loras: Much appreciated.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：非常感謝。",
+    "[NPC] Loras: The New Starborns were particularly invested, almost as proud mentors observing their wards' milestones.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：新星誕者投入得尤其深刻，幾乎就像看著門生達成里程碑的驕傲導師一樣。",
+    "[NPC] Loras: They even intervened directly at times, teaching essential lessons like substainable living and the imporance of nature's balance.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：他們有時甚至直接介入，傳授諸如永續生存與自然平衡重要性等關鍵課題。",
+    "[NPC] Loras: They even intervened directly at times, teaching essential lessons like sustainable living and the importance of nature's balance.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：他們有時甚至直接介入，傳授諸如永續生存與自然平衡重要性等關鍵課題。",
+    "[NPC] Loras: Precisely, but also guiding.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：沒錯，同時也是在引領他們。",
+    "[NPC] Loras: For instance, they introduced magic to the Precursors, a decision with unforeseen consequences.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：舉例來說，他們將魔法引入先驅者文明，而這個決定帶來了意想不到的後果。",
+    "[NPC] Loras: The Precursors ended up excelling in both magic and science, eventually blending the two to create wonders.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：先驅者最終在魔法與科學兩方面都登峰造極，甚至將兩者融合，創造出無數奇蹟。",
+    "[NPC] Loras: Their ambition grew boundless.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：他們的野心日漸膨脹，再無止境。",
+    "[NPC] Loras: They sought more: longer life, greater strength, boundless energy.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：他們渴望更多：更長的壽命、更強的力量、無窮的能量。",
+    "[NPC] Loras: Later generations of Precursors, born into a world of accomplishments, yearned for purpose and legacy.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：生於輝煌成就之中的後世先驅者，開始渴求屬於自己的意義與傳承。",
+    "[NPC] Loras: For those young generations of Precursors, it became impossible to define their own purpose in the shadow of monumental achievements.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：對那些年輕世代而言，在先人豐功偉業的陰影下，已無法為自己定義存在價值。",
+    "[NPC] Loras: Something had to happen, the wheel of progress had to keep turning.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：總得有所突破，進步的巨輪不能停歇。",
+    "[NPC] Loras: So one day, a bold claim arose: the Precursors had surpassed the Starborns.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：於是某一天，一個大膽的宣言出現了：先驅者已經超越了星誕者。",
+    "[NPC] Loras: They saw the Starborns' teachings as shackles, hindering their true potential.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：他們將星誕者的教誨視為枷鎖，認為那束縛了自己真正的潛力。",
+    "[NPC] Loras: Indeed... But this hubris marked the beginning of the end.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：的確……但這份傲慢正是毀滅的開端。",
+    "[NPC] Loras: The Precursors harnessed their tools and magic to overpower the Starborns.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：先驅者動用自身的器具與魔法，企圖壓倒星誕者。",
+    "[NPC] Loras: Adding to this, the Starborns' power was intrinsically tied to the belief of their followers.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：雪上加霜的是，星誕者的力量本質上與信徒的信仰息息相關。",
+    "[NPC] Loras: As the Precursors' faith diminished, so too did the might of the Starborns, weakening them in this crucial confrontation.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：隨著先驅者的信仰消退，星誕者的力量也隨之衰減，在這場關鍵對決中大為削弱。",
+    "[NPC] Loras: That remains a mystery. But it's clear that their influence faded.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：這至今仍是未解之謎，但顯而易見，他們的影響力就此消散。",
+    "[NPC] Loras: As for the Precursors, they vanished without a trace, a puzzling paradox.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：至於先驅者本身，也如謎團般憑空消失得無影無蹤。",
+    "[NPC] Loras: Here's my theory: aware of their impending doom, the Starborn of Time, perhaps the most powerful due to universal belief, made a desperate move.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：這是我的推論：察覺大限將至之時，或許因萬眾信仰而最強大的時間星誕者，孤注一擲使出了最後手段。",
+    "[NPC] Loras: He propelled the Precursors far into the future, hoping that by then, others could stand against them.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：他將先驅者放逐至遙遠的未來，期盼屆時世上已有人能與他們抗衡。",
+    "[NPC] Loras: That's the unknown.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：這就是未知之數了。",
+    "[NPC] Loras: But it suggests that the Precursors might reemerge one day, a thought both fascinating and daunting.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：但這意味著先驅者某天可能會再度現身——既令人著迷，又令人不寒而慄。",
+    "[NPC] Loras: It's a possibility we cannot ignore.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：這是我們無法忽視的可能性。",
+    "[NPC] Loras: We must be prepared for whatever comes.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：無論將來發生什麼，我們都必須做好準備。",
+    "[NPC] Loras: Thank you for lending an ear to my life's work.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：謝謝你願意傾聽我畢生的研究成果。",
+    "[NPC] Loras: Now, I must return to my studies.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：現在，我得回去繼續研究了。"
   },
   "patterns": [
     {
@@ -23800,6 +24139,795 @@
       "regex": "^\\[NPC\\] Zog: ✆ You know (?<player>[A-Za-z0-9_]{1,16}), I'm a pet lover\\.$",
       "zh_tw": "[NPC] {NPC_ZOG}（Zog）：✆ 說起來 ${player}，我可是個徹頭徹尾的寵物愛好者呢。",
       "sample_en": "[NPC] Zog: ✆ You know [player], I'm a pet lover."
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Impossible! How did you figure out which one I was\\?!$",
+      "zh_tw": "[BOSS] ${livid}：不可能！你到底是怎麼認出哪一個才是真身的？！",
+      "sample_en": "[BOSS] Hockey Livid: Impossible! How did you figure out which one I was?!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): If you think this is the end, you are so wrong!$",
+      "zh_tw": "[BOSS] ${livid}：要是你以為這就結束了，那你就大錯特錯了！",
+      "sample_en": "[BOSS] Hockey Livid: If you think this is the end, you are so wrong!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): My shadows are everywhere, THEY WILL FIND YOU!!$",
+      "zh_tw": "[BOSS] ${livid}：我的暗影無所不在，它們會找到你們的！！",
+      "sample_en": "[BOSS] Hockey Livid: My shadows are everywhere, THEY WILL FIND YOU!!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): You look like a real fool right now\\.$",
+      "zh_tw": "[BOSS] ${livid}：你現在看起來簡直像個大傻瓜。",
+      "sample_en": "[BOSS] Smile Livid: You look like a real fool right now.",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): So foolish!$",
+      "zh_tw": "[BOSS] ${livid}：真愚蠢！",
+      "sample_en": "[BOSS] Smile Livid: So foolish!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Yikes! Imagine getting that wrong\\.$",
+      "zh_tw": "[BOSS] ${livid}：哎呀！竟然連這都能猜錯。",
+      "sample_en": "[BOSS] Frog Livid: Yikes! Imagine getting that wrong.",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): They couldn't even find the real Livid, psht!$",
+      "zh_tw": "[BOSS] ${livid}：他們連真正的{BOSS_LIVID}都找不到，切！",
+      "sample_en": "[BOSS] Purple Livid: They couldn't even find the real Livid, psht!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Catch this!$",
+      "zh_tw": "[BOSS] ${livid}：接招吧！",
+      "sample_en": "[BOSS] Doctor Livid: Catch this!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Only a matter of time!$",
+      "zh_tw": "[BOSS] ${livid}：只是時間問題罷了！",
+      "sample_en": "[BOSS] Scream Livid: Only a matter of time!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Unlimited power!$",
+      "zh_tw": "[BOSS] ${livid}：無盡的力量！",
+      "sample_en": "[BOSS] Arcade Livid: Unlimited power!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Dodge This!$",
+      "zh_tw": "[BOSS] ${livid}：躲躲看這招！",
+      "sample_en": "[BOSS] Crossed Livid: Dodge This!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Silence!$",
+      "zh_tw": "[BOSS] ${livid}：安靜！",
+      "sample_en": "[BOSS] Vendetta Livid: Silence!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): My daggers can pierce through steel!$",
+      "zh_tw": "[BOSS] ${livid}：我的匕首能貫穿鋼鐵！",
+      "sample_en": "[BOSS] Hockey Livid: My daggers can pierce through steel!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): I am Livid, but I am not Livid\\.$",
+      "zh_tw": "[BOSS] ${livid}：我是{BOSS_LIVID}，但我也不是{BOSS_LIVID}。",
+      "sample_en": "[BOSS] Frog Livid: I am Livid, but I am not Livid.",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): I am but a shadow\\.$",
+      "zh_tw": "[BOSS] ${livid}：我不過是一道暗影。",
+      "sample_en": "[BOSS] Smile Livid: I am but a shadow.",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Keep looking!$",
+      "zh_tw": "[BOSS] ${livid}：繼續找吧！",
+      "sample_en": "[BOSS] Purple Livid: Keep looking!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] (?<livid>(?:Frog |Purple |Doctor |Scream |Smile |Hockey |Crossed |Arcade |Vendetta )?Livid): Wrong one!$",
+      "zh_tw": "[BOSS] ${livid}：找錯人了！",
+      "sample_en": "[BOSS] Doctor Livid: Wrong one!",
+      "capture_tokens": {
+        "livid": "npc"
+      }
+    },
+    {
+      "regex": "^\\[BOSS\\] Sadan: Interesting strategy, waking up my Golems\\. Or was that unintentional, (?<player>[A-Za-z0-9_]{1,16})\\?$",
+      "zh_tw": "[BOSS] {BOSS_SADAN}（Sadan）：吵醒我的{MOB_GOLEM}（Golem）可真是奇特的戰術。還是說你不是故意的，${player}？",
+      "sample_en": "[BOSS] Sadan: Interesting strategy, waking up my Golems. Or was that unintentional, O_Frost_O?"
+    },
+    {
+      "regex": "^\\[BOSS\\] Sadan: You weren't supposed to wake up that Golem, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[BOSS] {BOSS_SADAN}（Sadan）：你不該吵醒那隻{MOB_GOLEM}（Golem）的，${player}！",
+      "sample_en": "[BOSS] Sadan: You weren't supposed to wake up that Golem, O_Frost_O!"
+    },
+    {
+      "regex": "^\\[BOSS\\] Sadan: My Terracotta Army wasn't enough\\? You had to awaken a Golem on top, (?<player>[A-Za-z0-9_]{1,16})\\?!$",
+      "zh_tw": "[BOSS] {BOSS_SADAN}（Sadan）：我的兵馬俑大軍還不夠嗎？你非得連{MOB_GOLEM}（Golem）也一併吵醒才行，${player}？！",
+      "sample_en": "[BOSS] Sadan: My Terracotta Army wasn't enough? You had to awaken a Golem on top, O_Frost_O?!"
+    },
+    {
+      "regex": "^\\[BOSS\\] Sadan: Those Golems will be your undoing, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[BOSS] {BOSS_SADAN}（Sadan）：那些{MOB_GOLEM}（Golem）將會是你的末日，${player}！",
+      "sample_en": "[BOSS] Sadan: Those Golems will be your undoing, O_Frost_O!"
+    },
+    {
+      "regex": "^\\[BOSS\\] Sadan: Thanks to (?<player>[A-Za-z0-9_]{1,16}), all of my Golems have been awoken! Quite the feat!$",
+      "zh_tw": "[BOSS] {BOSS_SADAN}（Sadan）：多虧了 ${player}，我所有的{MOB_GOLEM}（Golem）都被喚醒了！真是了不起的壯舉！",
+      "sample_en": "[BOSS] Sadan: Thanks to O_Frost_O, all of my Golems have been awoken! Quite the feat!"
+    },
+    {
+      "regex": "^\\[BOSS\\] Sadan: Wonderous! Not one sleeping Golem was left unperturbed by you reckless humans! Thanks, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[BOSS] {BOSS_SADAN}（Sadan）：真是精彩！這群魯莽的人類竟然沒讓半隻沉睡的{MOB_GOLEM}（Golem）安寧！謝了，${player}！",
+      "sample_en": "[BOSS] Sadan: Wonderous! Not one sleeping Golem was left unperturbed by you reckless humans! Thanks, O_Frost_O!"
+    },
+    {
+      "regex": "^\\[BOSS\\] Sadan: I've never seen such carelessness in my years as a Necromancer! So little regard for my Golems, and even less regard for your own lives! Blame (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[BOSS] {BOSS_SADAN}（Sadan）：我當死靈法師這麼多年，從未見過如此魯莽之徒！毫不顧忌我的{MOB_GOLEM}（Golem），更不把自己的性命當回事！要怪就怪 ${player} 吧！",
+      "sample_en": "[BOSS] Sadan: I've never seen such carelessness in my years as a Necromancer! So little regard for my Golems, and even less regard for your own lives! Blame O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Elizabeth: ✆ Hey, (?<player>[A-Za-z0-9_]{1,16})! I just wanted to let you know that your (?<upgrade>.+?) (?<scope>Profile|Account) Upgrade has finished!$",
+      "zh_tw": "[NPC] {NPC_ELIZABETH}（Elizabeth）：✆ 嗨，${player}！跟你通知一聲，你的「${upgrade}」${scope}升級已經完成囉！",
+      "sample_en": "[NPC] Elizabeth: ✆ Hey, O_Frost_O! I just wanted to let you know that your Island Size Profile Upgrade has finished!",
+      "capture_tokens": {
+        "upgrade": "community_upgrade",
+        "scope": "community_upgrade_scope"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] Susan: Awesome! You're our (?<rank>[0-9,]+)(?:st|nd|rd|th) volunteer!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_SUSAN}（Susan）：太棒了！你是我們第 ${rank} 位志工！",
+      "sample_en": "[NPC] Susan: Awesome! You're our 330974th volunteer!"
+    },
+    {
+      "regex": "^(?:\\[[^\\]]+\\] )?(?<player>[A-Za-z0-9_]{1,16}) opened a WITHER door!$",
+      "zh_tw": "${player} 開啟了一扇凋零之門（WITHER door）！",
+      "sample_en": "O_Frost_O opened a WITHER door!"
+    },
+    {
+      "regex": "^(?<player>[A-Za-z0-9_]{1,16}) is now ready!$",
+      "zh_tw": "${player} 已準備就緒！",
+      "sample_en": "O_Frost_O is now ready!"
+    },
+    {
+      "regex": "^Starting in (?<seconds>\\d+) seconds?\\.$",
+      "zh_tw": "將在 ${seconds} 秒後開始。",
+      "sample_en": "Starting in 1 second."
+    },
+    {
+      "regex": "^☠ Defeated (?<boss>.+?) in (?<time>(?:\\d+h ?)?(?:\\d+m ?)?\\d+s)(?<record> \\(NEW RECORD!\\))?$",
+      "zh_tw": "☠ 已於 ${time} 內擊敗 ${boss}${record}",
+      "sample_en": "☠ Defeated The Watcher in 01m 00s (NEW RECORD!)"
+    },
+    {
+      "regex": "^This ability is on cooldown for (?<seconds>[0-9.]+)s\\.$",
+      "zh_tw": "此技能正在冷卻中，剩餘 ${seconds} 秒。",
+      "sample_en": "This ability is on cooldown for 15s."
+    },
+    {
+      "regex": "^(?<ability>.+?) is ready to use! Press DROP to activate it!$",
+      "zh_tw": "${ability} 已可使用！按下丟棄鍵（DROP）即可發動！",
+      "sample_en": "Thunderstorm is ready to use! Press DROP to activate it!"
+    },
+    {
+      "regex": "^You have (?<count>[0-9,]+) items? stashed away!$",
+      "zh_tw": "你的物品暫存箱中有 ${count} 件物品待領取！",
+      "sample_en": "You have 2 items stashed away!"
+    },
+    {
+      "regex": "^You have (?<count>[0-9,]+) materials? stashed away!$",
+      "zh_tw": "你的材料暫存箱中有 ${count} 份材料待領取！",
+      "sample_en": "You have 4 materials stashed away!"
+    },
+    {
+      "regex": "^\\(This totals (?<count>[0-9,]+) types? of materials? stashed!\\)$",
+      "zh_tw": "（共計暫存了 ${count} 種材料！）",
+      "sample_en": "(This totals 1 type of material stashed!)"
+    },
+    {
+      "regex": "^You have (?<count>[0-9,]+) pending Bestiary Milestones? to be claimed!$",
+      "zh_tw": "你有 ${count} 個圖鑑里程碑獎勵尚未領取！",
+      "sample_en": "You have 9 pending Bestiary Milestones to be claimed!"
+    },
+    {
+      "regex": "^You have (?<count>[0-9,]+) unclaimed deliver(?:y|ies)!$",
+      "zh_tw": "你有 ${count} 份尚未領取的包裹！",
+      "sample_en": "You have 4 unclaimed deliveries!"
+    },
+    {
+      "regex": "^HOPPITY'S HUNT A (?<egg>Chocolate (?:Breakfast|Brunch|Lunch|Déjeuner|Dinner|Supper) Egg) has appeared!$",
+      "zh_tw": "霍皮蒂尋蛋：一顆 ${egg} 出現了！",
+      "sample_en": "HOPPITY'S HUNT A Chocolate Lunch Egg has appeared!",
+      "capture_tokens": {
+        "egg": "hoppity_egg"
+      }
+    },
+    {
+      "regex": "^RARE REWARD! (?<player>[A-Za-z0-9_]{1,16}) found a (?<item>.+?) in their (?<chest>[A-Za-z]+) Chest!$",
+      "zh_tw": "稀有獎勵！${player} 在 ${chest} 寶箱中發現了 ${item}！",
+      "sample_en": "RARE REWARD! JHTHENAME found a Recombobulator 3000 in their Bedrock Chest!"
+    },
+    {
+      "regex": "^Your profile was changed to: (?<profile>.+)$",
+      "zh_tw": "你的個人檔案已切換為：${profile}",
+      "sample_en": "Your profile was changed to: Pear (Co-op)"
+    },
+    {
+      "regex": "^You sold (?<item>.+?) x(?<count>[0-9,]+) for (?<coins>[0-9,]+) Coins?!$",
+      "zh_tw": "你以 ${coins} 硬幣售出了 ${item} x${count}！",
+      "sample_en": "You sold Defuse Kit x1 for 1 Coin!"
+    },
+    {
+      "regex": "^\\+(?<combo>[0-9,]+) Kill Combo \\+(?<bonus>[0-9,.]+)(?<icon>☯)? Combat Wisdom$",
+      "zh_tw": "+${combo} 連殺加成：+${bonus}${icon} 戰鬥智慧",
+      "sample_en": "+5 Kill Combo +5☯ Combat Wisdom"
+    },
+    {
+      "regex": "^\\+(?<combo>[0-9,]+) Kill Combo \\+(?<bonus>[0-9,.]+) coins per kill$",
+      "zh_tw": "+${combo} 連殺加成：每次擊殺額外 +${bonus} 硬幣",
+      "sample_en": "+10 Kill Combo +10 coins per kill"
+    },
+    {
+      "regex": "^\\+(?<combo>[0-9,]+) Kill Combo \\+(?<bonus>[0-9,.]+)(?<icon>[✯])? Magic Find$",
+      "zh_tw": "+${combo} 連殺加成：+${bonus}${icon} 魔法尋寶",
+      "sample_en": "+15 Kill Combo +3✯ Magic Find"
+    },
+    {
+      "regex": "^Flight Duration: (?<duration>(?:\\d+:)?\\d{1,2}:\\d{2})$",
+      "zh_tw": "飛行剩餘時間：${duration}",
+      "sample_en": "Flight Duration: 1:44:23"
+    },
+    {
+      "regex": "^You placed a Trap near a Shard location! \\((?<count>\\d+)/5 traps placed\\)$",
+      "zh_tw": "你在碎片出沒點附近設置了陷阱！（已設置 ${count}/5 個陷阱）",
+      "sample_en": "You placed a Trap near a Shard location! (2/5 traps placed)"
+    },
+    {
+      "regex": "^You have the maximum number of this block allowed on your island\\. \\((?<count>[0-9,]+)/(?<max>[0-9,]+)\\)$",
+      "zh_tw": "你在此島嶼上放置此種方塊已達上限。（${count}/${max}）",
+      "sample_en": "You have the maximum number of this block allowed on your island. (1000/1000)"
+    },
+    {
+      "regex": "^You have found (?<count>\\d+)/(?<total>\\d+) Souls in the Rift Dimension!$",
+      "zh_tw": "你已在虛空裂隙次元尋獲 ${count}/${total} 顆靈魂！",
+      "sample_en": "You have found 12/52 Souls in the Rift Dimension!"
+    },
+    {
+      "regex": "^You have consumed (?<count>\\d+)/5 Feast Burgers\\.$",
+      "zh_tw": "你已享用 ${count}/5 份饗宴漢堡。",
+      "sample_en": "You have consumed 3/5 Feast Burgers."
+    },
+    {
+      "regex": "^You dug out a Griffin Burrow! \\((?<count>\\d+)/4\\)$",
+      "zh_tw": "你挖出了一個獅鷲洞穴！（${count}/4）",
+      "sample_en": "You dug out a Griffin Burrow! (2/4)"
+    },
+    {
+      "regex": "^\\[NPC\\] Mort: Hey (?<player>[A-Za-z0-9_]{1,16}), welcome to The Catacombs!$",
+      "zh_tw": "[NPC] {NPC_MORT}（Mort）：嘿，${player}，歡迎來到{SKILL_CATACOMBS}！",
+      "sample_en": "[NPC] Mort: Hey O_Frost_O, welcome to The Catacombs!"
+    },
+    {
+      "regex": "^Hey (?<player>[A-Za-z0-9_]{1,16}), welcome to The Catacombs!$",
+      "zh_tw": "嘿，${player}，歡迎來到{SKILL_CATACOMBS}！",
+      "sample_en": "Hey O_Frost_O, welcome to The Catacombs!"
+    },
+    {
+      "regex": "^Hello (?<player>[A-Za-z0-9_]{1,16})! What brings you to my workshop\\? I forge the newest and most powerful arrows in all of SkyBlock!$",
+      "zh_tw": "你好，${player}！什麼風把你吹來我的工坊了？我這裡專精打造全 SkyBlock 最新最強力的箭矢！",
+      "sample_en": "Hello O_Frost_O! What brings you to my workshop? I forge the newest and most powerful arrows in all of SkyBlock!"
+    },
+    {
+      "regex": "^\\[NPC\\] Gustave: Not bad, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_GUSTAVE}（Gustave）：成績挺不賴的呀，${player}！",
+      "sample_en": "[NPC] Gustave: Not bad, O_Frost_O!"
+    },
+    {
+      "regex": "^Not bad, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "身手不賴嘛，${player}！",
+      "sample_en": "Not bad, O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Gustave: You did it! Congratulations, (?<player>[A-Za-z0-9_]{1,16})\\. You are now faster than Gustave!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_GUSTAVE}（Gustave）：你真的辦到了！恭喜你，${player}——從今以後你比{DIALOGUE_NPC_GUSTAVE}還快了！",
+      "sample_en": "[NPC] Gustave: You did it! Congratulations, O_Frost_O. You are now faster than Gustave!"
+    },
+    {
+      "regex": "^You did it! Congratulations, (?<player>[A-Za-z0-9_]{1,16})\\. You are now faster than Gustave!$",
+      "zh_tw": "你真的辦到了！恭喜你，${player}——從今以後你比{DIALOGUE_NPC_GUSTAVE}還快了！",
+      "sample_en": "You did it! Congratulations, O_Frost_O. You are now faster than Gustave!"
+    },
+    {
+      "regex": "^\\[NPC\\] Elle of the Nether: Go forth and conquer, (?<player>[A-Za-z0-9_]{1,16})\\. And don't come crying to me when you fail\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_ELLE_OF_THE_NETHER}（Elle of the Nether）：去吧，征服這片天地，${player}。失敗了可別跑來找我哭訴。",
+      "sample_en": "[NPC] Elle of the Nether: Go forth and conquer, O_Frost_O. And don't come crying to me when you fail."
+    },
+    {
+      "regex": "^Go forth and conquer, (?<player>[A-Za-z0-9_]{1,16})\\. And don't come crying to me when you fail\\.$",
+      "zh_tw": "去吧，征服這片天地，${player}。失敗了可別跑來找我哭訴。",
+      "sample_en": "Go forth and conquer, O_Frost_O. And don't come crying to me when you fail."
+    },
+    {
+      "regex": "^Sup, (?<player>[A-Za-z0-9_]{1,16})\\? I am Geonathan Greatforge, your one stop shop for refueling and upgrading Drills\\.$",
+      "zh_tw": "安安啊，${player}！我是{DIALOGUE_NPC_GEONATHAN_GREATFORGE}（Geonathan Greatforge），鑽頭補油與升級改裝找我就對了。",
+      "sample_en": "Sup, O_Frost_O? I am Geonathan Greatforge, your one stop shop for refueling and upgrading Drills."
+    },
+    {
+      "regex": "^\\[NPC\\] Jotraeline Greatforge: Sup, (?<player>[A-Za-z0-9_]{1,16})\\? I am Jotraeline Greatforge, your one stop shop for refueling and upgrading Drills\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_JOTRAELINE_GREATFORGE}（Jotraeline Greatforge）：嗨，${player}！我是{DIALOGUE_NPC_JOTRAELINE_GREATFORGE}，要替鑽頭補油或升級零件找我就對了！",
+      "sample_en": "[NPC] Jotraeline Greatforge: Sup, O_Frost_O? I am Jotraeline Greatforge, your one stop shop for refueling and upgrading Drills."
+    },
+    {
+      "regex": "^That's quite an excessive amount of carrots, but it'll do! Thanks, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "這批胡蘿蔔的份量還真驚人，不過派得上用場！謝了，${player}！",
+      "sample_en": "That's quite an excessive amount of carrots, but it'll do! Thanks, O_Frost_O!"
+    },
+    {
+      "regex": "^Did ya hear that, (?<player>[A-Za-z0-9_]{1,16})\\? That's the sound of an empty stomach\\.$",
+      "zh_tw": "聽到了嗎，${player}？那是肚子餓扁的抗議聲。",
+      "sample_en": "Did ya hear that, O_Frost_O? That's the sound of an empty stomach."
+    },
+    {
+      "regex": "^It is up to you, (?<player>[A-Za-z0-9_]{1,16}), to help save the day\\. Take this Snow Cannon to aid you in your defense against the Magma Grinches\\.$",
+      "zh_tw": "拯救今日的重責大任就交給你了，${player}！拿好這門雪加農砲（Snow Cannon），幫助你抵禦岩漿怪的襲擊。",
+      "sample_en": "It is up to you, O_Frost_O, to help save the day. Take this Snow Cannon to aid you in your defense against the Magma Grinches."
+    },
+    {
+      "regex": "^Hello (?<player>[A-Za-z0-9_]{1,16})\\. Glad to meet you here\\. I need some Bread\\.$",
+      "zh_tw": "你好，${player}。很高興在這裡遇見你，我正好需要一些麵包。",
+      "sample_en": "Hello O_Frost_O. Glad to meet you here. I need some Bread."
+    },
+    {
+      "regex": "^That was a close one, thank you (?<player>[A-Za-z0-9_]{1,16}) for having my back\\. Anyway, I need to go back to my business\\.$",
+      "zh_tw": "剛才真是千鈞一髮，謝謝你罩我，${player}。總之，我得回去繼續忙我的事了。",
+      "sample_en": "That was a close one, thank you O_Frost_O for having my back. Anyway, I need to go back to my business."
+    },
+    {
+      "regex": "^Welcome to my humble workshop, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "歡迎來到我這間簡陋的工坊，${player}！",
+      "sample_en": "Welcome to my humble workshop, O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Cowboy Nick: Howdy (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_COWBOY_NICK}（Cowboy Nick）：嗨囉，${player}！",
+      "sample_en": "[NPC] Cowboy Nick: Howdy O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Junker Joel: ✆ Cheers, (?<player>[A-Za-z0-9_]{1,16}), you're always good to this old man\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_JUNKER_JOEL}（Junker Joel）：✆ 謝了，${player}，你對我這把老骨頭向來最夠義氣。",
+      "sample_en": "[NPC] Junker Joel: ✆ Cheers, O_Frost_O, you're always good to this old man."
+    },
+    {
+      "regex": "^\\[NPC\\] Shania: You've done eggcellent work, (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_SHANIA}（Shania）：你的表現真是完美無瑕，${player}。",
+      "sample_en": "[NPC] Shania: You've done eggcellent work, O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Scorpius: We go far back, (?<player>[A-Za-z0-9_]{1,16})\\. I hope I can count on you believing in my innocence\\.$",
+      "zh_tw": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：我們交情可不淺了，${player}。我希望你能相信我是無辜的。",
+      "sample_en": "[NPC] Scorpius: We go far back, O_Frost_O. I hope I can count on you believing in my innocence."
+    },
+    {
+      "regex": "^\\[NPC\\] Scorpius: The guard voted innocent\\. Now he has got his very own yacht\\. Tell me, (?<player>[A-Za-z0-9_]{1,16}), do you want a yacht\\?$",
+      "zh_tw": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：那名守衛投了無罪，現在已經擁有自己的遊艇了。告訴我，${player}，你也想要一艘遊艇嗎？",
+      "sample_en": "[NPC] Scorpius: The guard voted innocent. Now he has got his very own yacht. Tell me, O_Frost_O, do you want a yacht?"
+    },
+    {
+      "regex": "^\\[NPC\\] Scorpius: Ah, (?<player>[A-Za-z0-9_]{1,16})! I take it I can count on your support in this trying time\\?$",
+      "zh_tw": "[NPC] {MAYOR_SCORPIUS}（Scorpius）：啊，${player}！在這艱難時刻，我應該能指望你的支持吧？",
+      "sample_en": "[NPC] Scorpius: Ah, O_Frost_O! I take it I can count on your support in this trying time?"
+    },
+    {
+      "regex": "^\\[NPC\\] Mayor Paul: I yearn for the dungeons, (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_MAYOR_PAUL}（Mayor Paul）：我渴望地下城，${player}。",
+      "sample_en": "[NPC] Mayor Paul: I yearn for the dungeons, O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Tia the Fairy: You are currently missing (?<count>[0-9,]+) Fairy Souls\\. Better get to work!$",
+      "zh_tw": "[NPC] {NPC_TIA_THE_FAIRY}（Tia the Fairy）：你目前還缺少 ${count} 顆仙子靈魂（Fairy Souls）。快去收集吧！",
+      "sample_en": "[NPC] Tia the Fairy: You are currently missing 42 Fairy Souls. Better get to work!"
+    },
+    {
+      "regex": "^\\[NPC\\] Lucius: You've purchased (?<count>[0-9,]+) items? from the Dark Auction\\.$",
+      "zh_tw": "[NPC] {NPC_LUCIUS}（Lucius）：你已在{LOC_DARK_AUCTION}（Dark Auction）購買了 ${count} 件拍品。",
+      "sample_en": "[NPC] Lucius: You've purchased 14 items from the Dark Auction."
+    },
+    {
+      "regex": "^\\[NPC\\] Sirius: First up we have a (?<item>.+?), the starting bid is (?<coins>[0-9,]+) Coins!$",
+      "zh_tw": "[NPC] {NPC_SIRIUS}（Sirius）：第一件拍品是 ${item}，起標價為 ${coins} 硬幣！",
+      "sample_en": "[NPC] Sirius: First up we have a Ender Artifact, the starting bid is 500,000 Coins!"
+    },
+    {
+      "regex": "^\\[NPC\\] Sirius: Next up we have a (?<item>.+?), the starting bid is (?<coins>[0-9,]+) Coins!$",
+      "zh_tw": "[NPC] {NPC_SIRIUS}（Sirius）：下一件拍品是 ${item}，起標價為 ${coins} 硬幣！",
+      "sample_en": "[NPC] Sirius: Next up we have a Flower Minion, the starting bid is 500,000 Coins!"
+    },
+    {
+      "regex": "^\\[NPC\\] Sirius: (?<player>[A-Za-z0-9_]{1,16}) placed a bid of (?<coins>[0-9,]+) Coins!$",
+      "zh_tw": "[NPC] {NPC_SIRIUS}（Sirius）：${player} 出價 ${coins} 硬幣！",
+      "sample_en": "[NPC] Sirius: O_Frost_O placed a bid of 5,000,000 Coins!"
+    },
+    {
+      "regex": "^\\[NPC\\] Sirius: The highest bidder was (?<player>[A-Za-z0-9_]{1,16}) with a bid of (?<coins>[0-9,]+) Coins!$",
+      "zh_tw": "[NPC] {NPC_SIRIUS}（Sirius）：最高出價者為 ${player}，得標價 ${coins} 硬幣！",
+      "sample_en": "[NPC] Sirius: The highest bidder was O_Frost_O with a bid of 12,500,000 Coins!"
+    },
+    {
+      "regex": "^\\[NPC\\] Sirius: ✆ Pstt\\. Don't tell anyone, but I've refunded you (?<coins>[0-9,]+) Coins for being such a loyal customer\\.$",
+      "zh_tw": "[NPC] {NPC_SIRIUS}（Sirius）：✆ 噓，別告訴別人，看在你這麼忠實的份上，我退還你 ${coins} 硬幣。",
+      "sample_en": "[NPC] Sirius: ✆ Pstt. Don't tell anyone, but I've refunded you 250,000 Coins for being such a loyal customer."
+    },
+    {
+      "regex": "^\\[NPC\\] Lazy Miner: (?<month>[A-Za-z]+) (?<day>\\d{1,2})(?:st|nd|rd|th)? is my resting day!$",
+      "zh_tw": "[NPC] {NPC_LAZY_MINER}（Lazy Miner）：${month} ${day} 日是我的休息日！",
+      "sample_en": "[NPC] Lazy Miner: April 15 is my resting day!"
+    },
+    {
+      "regex": "^\\[NPC\\] Lazy Miner: It's (?<weekday>Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), my resting day! I earned myself a little treat, maybe you could bring me some chocolate\\?$",
+      "zh_tw": "[NPC] {NPC_LAZY_MINER}（Lazy Miner）：今天是 ${weekday}，我的休息日！我該犒賞自己一點點心，也許你能帶些巧克力給我？",
+      "sample_en": "[NPC] Lazy Miner: It's Monday, my resting day! I earned myself a little treat, maybe you could bring me some chocolate?"
+    },
+    {
+      "regex": "^\\[NPC\\] Ryan: I need you to hold your (?<badge>.+?) so I can upgrade it!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_RYAN}（Ryan）：你得把你的 ${badge} 拿在手上，我才能幫你升級！",
+      "sample_en": "[NPC] Ryan: I need you to hold your Campfire Initiate Badge I so I can upgrade it!"
+    },
+    {
+      "regex": "^\\[NPC\\] Ryan: Congrats! Your (?<oldBadge>.+?) was upgraded to a (?<newBadge>.+?)!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_RYAN}（Ryan）：恭喜！你的 ${oldBadge} 已升級為 ${newBadge}！",
+      "sample_en": "[NPC] Ryan: Congrats! Your Campfire Initiate Badge I was upgraded to a Campfire Initiate Badge II!"
+    },
+    {
+      "regex": "^\\[NPC\\] Ryan: Try the Trial of Fire Trial (?<tier>[IVXLCDM]+|\\d+) for a greater challenge!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_RYAN}（Ryan）：試試烈焰試煉第 ${tier} 階，迎接更大的挑戰吧！",
+      "sample_en": "[NPC] Ryan: Try the Trial of Fire Trial X for a greater challenge!"
+    },
+    {
+      "regex": "^\\[NPC\\] St\\. Jerry: You're getting there, (?<player>[A-Za-z0-9_]{1,16})! Find the rest of the Gifts and come back for a reward!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_ST_JERRY}（St. Jerry）：快集齊了，${player}！找到剩下的禮物後再回來領獎吧！",
+      "sample_en": "[NPC] St. Jerry: You're getting there, O_Frost_O! Find the rest of the Gifts and come back for a reward!"
+    },
+    {
+      "regex": "^\\[NPC\\] Clerk Seraphine: ✆ Hey, (?<player>[A-Za-z0-9_]{1,16})! Voting for the next Mayor Election hasn't opened yet, check back in (?<time>.+?)!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_CLERK_SERAPHINE}（Clerk Seraphine）：✆ 嗨，${player}！下屆市長選舉尚未開放投票，請於 ${time} 後再回來查看！",
+      "sample_en": "[NPC] Clerk Seraphine: ✆ Hey, O_Frost_O! Voting for the next Mayor Election hasn't opened yet, check back in 2 days!"
+    },
+    {
+      "regex": "^\\[NPC\\] Clerk Seraphine: Hey (?<player>[A-Za-z0-9_]{1,16}), the mayor elections are coming up and I've ran out of ballot paper! Could you help me out\\?$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_CLERK_SERAPHINE}（Clerk Seraphine）：嗨，${player}，市長選舉快到了，我的選票紙卻用光了！你能幫我個忙嗎？",
+      "sample_en": "[NPC] Clerk Seraphine: Hey O_Frost_O, the mayor elections are coming up and I've ran out of ballot paper! Could you help me out?"
+    },
+    {
+      "regex": "^\\[NPC\\] Carpenter: Hey, (?<player>[A-Za-z0-9_]{1,16})\\. I found this blueprint laying around in my house, just collecting dust\\. Thought it might catch your interest\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_CARPENTER}（Carpenter）：嘿，${player}。我在家裡翻出這張積灰塵的藍圖，想說你或許會有興趣。",
+      "sample_en": "[NPC] Carpenter: Hey, O_Frost_O. I found this blueprint laying around in my house, just collecting dust. Thought it might catch your interest."
+    },
+    {
+      "regex": "^\\[NPC\\] Terry: Ahoy, (?<player>[A-Za-z0-9_]{1,16})! People always tell me they like ice cream, but ice never really tastes like anything for me!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_TERRY}（Terry）：啊哈，${player}！大家都說喜歡吃冰淇淋，但冰對我來說根本沒什麼味道！",
+      "sample_en": "[NPC] Terry: Ahoy, O_Frost_O! People always tell me they like ice cream, but ice never really tastes like anything for me!"
+    },
+    {
+      "regex": "^\\[NPC\\] Elle: (?<player>[A-Za-z0-9_]{1,16}) make sure monsters don't attack us on the way there\\.$",
+      "zh_tw": "[NPC] {NPC_ELLE}（Elle）：${player}，路上務必注意別讓怪物偷襲我們。",
+      "sample_en": "[NPC] Elle: O_Frost_O make sure monsters don't attack us on the way there."
+    },
+    {
+      "regex": "^\\[NPC\\] Elle: Say no more, that's a perfect job for (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {NPC_ELLE}（Elle）：別多說了，這差事交給 ${player} 再適合不過了。",
+      "sample_en": "[NPC] Elle: Say no more, that's a perfect job for O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Ugo: You too (?<player>[A-Za-z0-9_]{1,16}), you and your friends fought bravely, we couldn't have done it without you\\.?$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_UGO}（Ugo）：你也是，${player}，你和你的夥伴們英勇奮戰，沒有你們我們絕不可能成功。",
+      "sample_en": "[NPC] Ugo: You too O_Frost_O, you and your friends fought bravely, we couldn't have done it without you"
+    },
+    {
+      "regex": "^\\[NPC\\] Ugo: See you around (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_UGO}（Ugo）：回頭見了，${player}。",
+      "sample_en": "[NPC] Ugo: See you around O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Bartender: Words cannot describe how thankful I am, (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_BARTENDER}（Bartender）：千言萬語都難以表達我的感激之情，${player}。",
+      "sample_en": "[NPC] Bartender: Words cannot describe how thankful I am, O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Kat: Come back in (?<time>.+?) to pick it up!$",
+      "zh_tw": "[NPC] {NPC_KAT}（Kat）：請於 ${time} 後回來領取！",
+      "sample_en": "[NPC] Kat: Come back in 3 days to pick it up!"
+    },
+    {
+      "regex": "^\\[NPC\\] Dalir: Great to have you here, (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_DALIR}（Dalir）：很高興你能來到這裡，${player}。",
+      "sample_en": "[NPC] Dalir: Great to have you here, O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Beth: Hey, (?<player>[A-Za-z0-9_]{1,16}), I've been thinking a lot about that lab we found\\.\\.\\. I think there's more to it than just the plushies\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_BETH}（Beth）：嘿，${player}，我一直在想我們發現的那間實驗室……我覺得那裡絕對不只是玩偶那麼簡單。",
+      "sample_en": "[NPC] Beth: Hey, O_Frost_O, I've been thinking a lot about that lab we found... I think there's more to it than just the plushies."
+    },
+    {
+      "regex": "^\\[NPC\\] Jake: \\.\\.\\. BETH\\?\\? AND (?<player>[A-Za-z0-9_]{1,16}), WHAT ARE YOU GUYS DOING IN HERE\\?\\?\\?$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_JAKE}（Jake）：……{DIALOGUE_NPC_BETH}？？還有 ${player}，你們兩個在這裡幹嘛？？？",
+      "sample_en": "[NPC] Jake: ... BETH?? AND O_FROST_O, WHAT ARE YOU GUYS DOING IN HERE???"
+    },
+    {
+      "regex": "^\\[NPC\\] Bingo: Check back soon to join the (?<month>[A-Za-z]+) (?<year>\\d{4}) Bingo Event!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_BINGO}（Bingo）：請稍後再回來參加 ${year} 年 ${month} 的賓果活動！",
+      "sample_en": "[NPC] Bingo: Check back soon to join the April 2026 Bingo Event!"
+    },
+    {
+      "regex": "^\\[NPC\\] Bingo: Welcome to the (?<month>[A-Za-z]+) (?<year>\\d{4}) SkyBlock Bingo event!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_BINGO}（Bingo）：歡迎參加 ${year} 年 ${month} 的 SkyBlock 賓果活動！",
+      "sample_en": "[NPC] Bingo: Welcome to the April 2026 SkyBlock Bingo event!"
+    },
+    {
+      "regex": "^\\[NPC\\] Bingo: The (?<month>[A-Za-z]+) (?<year>\\d{4}) Bingo Event has concluded!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_BINGO}（Bingo）：${year} 年 ${month} 的賓果活動已經結束！",
+      "sample_en": "[NPC] Bingo: The April 2026 Bingo Event has concluded!"
+    },
+    {
+      "regex": "^\\[NPC\\] Odexar: Wait, that Loudmouth Bass of yours is (?<mass>[0-9,.]+) lbs\\.\\.\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_ODEXAR}（Odexar）：等等，你這條大嘴鱸魚居然重達 ${mass} 磅……",
+      "sample_en": "[NPC] Odexar: Wait, that Loudmouth Bass of yours is 42.5 lbs..."
+    },
+    {
+      "regex": "^\\[NPC\\] Dean: ✆ Oh (?<player>[A-Za-z0-9_]{1,16}) is that you again\\?$",
+      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：✆ 喔，${player}，又是你嗎？",
+      "sample_en": "[NPC] Dean: ✆ Oh O_Frost_O is that you again?"
+    },
+    {
+      "regex": "^\\[NPC\\] Dean: Oh, (?<player>[A-Za-z0-9_]{1,16}) is here! They're the one who retrieved the research!$",
+      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：喔，${player} 來了！就是這個人把研究資料找回來的！",
+      "sample_en": "[NPC] Dean: Oh, O_Frost_O is here! They're the one who retrieved the research!"
+    },
+    {
+      "regex": "^\\[NPC\\] Queen Nyx: Thank you very much, (?<player>[A-Za-z0-9_]{1,16})\\. Would you mind leaving us now, we have matters to discuss\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_QUEEN_NYX}（Queen Nyx）：非常感謝你，${player}。現在能請你先迴避一下嗎？我們有要事商議。",
+      "sample_en": "[NPC] Queen Nyx: Thank you very much, O_Frost_O. Would you mind leaving us now, we have matters to discuss."
+    },
+    {
+      "regex": "^\\[NPC\\] Dean: (?<player>[A-Za-z0-9_]{1,16}) please meet me back at the Academy, we have a lot to talk about!$",
+      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：${player}，請回學院找我，我們有很多事要談！",
+      "sample_en": "[NPC] Dean: O_Frost_O please meet me back at the Academy, we have a lot to talk about!"
+    },
+    {
+      "regex": "^\\[NPC\\] Dean: Thank you very much (?<player>[A-Za-z0-9_]{1,16}), I will call you when I'm done\\.?$",
+      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：非常感謝你，${player}，我處理好後會再聯絡你。",
+      "sample_en": "[NPC] Dean: Thank you very much O_Frost_O, I will call you when I'm done"
+    },
+    {
+      "regex": "^\\[NPC\\] Dean: Hello (?<player>[A-Za-z0-9_]{1,16})\\?$",
+      "zh_tw": "[NPC] {NPC_DEAN}（Dean）：哈囉，${player}？",
+      "sample_en": "[NPC] Dean: Hello O_Frost_O?"
+    },
+    {
+      "regex": "^\\[NPC\\] Suus: Thank you so much (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_SUUS}（Suus）：真的非常謝謝你，${player}！",
+      "sample_en": "[NPC] Suus: Thank you so much O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Suus: Thanks for finding his toy again, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_SUUS}（Suus）：謝謝你再次幫他找回玩具，${player}！",
+      "sample_en": "[NPC] Suus: Thanks for finding his toy again, O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Chief Scorn: (?<player>[A-Za-z0-9_]{1,16}) I am in your debt\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_CHIEF_SCORN}（Chief Scorn）：${player}，我欠你一個人情。",
+      "sample_en": "[NPC] Chief Scorn: O_Frost_O I am in your debt."
+    },
+    {
+      "regex": "^\\[NPC\\] Captain Ahone: (?<player>[A-Za-z0-9_]{1,16})! Perfect timing\\.?$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_CAPTAIN_AHONE}（Captain Ahone）：${player}！你來得正是時候。",
+      "sample_en": "[NPC] Captain Ahone: O_Frost_O! Perfect timing"
+    },
+    {
+      "regex": "^\\[NPC\\] Maxwell: I've learned this power myself, (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {NPC_MAXWELL}（Maxwell）：這股力量我也已經親自掌握了，${player}。",
+      "sample_en": "[NPC] Maxwell: I've learned this power myself, O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Wizardman: What could (?<player>[A-Za-z0-9_]{1,16}) be thinking right now\\?$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_WIZARDMAN}（Wizardman）：${player} 現在心裡究竟在想些什麼呢？",
+      "sample_en": "[NPC] Wizardman: What could O_Frost_O be thinking right now?"
+    },
+    {
+      "regex": "^\\[NPC\\] Pesthunter Pamela: Great! I've been meaning to reforge (?<item>.+?) for a while now\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_PESTHUNTER_PAMELA}（Pesthunter Pamela）：太好了！我早就想重鑄 ${item} 好一陣子了。",
+      "sample_en": "[NPC] Pesthunter Pamela: Great! I've been meaning to reforge Biohazard Helmet for a while now."
+    },
+    {
+      "regex": "^\\[NPC\\] Fann: ✆ \\[#(?<slot>\\d+)\\] (?<training>.+?) (?<pet>.+?) has concluded and is now \\[Lvl (?<level>\\d+)\\]$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_FANN}（Fann）：✆ [#${slot}] ${training} 的 ${pet} 已完成訓練，現在達到 [Lvl ${level}]！",
+      "sample_en": "[NPC] Fann: ✆ [#1] Ultra Training Golden Dragon has concluded and is now [Lvl 200]"
+    },
+    {
+      "regex": "^\\[NPC\\] Rabbit Uncle: (?<player>[A-Za-z0-9_]{1,16})\\.\\.\\.you have to hire me\\. Please\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_RABBIT_UNCLE}（Rabbit Uncle）：${player}……你一定要僱用我。求你了。",
+      "sample_en": "[NPC] Rabbit Uncle: O_Frost_O...you have to hire me. Please."
+    },
+    {
+      "regex": "^\\[NPC\\] Sun Gecko: Let us train together, (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {BOSS_SUN_GECKO}（Sun Gecko）：我們一起切磋修煉吧，${player}。",
+      "sample_en": "[NPC] Sun Gecko: Let us train together, O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Dante Goon: (?<player>[A-Za-z0-9_]{1,16}) worst$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_DANTE_GOON}（Dante Goon）：${player} 最爛了",
+      "sample_en": "[NPC] Dante Goon: O_Frost_O worst"
+    },
+    {
+      "regex": "^\\[NPC\\] Resident Neighbor: Maybe I have to talk to the King about him\\. He is going too far\\. I think the current King is (?<king>[A-Za-z]+)\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_RESIDENT_NEIGHBOR}（Resident Neighbor）：也許我得去向國王反映他的事了，他實在太過分。我記得現任國王是 ${king}。",
+      "sample_en": "[NPC] Resident Neighbor: Maybe I have to talk to the King about him. He is going too far. I think the current King is Brammor."
+    },
+    {
+      "regex": "^\\[NPC\\] Ludleth: I'm glad we are in agreement, (?<player>[A-Za-z0-9_]{1,16})\\. Meet me in the Hub, we'll discuss our business then\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_LUDLETH}（Ludleth）：很高興我們達成共識，${player}。到主城找我，我們再詳談這筆生意。",
+      "sample_en": "[NPC] Ludleth: I'm glad we are in agreement, O_Frost_O. Meet me in the Hub, we'll discuss our business then."
+    },
+    {
+      "regex": "^\\[NPC\\] Ludleth: Pleasure seeing you again, (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_LUDLETH}（Ludleth）：很高興再次見到你，${player}！",
+      "sample_en": "[NPC] Ludleth: Pleasure seeing you again, O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Ludleth: Pleasure seeing you again, (?<player>[A-Za-z0-9_]{1,16})\\. I have a fine offer for you\\.\\.\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_LUDLETH}（Ludleth）：很高興再次見到你，${player}。我有個不錯的提議要給你……",
+      "sample_en": "[NPC] Ludleth: Pleasure seeing you again, O_Frost_O. I have a fine offer for you..."
+    },
+    {
+      "regex": "^\\[NPC\\] Hunter Billy: Done deal! Enjoy the (?<shard>.+?), my dude!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_HUNTER_BILLY}（Hunter Billy）：成交！好好享用這塊 ${shard} 吧，老兄！",
+      "sample_en": "[NPC] Hunter Billy: Done deal! Enjoy the Sea Emperor, my dude!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>Agatha|Jaeger|Alan|Albert|David Hunterborough|Oden|Auryon|Swoop|Kysha): (?<player>[A-Za-z0-9_]{1,16})! Have you talked to Hina at the front of the island to get your hands on a Heart of the Forest\\?$",
+      "zh_tw": "[NPC] ${npc}：${player}！你去島嶼入口找過{DIALOGUE_NPC_HINA}（Hina）領取「森林之心（Heart of the Forest）」了嗎？",
+      "sample_en": "[NPC] Agatha: O_Frost_O! Have you talked to Hina at the front of the island to get your hands on a Heart of the Forest?",
+      "capture_tokens": {
+        "npc": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] Kysha: Hi (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_KYSHA}（Kysha）：嗨，${player}！",
+      "sample_en": "[NPC] Kysha: Hi O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): Take this Metal Detector to scavenge the ground for lost items!$",
+      "zh_tw": "[NPC] ${keeper}：拿著這台金屬探測器（Metal Detector），去地上搜尋失落的遺物吧！",
+      "sample_en": "[NPC] Keeper of Gold: Take this Metal Detector to scavenge the ground for lost items!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): Return the items to their rightful owners to gain a reward!$",
+      "zh_tw": "[NPC] ${keeper}：將遺物物歸原主即可獲得獎勵！",
+      "sample_en": "[NPC] Keeper of Gold: Return the items to their rightful owners to gain a reward!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): Excellent! You have returned the Scavenged (?<item>Emerald Hammer|Lapis Sword|Diamond Axe|Golden Hammer) to it's rightful place!$",
+      "zh_tw": "[NPC] ${keeper}：太好了！你已將遺落的 ${item} 歸還原處！",
+      "sample_en": "[NPC] Keeper of Gold: Excellent! You have returned the Scavenged Golden Hammer to it's rightful place!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): Use your Metal Detector to find the remaining items!$",
+      "zh_tw": "[NPC] ${keeper}：用你的金屬探測器（Metal Detector）找出剩下的遺物吧！",
+      "sample_en": "[NPC] Keeper of Diamond: Use your Metal Detector to find the remaining items!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): You have already restored this Dwarf's Scavenged (?<item>Emerald Hammer|Lapis Sword|Diamond Axe|Golden Hammer)!$",
+      "zh_tw": "[NPC] ${keeper}：你已經歸還這位矮人遺落的 ${item} 了！",
+      "sample_en": "[NPC] Keeper of Emerald: You have already restored this Dwarf's Scavenged Emerald Hammer!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): Use your Metal Detector to find the rest of the items!$",
+      "zh_tw": "[NPC] ${keeper}：用你的金屬探測器（Metal Detector）尋找其餘遺物吧！",
+      "sample_en": "[NPC] Keeper of Lapis: Use your Metal Detector to find the rest of the items!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): You found all of the items! Behold\\.\\.\\. the Jade Crystal!$",
+      "zh_tw": "[NPC] ${keeper}：你找齊了所有遺物！看吧……翡翠水晶（Jade Crystal）！",
+      "sample_en": "[NPC] Keeper of Gold: You found all of the items! Behold... the Jade Crystal!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): You haven't placed the Jade Crystal yet!$",
+      "zh_tw": "[NPC] ${keeper}：你還沒放置翡翠水晶（Jade Crystal）呢！",
+      "sample_en": "[NPC] Keeper of Gold: You haven't placed the Jade Crystal yet!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): Go to the Crystal Nucleus to place it!$",
+      "zh_tw": "[NPC] ${keeper}：前往{LOC_CRYSTAL_NUCLEUS}（Crystal Nucleus）將它放上去吧！",
+      "sample_en": "[NPC] Keeper of Gold: Go to the Crystal Nucleus to place it!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): You have already placed the Jade Crystal!$",
+      "zh_tw": "[NPC] ${keeper}：你已經放好翡翠水晶（Jade Crystal）了！",
+      "sample_en": "[NPC] Keeper of Gold: You have already placed the Jade Crystal!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
+    },
+    {
+      "regex": "^\\[NPC\\] (?<keeper>Keeper of (?:Gold|Diamond|Emerald|Lapis)): Come back when you need to collect it again!$",
+      "zh_tw": "[NPC] ${keeper}：下次需要再領取時再來找我吧！",
+      "sample_en": "[NPC] Keeper of Gold: Come back when you need to collect it again!",
+      "capture_tokens": {
+        "keeper": "npc"
+      }
     }
   ],
   "capture_token_sets": {
@@ -24641,7 +25769,25 @@
       "Zodd": "DIALOGUE_NPC_ZODD",
       "Zog": "NPC_ZOG",
       "Ävaeìkx": "DIALOGUE_NPC_VAE_KX",
-      "☣ Sick Farmer ☣": "DIALOGUE_NPC_SICK_FARMER"
+      "☣ Sick Farmer ☣": "DIALOGUE_NPC_SICK_FARMER",
+      "Wither King": "DIALOGUE_NPC_THE_WITHER_KING",
+      "Frog Livid": "BOSS_FROG_LIVID",
+      "Purple Livid": "BOSS_PURPLE_LIVID",
+      "Doctor Livid": "BOSS_DOCTOR_LIVID",
+      "Scream Livid": "BOSS_SCREAM_LIVID",
+      "Smile Livid": "BOSS_SMILE_LIVID",
+      "Hockey Livid": "BOSS_HOCKEY_LIVID",
+      "Crossed Livid": "BOSS_CROSSED_LIVID",
+      "Arcade Livid": "BOSS_ARCADE_LIVID",
+      "Vendetta Livid": "BOSS_VENDETTA_LIVID",
+      "Angler Marvin": "DIALOGUE_NPC_ANGLER_MARVIN",
+      "Election Official": "DIALOGUE_NPC_ELECTION_OFFICIAL",
+      "Scorpius' Lawyer": "DIALOGUE_NPC_SCORPIUS_LAWYER",
+      "Nancy": "DIALOGUE_NPC_NANCY",
+      "Keeper of Gold": "DIALOGUE_NPC_KEEPER_OF_GOLD",
+      "Keeper of Diamond": "DIALOGUE_NPC_KEEPER_OF_DIAMOND",
+      "Keeper of Emerald": "DIALOGUE_NPC_KEEPER_OF_EMERALD",
+      "Keeper of Lapis": "DIALOGUE_NPC_KEEPER_OF_LAPIS"
     },
     "collection": {
       "Acacia Log": "DIALOGUE_ITEM_ACACIA_LOG",
@@ -25607,6 +26753,12 @@
       "Peony Bracelet": "ITEM_PEONY_BRACELET",
       "Peony Belt": "ITEM_PEONY_BELT",
       "Fermento Helmet": "ITEM_FERMENTO_HELMET"
+    },
+    "divan_scavenged": {
+      "Emerald Hammer": "ITEM_SCAVENGED_EMERALD_HAMMER",
+      "Lapis Sword": "ITEM_SCAVENGED_LAPIS_SWORD",
+      "Diamond Axe": "ITEM_SCAVENGED_DIAMOND_AXE",
+      "Golden Hammer": "ITEM_SCAVENGED_GOLDEN_HAMMER"
     }
   },
   "review_patterns": {

@@ -27,7 +27,7 @@ public class DialogueDictionary {
     private static final Pattern COLOR_STRIP_PATTERN = Pattern.compile("§[0-9a-fklmnorA-FKLMNOR]");
     private static final Pattern OUTER_FORMAT_PATTERN = Pattern.compile("^((?:\\s|§[0-9a-fklmnorA-FKLMNOR])*)(.*?)((?:\\s|§[0-9a-fk-orA-FK-OR])*)$", Pattern.DOTALL);
     private static final Pattern NPC_PREFIX_PATTERN = Pattern.compile(
-            "^((?:§[0-9a-fklmnorA-FKLMNOR])*)\\[NPC\\]((?:\\s|§[0-9a-fklmnorA-FKLMNOR])+)([^:：\\n]+?)((?:§[0-9a-fklmnorA-FKLMNOR])*)([:：](?:\\s|§[0-9a-fklmnorA-FKLMNOR])*(.*))?$",
+            "^((?:§[0-9a-fklmnorA-FKLMNOR])*)\\[(NPC|BOSS)\\]((?:\\s|§[0-9a-fklmnorA-FKLMNOR])+)([^:：\\n]+?)((?:§[0-9a-fklmnorA-FKLMNOR])*)([:：](?:\\s|§[0-9a-fklmnorA-FKLMNOR])*(.*))?$",
             Pattern.DOTALL
     );
     private static final Pattern BRACKET_OPTION_PATTERN = Pattern.compile("^\\[([^\\[\\]]{2,})\\]$");
@@ -281,7 +281,7 @@ public class DialogueDictionary {
 
         if (core.isEmpty()) return raw;
         String cleanCore = normalizeKey(core);
-        if (cleanCore.isEmpty() || cleanCore.equals("[NPC]")) {
+        if (cleanCore.isEmpty() || cleanCore.equals("[NPC]") || cleanCore.equals("[BOSS]")) {
             return raw;
         }
 
@@ -334,7 +334,7 @@ public class DialogueDictionary {
 
         if (core.isEmpty()) return raw;
         String cleanCore = normalizeKey(core);
-        if (cleanCore.isEmpty() || cleanCore.equals("[NPC]") || countAsciiLetters(cleanCore) < 3) {
+        if (cleanCore.isEmpty() || cleanCore.equals("[NPC]") || cleanCore.equals("[BOSS]") || countAsciiLetters(cleanCore) < 3) {
             return raw;
         }
 
@@ -380,22 +380,23 @@ public class DialogueDictionary {
         Matcher npcMatcher = NPC_PREFIX_PATTERN.matcher(core);
         if (npcMatcher.matches()) {
             String npcTagColor = npcMatcher.group(1);
-            String postTagSpace = npcMatcher.group(2);
-            String rawNpcName = npcMatcher.group(3);
-            String preColonColor = npcMatcher.group(4);
-            String colonAndBody = npcMatcher.group(5);
-            String rawBody = npcMatcher.group(6);
+            String speakerTag = npcMatcher.group(2);
+            String postTagSpace = npcMatcher.group(3);
+            String rawNpcName = npcMatcher.group(4);
+            String preColonColor = npcMatcher.group(5);
+            String colonAndBody = npcMatcher.group(6);
+            String rawBody = npcMatcher.group(7);
 
             String translatedNpc = translateNpcName(rawNpcName.trim());
             if (colonAndBody == null) {
                 if (!translatedNpc.equals(rawNpcName.trim())) {
-                    return npcTagColor + "[NPC]" + postTagSpace + translatedNpc + preColonColor;
+                    return npcTagColor + "[" + speakerTag + "]" + postTagSpace + translatedNpc + preColonColor;
                 }
             } else {
                 String colonSep = extractColonPrefix(colonAndBody, rawBody);
                 String translatedBody = rawBody != null ? translateDialogueBody(rawBody) : "";
                 if (!translatedNpc.equals(rawNpcName.trim()) || (rawBody != null && !translatedBody.equals(rawBody))) {
-                    return npcTagColor + "[NPC]" + postTagSpace + translatedNpc + preColonColor + colonSep + translatedBody;
+                    return npcTagColor + "[" + speakerTag + "]" + postTagSpace + translatedNpc + preColonColor + colonSep + translatedBody;
                 }
             }
         }
@@ -518,6 +519,17 @@ public class DialogueDictionary {
 
     private static String normalizeKey(String text) {
         String stripped = stripColor(text);
+        if (stripped.indexOf('\u2019') >= 0 || stripped.indexOf('\u2018') >= 0
+                || stripped.indexOf('\u201C') >= 0 || stripped.indexOf('\u201D') >= 0
+                || stripped.indexOf('\u2026') >= 0 || stripped.indexOf('\u00A0') >= 0) {
+            stripped = stripped
+                    .replace('\u2019', '\'')
+                    .replace('\u2018', '\'')
+                    .replace('\u201C', '"')
+                    .replace('\u201D', '"')
+                    .replace("\u2026", "...")
+                    .replace('\u00A0', ' ');
+        }
         return MULTI_SPACE.matcher(stripped.trim()).replaceAll(" ");
     }
 
