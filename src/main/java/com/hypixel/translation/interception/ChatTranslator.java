@@ -22,7 +22,7 @@ import java.util.regex.Pattern;
  */
 public final class ChatTranslator {
     private static final Pattern COLOR_CODE_PATTERN = Pattern.compile("§[0-9a-fk-or]", Pattern.CASE_INSENSITIVE);
-    private static final Pattern NPC_PREFIX_PATTERN = Pattern.compile("^\\[(?:NPC|BOSS)\\](?:\\s+.*|$)");
+    private static final Pattern NPC_PREFIX_PATTERN = Pattern.compile("^\\[(?:NPC|BOSS|STATUE)\\](?:\\s+.*|$)");
     private static final Pattern BRACKET_OPTION_PATTERN = Pattern.compile("^\\[[^\\]]{1,120}\\]$");
     private static final Pattern NON_DIALOGUE_TAG_PATTERN = Pattern.compile(
             "^\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3}|OWNER|GUILD|PARTY|CO-OP|OFFICER|HSBTR)\\b.*",

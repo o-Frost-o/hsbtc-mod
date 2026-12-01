@@ -5760,7 +5760,6 @@
     "[NPC] Calvin: Hey, you're a familiar face!": "[NPC] {NPC_CALVIN}（Calvin）：嘿！這不是相當眼熟的老面孔嗎？",
     "[NPC] Calvin: I don't have any Returning Player Rewards for you right now. Thanks for playing SkyBlock!": "[NPC] {NPC_CALVIN}：不過眼下這回剛好沒有新的「回歸玩家專屬獎勵」能頒發給你就是啦——總之萬分感念長久支持暢玩 SkyBlock！",
     "You can't place blocks on public islands!": "公共島嶼範圍內禁止隨意放置方塊！",
-    "A Crafting Table can be accessed via your SkyBlock Menu or with \\/craft!": "透過 {UI_SKYBLOCK_MENU} 或輸入 \\/craft 即可開啟工作台（Crafting Table）！",
     "[BOSS] Bonzo: Gratz for making it this far, but I’m basically unbeatable.": "[BOSS] {BOSS_BONZO}：恭喜你們闖到這裡啦，不過我可是幾乎無敵的。",
     "[BOSS] Bonzo: I don't even need to fight, this is the life!": "[BOSS]{BOSS_BONZO}：我連出手都不必，這才叫享受！",
     "[BOSS] Bonzo: I can summon lots of undead! Check this out.": "[BOSS]{BOSS_BONZO}：我能召喚一大群不死族！看好了。",
@@ -6023,7 +6022,6 @@
     "[BOSS] Sadan: Rest in peace.": "[BOSS] {BOSS_SADAN}（Sadan）：安息吧。",
     "[BOSS] Sadan: NOOOOOOOOO!!! THIS IS IMPOSSIBLE!!": "[BOSS] {BOSS_SADAN}（Sadan）：不——！！！這不可能！！",
     "[BOSS] Sadan: FATHER, FORGIVE ME!!!": "[BOSS] {BOSS_SADAN}（Sadan）：父親，請原諒我！！！",
-    "You currently have one or more Legacy Items in your inventory or sacks that are no longer used throughout the game! Exchange them in the Legacy Trades menu, accessed through \\/legacytrades!": "你目前的物品欄或收納袋中含有一件或多件已於遊戲中停用的舊版物品！可輸入 \\/legacytrades 開啟「舊版交易（Legacy Trades）」選單進行兌換！",
     "[NPC] Alchemist: ✆ You have less warts than I have on my face!": "[NPC] {DIALOGUE_NPC_ALCHEMIST}：✆ 你身上的疣還沒我臉上的多呢！",
     "[NPC] Amelia: You seem like quite the social butterfly!": "[NPC] {DIALOGUE_NPC_AMELIA}（Amelia）：瞧你這副左右逢源的模樣，在人群之中必定是一位相當活躍的「{SKILL_SOCIAL}達人」吧！",
     "[NPC] Amelia: Why not buy some social items for your island?": "[NPC] {DIALOGUE_NPC_AMELIA}：何不順道為「{LOC_YOUR_ISLAND}」挑選添購幾件充滿魅力的{SKILL_SOCIAL}互動飾物呢？",
@@ -6592,7 +6590,6 @@
     "[NPC] Biblio: Not everything in this world is immediately obvious.": "[NPC] {DIALOGUE_NPC_BIBLIO}（Biblio）：在這個世界，有些事可不是一眼就能看明白的。",
     "[NPC] Biblio: I've dedicated my life to collecting all the information I can about this place.": "[NPC] {DIALOGUE_NPC_BIBLIO}（Biblio）：我這一輩子，都在盡力收集關於這個地方的資訊。",
     "[NPC] Biblio: Keep your eye out for anyone with ⚑ GUIDE above their head. They tend to have useful information!": "[NPC] {DIALOGUE_NPC_BIBLIO}（Biblio）：留意頭上有「⚑ GUIDE」標記的人，他們通常知道些有用的事！",
-    "[NPC] Biblio: You can use \\/guides to view all of the guides you've learned about.": "[NPC] {DIALOGUE_NPC_BIBLIO}（Biblio）：用 /guides 就能查看你已讀過的所有指南。",
     "[NPC] Bingo: It's time to play SkyBlock Bingo!": "[NPC] {DIALOGUE_NPC_BINGO}：該玩 SkyBlock 賓果活動啦！",
     "[NPC] Bingo: If you join, you have 7 days to complete as many tasks as you can on a fresh, temporary profile!": "[NPC] {DIALOGUE_NPC_BINGO}：加入後，你有 7 天時間用全新的臨時檔案盡量多完成幾項任務！",
     "[NPC] Bingo: Complete personal tasks and work towards Community Goals to earn Bingo Points.": "[NPC] {DIALOGUE_NPC_BINGO}：完成個人任務並推進社群目標，即可賺取賓果點數。",
@@ -6681,61 +6678,59 @@
     "[NPC] Brigette: Welcome to the Security Hall. It's the place for all safety matters.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：歡迎來到{LOC_SECURITY_HALL}（Security Hall）。這裡負責各種安全事務。",
     "[NPC] Brigette: I believe Elizabeth has already introduced you to what we do.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：我想{NPC_ELIZABETH}（Elizabeth）應該已經跟你說過我們在做什麼了。",
     "[NPC] Brigette: The goal of the Safety Squad is to keep SkyBlock safe, and it starts with you.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：{FACTION_SAFETY_SQUAD}（Safety Squad）的任務是守護 SkyBlock 的安全。第一步就從你做起。",
-    "Select an option: [Who, me?]": "選擇一個選項：［我嗎？］",
+    "Select an option: [Who, me?]": "選擇一個選項：[我嗎？]",
     "[NPC] Brigette: Yes, you!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：沒錯，就是你！",
     "[NPC] Brigette: If everyone is aware of the importance of safety, the number of safety-related incidents would greatly decrease.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：如果大家都知道安全有多重要，出事的機會就少多了。",
-    "Select an option: [What is a safety-related incident anyway?]": "選擇一個選項：［什麼叫安全事故？］",
+    "Select an option: [What is a safety-related incident anyway?]": "選擇一個選項：[什麼叫安全事故？]",
     "[NPC] Brigette: I'm glad you asked.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：問得好。",
     "[NPC] Brigette: On one hand, it is very important to do things to keep yourself as safe as possible.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：平常多留意周遭，照顧好自己，這很重要。",
     "[NPC] Brigette: Stay indoors when there's a thunderstorm, wear a safety hat while at a construction site, washing your hands frequently while in a hospital...": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：打雷下雨時待在室內、進工地戴安全帽、在醫院勤洗手……",
     "[NPC] Brigette: These are all examples of physical safety.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：這些都是為了保護人身安全。",
     "[NPC] Brigette: Today, however, we will be focused on something that's also very important.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：今天我們要聊另一件同樣重要的事。",
     "[NPC] Brigette: That being - Account Safety.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：那就是帳號安全。",
-    "Select an option: [What's the point of Account Safety?]": "選擇一個選項：［為什麼要注意帳號安全？］",
+    "Select an option: [What's the point of Account Safety?]": "選擇一個選項：[為什麼要注意帳號安全？]",
     "[NPC] Brigette: Imagine logging in to SkyBlock and finding that all your belongings have disappeared.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：想像一下，你一登入 SkyBlock，發現自己的東西全都不見了。",
     "[NPC] Brigette: Or even worse, trying to log into your Minecraft account but finding yourself locked out.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：更糟的是，你想登入 Minecraft，發現自己的帳號已經進不去了。",
     "[NPC] Brigette: The point of Account Safety is to prevent this from happening.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：保護帳號，就是為了避免這種事發生。",
-    "Select an option: [I don't want to lose my account!]": "選擇一個選項：［我可不想失去帳號！］",
+    "Select an option: [I don't want to lose my account!]": "選擇一個選項：[我可不想失去帳號！]",
     "[NPC] Brigette: And that's why you should pay close attention to today's briefing.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：所以今天的說明要仔細聽喔。",
     "[NPC] Brigette: SkyBlock has a lot of players.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：SkyBlock 有很多玩家。",
     "[NPC] Brigette: You will meet a lot of them throughout playing SkyBlock.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：你在遊戲裡會遇到各式各樣的人。",
     "[NPC] Brigette: You could even make some very good friends!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：說不定還能交到幾個好朋友！",
     "[NPC] Brigette: However, not everyone is here to make friends.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：不過，並不是每個人都來交朋友的。",
     "[NPC] Brigette: Some of them are here to steal your coins, items, or even your account!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：有些人是為了偷走你的{UI_COINS}（Coins）、道具，甚至你的帳號！",
-    "Select an option: [That doesn't sound good.]": "選擇一個選項：［聽起來不太妙。］",
+    "Select an option: [That doesn't sound good.]": "選擇一個選項：[聽起來不太妙。]",
     "[NPC] Brigette: Of course it doesn't.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：當然不妙啦。",
     "[NPC] Brigette: Rule number 1, never trust strangers on the internet.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：第一條守則，別輕信網路上的陌生人。",
     "[NPC] Brigette: Strangers are people you just met. You don't know who they are.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：才剛認識的人就是陌生人。你還不知道對方是誰。",
-    "Select an option: [Stranger danger, understood.]": "選擇一個選項：［小心陌生人，知道了。］",
+    "Select an option: [Stranger danger, understood.]": "選擇一個選項：[小心陌生人，知道了。]",
     "[NPC] Brigette: If someone approaches you, they very likely want something from you.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：有人主動來找你，很可能是想從你這裡得到什麼。",
     "[NPC] Brigette: What looks like a seemingly innocent request could lead to you losing your account.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：看起來沒什麼的一個請求，也可能讓你丟了帳號。",
     "[NPC] Brigette: The most common way to lose your account is by opening suspicious links.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：最常見的帳號被盜原因，就是開了可疑的連結。",
     "[NPC] Brigette: If someone sends a link in chat, chances are they are trying to steal your account.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：如果有人在聊天裡貼連結，對方有可能是想偷你的帳號。",
-    "Select an option: [I'm not stupid enough to open a random link!]": "選擇一個選項：［我才不會笨到隨便點連結！］",
+    "Select an option: [I'm not stupid enough to open a random link!]": "選擇一個選項：[我才不會笨到隨便點連結！]",
     "[NPC] Brigette: I'm sure you're not!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：我相信你不會！",
     "[NPC] Brigette: The thing is, the evil people who steal accounts will try to catch you off guard.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：問題是，想偷帳號的人會挑你沒防備的時候下手。",
     "[NPC] Brigette: They try to make you open links in situations where it seems reasonable.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：他們會把場面布置得很合理，讓你覺得點開也無妨。",
     "[NPC] Brigette: Or situations where you're distracted, or least suspecting a scam.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：或挑你在忙別的事，最不容易想到這是騙局的時候。",
-    "Select an option: [C'mon, I'm sure it's not thaaat complicated.]": "選擇一個選項：［拜託，哪有那——麼複雜。］",
+    "Select an option: [C'mon, I'm sure it's not thaaat complicated.]": "選擇一個選項：[拜託，哪有那——麼複雜。]",
     "[NPC] Brigette: A way hackers can gain your trust is by messaging you from an account they've already hacked.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：盜帳號的人可能用已經被他們偷走的帳號傳訊息，好取得你的信任。",
     "[NPC] Brigette: If it looks like your friend sent you that message, you'd be inclined to trust them more, right?": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：看起來像你朋友傳的，你就比較容易相信，對不對？",
     "[NPC] Brigette: Then when you click the link they send you...": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：等你點開他們傳的連結……",
     "[NPC] Brigette: Just like that, your account is gone.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：就這樣，你的帳號沒了。",
-    "Select an option: [Brigette, you're quite scary.]": "選擇一個選項：［{DIALOGUE_NPC_BRIGETTE}（Brigette），你有點可怕耶。］",
+    "Select an option: [Brigette, you're quite scary.]": "選擇一個選項：[{DIALOGUE_NPC_BRIGETTE}（Brigette），你有點可怕耶。]",
     "[NPC] Brigette: Scary I am indeed.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：我的確挺可怕的。",
     "[NPC] Brigette: But losing your account is an even scarier proposition.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：不過，丟了帳號更可怕。",
     "[NPC] Brigette: Anyways.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：好啦，說回正題。",
     "[NPC] Brigette: We were talking about links, and how you should be very careful when clicking on links.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：剛剛講到連結。點開前，一定要多留個心眼。",
-    "[NPC] Brigette: If you ever receive a suspicious message in-game, you should report the player with the \\/report command.": "[NPC] {DIALOGUE_NPC_BRIGETTE}：若你在遊戲中收到任何可疑訊息，請務必使用 /report 指令檢舉該名玩家。",
-    "Select an option: [The \\/report command. Noted.]": "請選擇一個選項：[\\/report 指令，我記下了。]",
     "[NPC] Brigette: The dangers of clicking unverified links is not limited to within SkyBlock.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：沒查證就點開連結，這種危險不只在 SkyBlock 裡才有。",
     "[NPC] Brigette: It's something that applies all over the internet, really.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：整個網路上都一樣。",
     "[NPC] Brigette: There are some situations where you may encounter suspicious links for SkyBlock outside of the game itself.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：離開遊戲，你也可能遇到跟 SkyBlock 有關的可疑連結。",
-    "Select an option: [Links for SkyBlock outside SkyBlock? Like what?]": "選擇一個選項：［遊戲外也有 SkyBlock 的連結？比方說？］",
+    "Select an option: [Links for SkyBlock outside SkyBlock? Like what?]": "選擇一個選項：[遊戲外也有 SkyBlock 的連結？比方說？]",
     "[NPC] Brigette: For example, you may be trying to download a mod for SkyBlock.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：比方說，你想下載一個 SkyBlock 模組。",
     "[NPC] Brigette: Or perhaps, you're linked a page to someone's SkyBlock profile, to check out their stats or something.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：或者有人傳來某位玩家的 SkyBlock 檔案頁面，讓你看看他的數值之類的。",
     "[NPC] Brigette: While it's unlikely that these links are bad, you should be careful when clicking them, and try your best to verify whether they're trustworthy.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：這些連結通常沒問題，但點之前還是要小心，盡量查清楚能不能信。",
-    "Select an option: [I will be careful when clicking on links, I promise!]": "選擇一個選項：［我保證，點連結前一定會小心！］",
+    "Select an option: [I will be careful when clicking on links, I promise!]": "選擇一個選項：[我保證，點連結前一定會小心！]",
     "[NPC] Brigette: That's the spirit!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：這就對了！",
     "RING... RING...": "鈴……鈴……",
     "RING... RING... RING...": "鈴……鈴……鈴……",
@@ -6744,7 +6739,7 @@
     "[NPC] Charlotte: It's Charlotte, not Salad!!": "[NPC] {DIALOGUE_NPC_CHARLOTTE}（Charlotte）：是{DIALOGUE_NPC_CHARLOTTE}（Charlotte），不是沙拉！！",
     "[NPC] Brigette: Well that's not good!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：這可不太妙！",
     "[NPC] Brigette: I hope you both are okay.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：希望你們兩個都沒事。",
-    "Select an option: [I'm good, thanks.]": "選擇一個選項：［我沒事，謝謝。］",
+    "Select an option: [I'm good, thanks.]": "選擇一個選項：[我沒事，謝謝。]",
     "[NPC] Brigette: New recruit, you may use my chair for now.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：新人，你先坐我的椅子吧。",
     "[NPC] Brigette: Be right back!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：我馬上回來！",
     "[NPC] Brigette: STOP RIGHT THERE!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：站住！",
@@ -6754,18 +6749,18 @@
     "[NPC] Jimmy: You haven't seen the last of me!": "[NPC] {DIALOGUE_NPC_JIMMY}（Jimmy）：別以為這樣就完了！",
     "[NPC] Brigette: I'm so sorry about putting you in danger like that.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：真抱歉，剛才害你差點遇上危險。",
     "[NPC] Brigette: Are you alright?": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：你還好嗎？",
-    "Select an option: [What just happened?]": "選擇一個選項：［剛才是怎麼回事？］",
+    "Select an option: [What just happened?]": "選擇一個選項：[剛才是怎麼回事？]",
     "[NPC] Brigette: Jimmy is currently wanted for twelve counts of scamming and five more counts of assault.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：{DIALOGUE_NPC_JIMMY}（Jimmy）因為 12 起詐騙案和另外 5 起攻擊事件，現在正被通緝。",
     "[NPC] Brigette: Who knows what he could have done to you.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：誰知道他本來會對你做什麼。",
     "[NPC] Brigette: I heard you were going to trade with Jimmy?": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：聽說你剛才差點跟{DIALOGUE_NPC_JIMMY}（Jimmy）交易？",
-    "Select an option: [Yeah].": "選擇一個選項：［對。］",
+    "Select an option: [Yeah].": "選擇一個選項：[對。]",
     "[NPC] Brigette: Lucky for you, he couldn't pull off his scam within the Security Hall.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：還好，他在{LOC_SECURITY_HALL}（Security Hall）裡沒辦法下手。",
     "[NPC] Brigette: Jimmy wanted you to trade outside so that he wouldn't get caught.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：{DIALOGUE_NPC_JIMMY}（Jimmy）想約你到外面交易，這樣才不會被抓到。",
-    "Select an option: [How does this scam work?]": "選擇一個選項：［他打算怎麼騙我？］",
+    "Select an option: [How does this scam work?]": "選擇一個選項：[他打算怎麼騙我？]",
     "[NPC] Brigette: Jimmy would show you his \"very cool gauntlets\" in the trading menu.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：{DIALOGUE_NPC_JIMMY}（Jimmy）會先在交易介面亮出他那雙「超酷的護手」。",
     "[NPC] Brigette: When you attempt to accept the trade, he would quickly swap it to something much cheaper.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：你正要接受交易時，他就會立刻換成便宜很多的東西。",
     "[NPC] Brigette: If the trade goes through, you'd be stuck with the cheaper item!": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：要是交易完成，你就只能拿到那件便宜貨了！",
-    "Select an option: [Yikes.]": "選擇一個選項：［天啊。］",
+    "Select an option: [Yikes.]": "選擇一個選項：[天啊。]",
     "[NPC] Brigette: There are many other forms of these scams.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：這一類的騙法還有很多。",
     "[NPC] Brigette: Some people will set frequently used items up for auctions at a high price, hoping that someone accidentally clicks on them.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：有人會把常用道具以高價掛上拍賣，等著玩家不小心點下去。",
     "[NPC] Brigette: Some people will pretend they can help you reforge something, then just steal your item once you handed it over to them.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：有人會假裝能幫你重鑄。道具一交出去，他就直接拿走。",
@@ -6791,7 +6786,6 @@
     "@ Add the player on discord and ask for the invite link there.": "@ 在 Discord 加對方好友，再請對方把邀請連結傳給你。",
     "Brigette: DON'T DO THAT! You should not accept discord invites from players - they can be used to steal your account information.": "{DIALOGUE_NPC_BRIGETTE}（Brigette）：千萬別這麼做！別接受玩家傳來的 Discord 邀請，有人會用它偷取你的帳號資料。",
     "Brigette: DON'T DO THAT! Adding people you don't know on Discord is generally not a good idea.": "{DIALOGUE_NPC_BRIGETTE}（Brigette）：千萬別這麼做！在 Discord 加不認識的人為好友，通常不是好主意。",
-    "[NPC] Brigette: YOU GOT IT! You can report the player with the \\/report command, followed by the player's username.": "[NPC] {DIALOGUE_NPC_BRIGETTE}：答對了！只要輸入「/report 玩家ID」指令，就能檢舉該名玩家。",
     "account. What should you do?": "帳號。你該怎麼做？",
     "@ Register for an account and log in.": "@ 註冊帳號，再登入。",
     "@ Use a linked account (Google, Facebook etc.) to log in.": "@ 用已連結的帳號登入，例如 Google 或 Facebook。",
@@ -6864,13 +6858,10 @@
     "Enjoy your Sowdust!": "這些{CURRENCY_SOWDUST}（Sowdust）就給你啦！",
     "Enjoy your Copper!": "這些{UI_COPPER}（Copper）就給你啦！",
     "Gave your Garden # experience!": "已為你的{LOC_THE_GARDEN}（The Garden）增加 # 點經驗值！",
-    "[NPC] Centauri: Froggers tip: use \\/centauri": "[NPC] {DIALOGUE_NPC_CENTAURI}：呱呱小撇步——輸入 /centauri 就對了！",
-    "[NPC] Centauri: Pro tip: use \\/centauri": "[NPC] {DIALOGUE_NPC_CENTAURI}：高階玩家祕訣——輸入 /centauri！",
     "[NPC] Centauri: Check out the Museum if you haven't already!": "[NPC] {DIALOGUE_NPC_CENTAURI}（Centauri）：如果還沒去過，記得去{UI_MUSEUM}（Museum）看看！",
     "[NPC] Centauri: The Hub has that new car smell!": "[NPC] {DIALOGUE_NPC_CENTAURI}（Centauri）：{LOC_SKYBLOCK_HUB}（Hub）聞起來有股新車味！",
     "[NPC] Centauri: Things look a lot nicer from up here!": "[NPC] {DIALOGUE_NPC_CENTAURI}（Centauri）：從這裡往下看，風景好看多了！",
     "[NPC] Centauri: It's a fishing update!": "[NPC] {DIALOGUE_NPC_CENTAURI}（Centauri）：這次更新的是{SKILL_FISHING}（Fishing）！",
-    "[NPC] Centauri: MMMMMMMMM... (pro tip: use \\/centauri)": "[NPC] {DIALOGUE_NPC_CENTAURI}：唔唔唔唔唔……（高階玩家祕訣：輸入 /centauri）",
     "[NPC] Centauri: Visit Vincent at his house to the left of the Colosseum when you are approaching it from the west to learn about new Dyes!": "[NPC] {DIALOGUE_NPC_CENTAURI}（Centauri）：從西邊走近{LOC_COLOSSEUM}（Colosseum）時，{DIALOGUE_NPC_VINCENT}（Vincent）家就在左手邊。去找他聊聊新的染料吧！",
     "[NPC] Centauri: The Community Center has received a fresh coat of paint, many Mayors have received new perks, and Foxy is now hosting a Carnival!": "[NPC] {DIALOGUE_NPC_CENTAURI}（Centauri）：{LOC_COMMUNITY_CENTER}（Community Center）換了新裝，好幾位{UI_MAYOR}（Mayor）有了新政見，{MAYOR_FOXY}（Foxy）也辦起了{EVENT_CARNIVAL}（Carnival）！",
     "[NPC] Centauri: Play the Chocolate Factory!": "[NPC] {DIALOGUE_NPC_CENTAURI}（Centauri）：去玩玩{UI_CHOCOLATE_FACTORY}（Chocolate Factory）吧！",
@@ -8477,7 +8468,7 @@
     "[NPC] Elizabeth: ✆ Give me a call back or swing by the Community Center in person to get your hands on it!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：✆ 打回來給我，或親自來一趟{LOC_COMMUNITY_CENTER}（Community Center），就有機會買到喔！",
     "[NPC] Elizabeth: ✆ Okay, bye now!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：✆ 好啦，掰掰！",
     "[NPC] Elizabeth: How's your day?": "[NPC] {NPC_ELIZABETH}（Elizabeth）：今天過得怎麼樣？",
-    "Select an option: [It was quite a hectic day.]": "選擇一個選項：［今天實在有點忙亂。］",
+    "Select an option: [It was quite a hectic day.]": "選擇一個選項：[今天實在有點忙亂。]",
     "You tell Elizabeth about what happened today.": "你把今天發生的事告訴了{NPC_ELIZABETH}（Elizabeth）。",
     "[NPC] Elizabeth: That's rough, buddy.": "[NPC] {NPC_ELIZABETH}（Elizabeth）：辛苦你了，朋友。",
     "[NPC] Elizabeth: Sorry for roping you into all of this.": "[NPC] {NPC_ELIZABETH}（Elizabeth）：真不好意思，把你也捲進來了。",
@@ -8492,7 +8483,7 @@
     "[NPC] Elizabeth: It grants you skill wisdom to level skills faster, for one.": "[NPC] {NPC_ELIZABETH}（Elizabeth）：比方說，它會提高各項技能的智慧，讓你更快提升技能等級。",
     "[NPC] Elizabeth: Take a good look at the Booster Cookie perks, you're in for a doozy.": "[NPC] {NPC_ELIZABETH}（Elizabeth）：記得看看{ITEM_BOOSTER_COOKIE}（Booster Cookie）的加成，裡頭有不少好東西喔。",
     "[NPC] Elizabeth: If you're looking for more Booster Cookies, you can buy them from me with SkyBlock Gems!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：還想要{ITEM_BOOSTER_COOKIE}（Booster Cookie）的話，可以用{CURRENCY_SKYBLOCK_GEMS}（SkyBlock Gems）來跟我買！",
-    "Select an option: [Okay!]": "選擇一個選項：［好！］",
+    "Select an option: [Okay!]": "選擇一個選項：[好！]",
     "[NPC] Elizabeth: Eating a Booster Cookie also gives you the ability to earn Bits.": "[NPC] {NPC_ELIZABETH}（Elizabeth）：吃下{ITEM_BOOSTER_COOKIE}（Booster Cookie）後，你還能開始賺取{UI_BITS}（Bits）。",
     "[NPC] Elizabeth: You can spend your Bits in my Bits shop to purchase many useful items.": "[NPC] {NPC_ELIZABETH}（Elizabeth）：你可以拿{UI_BITS}（Bits）到我的{UI_BITS_SHOP}（Bits Shop）換許多實用道具。",
     "[NPC] Elizabeth: That should be good enough regarding the Booster Cookie. I hope you enjoy using it!": "[NPC] {NPC_ELIZABETH}（Elizabeth）：關於{ITEM_BOOSTER_COOKIE}（Booster Cookie）就介紹到這裡，希望你用得開心！",
@@ -8849,7 +8840,6 @@
     "HEY! You swapped to the Green skin!": "嘿！你換上了「綠色」造型！",
     "HEY! You swapped to the Lime skin!": "嘿！你換上了「青檸」造型！",
     "[NPC] Fishing Merchant: Good choice! You can equip that beauty by right-clicking it while it's in your hand.": "[NPC] {DIALOGUE_NPC_FISHING_MERCHANT}（Fishing Merchant）：好眼光！手持這件絕佳裝備按下右鍵，就能立刻穿戴上身囉。",
-    "[NPC] Fishing Merchant: Or, you can type \\/equipment to access your equipment menu.": "[NPC] {DIALOGUE_NPC_FISHING_MERCHANT}：或者，你也可以輸入 \\/equipment 來開啟裝備選單。",
     "[NPC] Fear Mongerer: Each Spooky Festival, the top Candy-collecting players can earn even spookier rewards!": "[NPC] {DIALOGUE_NPC_FEAR_MONGERER}（Fear Mongerer）：每逢驚悚節，收集最多糖果的名列前茅者，還能抱回更令人毛骨悚然的大獎！",
     "[NPC] Fear Mongerer: ✆ You want to be able to call me anytime?": "[NPC] {DIALOGUE_NPC_FEAR_MONGERER}（Fear Mongerer）：✆ 你想隨時隨地打電話喚我出來？",
     "[NPC] Fear Mongerer: ✆ Well that's not possible, I'm only available at night.": "[NPC] {DIALOGUE_NPC_FEAR_MONGERER}（Fear Mongerer）：✆ 那可辦不到——我只在夜幕低垂時分現身應答。",
@@ -8912,7 +8902,6 @@
     "[NPC] Enid: Using Bait is important to get better results!": "[NPC] {DIALOGUE_NPC_ENID}（Enid）：想收穫更誘人的漁獲，懂得搭配「魚餌（Bait）」可是關鍵！",
     "[NPC] Enid: My favorite kind is Dark Bait because I prefer fishing at night.": "[NPC] {DIALOGUE_NPC_ENID}：我個人最中意的是「黑暗魚餌（Dark Bait）」，因為我特別偏愛趁夜垂釣的寧靜時光。",
     "[NPC] Enid: Angler Angus knows a lot more about Bait than I do. I think he's fishing somewhere along this river if you're interested in learning more.": "[NPC] {DIALOGUE_NPC_ENID}：「{DIALOGUE_NPC_ANGLER_ANGUS}（Angler Angus）」對魚餌門道懂得比我深得多。他這會兒大概就在這條河岸某處拋竿，你有興趣大可去向他討教！",
-    "[NPC] Enid: I know that Gavin uses \\/scg instead of looking in his Fishing Skill menu.": "[NPC] {DIALOGUE_NPC_ENID}：我知道 {DIALOGUE_NPC_GAVIN}（Gavin）都偷用 /scg 指令，根本懶得打開{SKILL_FISHING}技能選單查看。",
     "[NPC] Enid: He thinks he's being sneaky, but everyone knows about it.": "[NPC] {DIALOGUE_NPC_ENID}：他還自以為掩飾得天衣無縫，其實大夥全都心照不宣。",
     "[NPC] Enid: Little does he know, I use it too!": "[NPC] {DIALOGUE_NPC_ENID}：殊不知，其實我平常也照用不誤呢！",
     "[NPC] Enid: The Backwater Bayou has all sorts of wild Sea Creatures native to the area.": "[NPC] {DIALOGUE_NPC_ENID}（Enid）：{LOC_BACKWATER_BAYOU}棲息著各種奇形怪狀的當地原生海洋生物。",
@@ -8975,7 +8964,6 @@
     "[NPC] Feast Baker Scott: ✆ But if you have enough Kernels, I'm sure I could make an exception.": "[NPC] {DIALOGUE_NPC_FEAST_BAKER_SCOTT}：✆ ……不過嘛，要是你帶來的「果仁（Kernels）」數量夠誠意，我想通融破個例倒也不是不行！",
     "You found Fortis Glyph!": "你尋獲了「強壯符印（Fortis Glyph）」！",
     "You found Firmitas Glyph!": "你尋獲了「堅固符印（Firmitas Glyph）」！",
-    "You have unlocked the Farming Toolkit! Access it with \\/farmingtoolkit": "你已解鎖農耕工具箱！輸入 /farmingtoolkit 即可開啟。",
     "You have already unlocked this toolkit!": "你早就已經解鎖這套農耕工具包了！",
     "You haven't unlocked the Farming Toolkit yet!": "你尚未解鎖「{SKILL_FARMING}工具包（Farming Toolkit）」！",
     "[NPC] Frosty: Welcome to the Jerry's Workshop.": "[NPC] {DIALOGUE_NPC_FROSTY}（Frosty）：叮叮噹！熱烈歡迎來到冬雪飄飛、歡笑不歇的「傑瑞工坊（Jerry's Workshop）」！",
@@ -9139,7 +9127,6 @@
     "[NPC] Gavin: Mum's making us read, but I'd rather be out fishing with pa.": "[NPC] {DIALOGUE_NPC_GAVIN}（Gavin）：媽整天逼著我們幾個孩子抱書猛啃，可我真正想做的事明明是跟著老爸一塊兒出門去{SKILL_FISHING}呀。",
     "[NPC] Gavin: For my reading this week, I'm reading the Sea Creature Guide.": "[NPC] {DIALOGUE_NPC_GAVIN}：既然非讀不可，這禮拜我就挑了這本《海洋生物指南（Sea Creature Guide）》當課外讀物。",
     "[NPC] Gavin: You can access it through the Fishing Skill menu.": "[NPC] {DIALOGUE_NPC_GAVIN}：你平時從「{SKILL_FISHING}技能（Fishing Skill）」{UI_MENU}裡頭也能點進去翻閱它喔。",
-    "[NPC] Gavin: Don't tell mum this, but I just use \\/scg to open it.": "[NPC] {DIALOGUE_NPC_GAVIN}：別跟老媽說，其實我平常都是直接輸入 /scg 來打開的。",
     "[NPC] Gavin: It's useful to explain which Sea Creatures can be found where, and what treasures they drop!": "[NPC] {DIALOGUE_NPC_GAVIN}：這冊圖鑑實用得不得了，不僅寫明了哪片水域藏著哪種海洋魔物，連牠們會掉出什麼寶物也記得一清二楚呢！",
     "HOODIE! You swapped to the Deep Ocean skin!": "連帽風格！你換上了「深海」造型！",
     "HOODIE! You swapped to the Ocean skin!": "連帽風格！你換上了「海洋」造型！",
@@ -9498,7 +9485,6 @@
     "[NPC] Gwynnie: Before I can get Fishing, I have to make sure I understand the fish themselves.": "[NPC] {DIALOGUE_NPC_GWYNNIE}（Gwynnie）：在正式揮竿投入「{SKILL_FISHING}」世界以前，我總習慣先確保自己徹底讀懂魚兒們的習性才安心。",
     "[NPC] Gwynnie: There are 4 Fishing stats you need to know about.": "[NPC] {DIALOGUE_NPC_GWYNNIE}：這當中共有 4 項關鍵的{SKILL_FISHING}屬性是你無論如何也必須熟悉掌握的。",
     "[NPC] Gwynnie: Here, read my notes!": "[NPC] {DIALOGUE_NPC_GWYNNIE}：來吧——把這疊我寫滿心得的筆記拿去仔細讀一讀！",
-    "You placed a Trap near a Shard location! (#\\/5 traps placed)": "你在碎片出沒點附近設置了陷阱！(已設置 #\\/5 個陷阱)",
     "HUNT - # of your Hunting Traps caught something!": "{SKILL_HUNTING}收網！你佈下的 {SKILL_HUNTING} 陷阱（Hunting Traps）中有 # 座成功捕獲獵物了！",
     "You also picked up the trap and it got sent to your Hunting Toolkit!": "你順勢收起了這座{CATEGORY_TRAP}，它已自動歸位送進你的「{SKILL_HUNTING}工具包（Hunting Toolkit）」！",
     "[NPC] Ian: Have you ever wanted a more fulfilling SkyBlock experience?": "[NPC] {DIALOGUE_NPC_IAN}（Ian）：閣下可曾思索過，讓自己的 SkyBlock 冒險歷程變得更有成就感與充實分量嗎？",
@@ -9578,8 +9564,6 @@
     "[NPC] Jerry: In my opinion, Magma Cubes are just fiery slimes.": "[NPC] {NPC_JERRY}（Jerry）：依我看啊，岩漿立方怪只不過是燒起來的史萊姆罷了。",
     "[NPC] Jerry: Villagers tend to have cool trades!": "[NPC] {NPC_JERRY}（Jerry）：村民那邊經常有相當特別的交易清單喔！",
     "[NPC] Jerry: This is not my realm. I must return. Thank you.": "[NPC] {NPC_JERRY}（Jerry）：這並非我所屬的界域，我得先行告辭了，謝啦。",
-    "[NPC] Jerry: Your SkyBlock island is part of a much larger universe... [1\\/2]": "[NPC] {NPC_JERRY}：你的空島只是更龐大宇宙的一小部分…… [1\\/2]",
-    "[NPC] Jerry: Wait, how did I get here? [2\\/2]": "[NPC] {NPC_JERRY}：等等，我是怎麼到這裡的？ [2\\/2]",
     "[NPC] Jerry: Jerry.": "[NPC] {NPC_JERRY}（Jerry）：{NPC_JERRY}（Jerry）。",
     "[NPC] Jerry: Jerry?": "[NPC] {NPC_JERRY}（Jerry）：{NPC_JERRY}（Jerry）？",
     "[NPC] Jerry: Jerry!": "[NPC] {NPC_JERRY}（Jerry）：{NPC_JERRY}（Jerry）！",
@@ -10934,7 +10918,6 @@
     "PETAL! You swapped to the Lily skin!": "花瓣飄舞！你換上了「百合」造型！",
     "PETAL! You swapped to the Sunflower skin!": "花瓣飄舞！你換上了「向日葵」造型！",
     "PETAL! You swapped to the Marigold skin!": "花瓣飄舞！你換上了「萬壽菊」造型！",
-    "You have the maximum number of this block allowed on your island. (#\\/1000)": "你在此島嶼上放置此種方塊已達上限。(#\\/1000)",
     "STAT ALERT! Farming Fortune doesn't work on your Private Island! Try farming in Public Islands or The Garden instead! [I GET IT]": "屬性機制警示！「{STAT_FARMING_FORTUNE}」在「{LOC_PRIVATE_ISLAND}」上並不生效！想大豐收的話請轉往公共島嶼或「{LOC_THE_GARDEN}」盡情耕作！ [我知道了]",
     "You can't place that here! Everyone is friendly!": "此處不必擺設這種驅魔蠟燭——這裡的每位居民與訪客可全都友善和氣得很呢！",
     "[NPC] Resistance Leader: The sun will rise again!": "[NPC] {DIALOGUE_NPC_RESISTANCE_LEADER}（Resistance Leader）：黑夜終將過去——黎明的旭日必會再度耀眼升起！",
@@ -11185,7 +11168,6 @@
     "[NPC] Jacquelle: I know that!": "[NPC] {DIALOGUE_NPC_JACQUELLE_RIFT_NPC}（Jacquelle）：那我早就心裡有數了啦！",
     "[NPC] Jacquelle: I'm so glad you found him!": "[NPC] {DIALOGUE_NPC_JACQUELLE_RIFT_NPC}（Jacquelle）：總之能尋回牠的蹤跡，我真是欣喜若狂！",
     "[NPC] Jacquelle: It's soul fractured into 9 parts when we crossed into the Rift.": "[NPC] {DIALOGUE_NPC_JACQUELLE_RIFT_NPC}（Jacquelle）：我們跨進{LOC_THE_RIFT}（The Rift）時，牠的靈魂碎成了 9 片。",
-    "[NPC] Jacquelle: I've been living in this cabin with 1\\/9th of Montezuma for an eternity now.": "[NPC] {DIALOGUE_NPC_JACQUELLE}：我和蒙特祖瑪（Montezuma）那 1\\/9 的殘魂已經在這間小屋裡相守了漫長歲月。",
     "[NPC] Jacquelle: Find all parts of Montezuma's soul so I can enjoy a full cat again!": "[NPC] {DIALOGUE_NPC_JACQUELLE_RIFT_NPC}（Jacquelle）：把{PET_MONTEZUMA}（Montezuma）的靈魂找齊吧，這樣我就又能有一隻完整的貓了！",
     "You unlocked the Montezuma pet in your SkyBlock Menu!": "你已在{UI_SKYBLOCK_MENU}（SkyBlock Menu）解鎖寵物{PET_MONTEZUMA}（Montezuma）！",
     "[NPC] Jacquelle: Have you found all of Montezuma's soul yet?": "[NPC] {DIALOGUE_NPC_JACQUELLE_RIFT_NPC}（Jacquelle）：{PET_MONTEZUMA}（Montezuma）的靈魂都找齊了嗎？",
@@ -12148,7 +12130,7 @@
     "[NPC] Tyashoi Alchemist: Well, last time my strategy worked really well.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：上次我的策略效果很好。",
     "[NPC] Tyashoi Alchemist: It was a genius plan to be fair.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：說真的，那是個天才才想得出來的計畫。",
     "[NPC] Tyashoi Alchemist: So I'll go with a similar strategy this year.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：所以今年我打算採用類似的策略。",
-    "Select an option: [Of course!] [Can you at least explain what the Great Spook is...]": "選擇一個選項：［當然！］［你能不能至少說說{EVENT_GREAT_SPOOK}（The Great Spook）是什麼……］",
+    "Select an option: [Of course!] [Can you at least explain what the Great Spook is...]": "選擇一個選項：[當然！] [你能不能至少說說{EVENT_GREAT_SPOOK}（The Great Spook）是什麼……]",
     "[NPC] Tyashoi Alchemist: I'll reward you if you give me the proper ingredients.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：只要你帶來正確的材料，我就會給你報酬。",
     "[NPC] Tyashoi Alchemist: There is no time to explain.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：沒時間解釋了。",
     "[NPC] Tyashoi Alchemist: Anyways, I'll reward you if you give me the proper ingredients.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：總之，只要你帶來正確的材料，我就會給你報酬。",
@@ -12209,7 +12191,7 @@
     "[NPC] Tyashoi Alchemist: Here we go.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：來吧。",
     "[NPC] Tyashoi Alchemist: I hope this cow didn't suffer.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：希望這頭牛沒受什麼苦。",
     "[NPC] Tyashoi Alchemist: Knowing you, I don't know what to expect anymore.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：以我對你的了解，我也不敢期待什麼了。",
-    "Select an option: [Are you making progress at least?]": "選擇一個選項：［至少有進展了吧？］",
+    "Select an option: [Are you making progress at least?]": "選擇一個選項：[至少有進展了吧？]",
     "[NPC] Tyashoi Alchemist: Of course I am.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：當然有。",
     "[NPC] Tyashoi Alchemist: Look! Brown slashes!": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：快看！褐色的劃痕！",
     "[NPC] Tyashoi Alchemist: We are going in the right direction.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：看來我們走對方向了。",
@@ -12231,17 +12213,17 @@
     "[NPC] Tyashoi Alchemist: Well well well.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：哎呀呀。",
     "[NPC] Tyashoi Alchemist: Looks like I saved the world once again.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：看來我又拯救了世界一次。",
     "[NPC] Tyashoi Alchemist: This should give us enough time to prepare for The Great Spook.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：這下應該有足夠的時間為{EVENT_GREAT_SPOOK}（The Great Spook）做準備了。",
-    "Select an option: [I don't understand, aren't we done?]": "選擇一個選項：［我不懂。我們不是做完了嗎？］",
+    "Select an option: [I don't understand, aren't we done?]": "選擇一個選項：[我不懂。我們不是做完了嗎？]",
     "[NPC] Tyashoi Alchemist: Done?": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：做完了？",
     "[NPC] Tyashoi Alchemist: Oh, no no no.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：喔，不不不。",
     "[NPC] Tyashoi Alchemist: The Great Spook will come, it cannot be stopped.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：{EVENT_GREAT_SPOOK}（The Great Spook）終究會降臨，誰也擋不住。",
     "[NPC] Tyashoi Alchemist: I simply delayed it.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：我只是把它往後推了一點。",
     "[NPC] Tyashoi Alchemist: This time I'm going to need a burger.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：這一次，我需要一個漢堡。",
     "[NPC] Tyashoi Alchemist: It's, hmm, quite important you see.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：這個嘛……說來還挺重要的。",
-    "Select an option: [You want me to cook for you now?]": "選擇一個選項：［你現在還想叫我煮給你吃？］",
+    "Select an option: [You want me to cook for you now?]": "選擇一個選項：[你現在還想叫我煮給你吃？]",
     "[NPC] Tyashoi Alchemist: No no, not cook, just bring me the ingredients.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：不用不用，不用煮。把材料帶來就好。",
     "[NPC] Tyashoi Alchemist: Oh and no tomatoes please, and no pickles, I hate them.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：喔，別放番茄，也別放酸黃瓜。我討厭這兩樣東西。",
-    "Select an option: [This isn't very healthy...]": "選擇一個選項：［這好像不太健康……］",
+    "Select an option: [This isn't very healthy...]": "選擇一個選項：[這好像不太健康……]",
     "[NPC] Tyashoi Alchemist: Who asked?": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：誰問你了？",
     "You bought Great Spook Artifact!": "你買下了{ITEM_GREAT_SPOOK_ARTIFACT}（Great Spook Artifact）！",
     "[NPC] Tyashoi Alchemist: You know, all things considered, I've had worse assistants before.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：整體來說嘛，我也遇過比你更糟的助手。",
@@ -12312,11 +12294,11 @@
     "[NPC] Tyashoi Alchemist: And when I say \"we\", I mean \"I\".": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：我說的「我們」，意思是「我」。",
     "[NPC] Tyashoi Alchemist: I'm the only one who can do anything about it.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：只有我能做點什麼。",
     "[NPC] Tyashoi Alchemist: Everyone else is profoundly useless.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：其他人都派不上半點用場。",
-    "Select an option: [Yes] [Huh?]": "選擇一個選項：［好］［蛤？］",
+    "Select an option: [Yes] [Huh?]": "選擇一個選項：[好] [蛤？]",
     "[NPC] Tyashoi Alchemist: Anyways, I'm going to need a list of ingredients.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：總之，我需要清單上的那些材料。",
     "[NPC] Tyashoi Alchemist: Last time, I tried to combat Spook with more Spook.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：上次我想以驚悚對抗驚悚。",
     "[NPC] Tyashoi Alchemist: This time I am going with a different approach.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：這次我要換個做法。",
-    "Select an option: [I can help] [I still don't know what The Great Spook is...]": "選擇一個選項：［我可以幫忙］［我還是不知道{EVENT_GREAT_SPOOK}（The Great Spook）是什麼……］",
+    "Select an option: [I can help] [I still don't know what The Great Spook is...]": "選擇一個選項：[我可以幫忙] [我還是不知道{EVENT_GREAT_SPOOK}（The Great Spook）是什麼……]",
     "[NPC] Tyashoi Alchemist: Furthermore, if I go down, you'll go down with me. Understand?": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：再說，我要是出事，你也會跟著遭殃。懂嗎？",
     "[NPC] Tyashoi Alchemist: Well, well, well.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：哎呀呀。",
     "[NPC] Tyashoi Alchemist: Honestly, I would get that ingredient myself but my legs are not as good anymore.": "[NPC] {DIALOGUE_NPC_TYASHOI_ALCHEMIST}（Tyashoi Alchemist）：我也想親自去找那樣材料。不過老實說，我的腿腳已經沒以前靈活了。",
@@ -12560,13 +12542,11 @@
     "[NPC] Ubik Von Neumann: One of the boxes holds an IQ Point.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}（Ubik Von Neumann）：其中唯一一只箱盒裡藏有「智商點數（IQ Point）」；",
     "[NPC] Ubik Von Neumann: But the other two are empty.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：而其餘兩只則全然是空的。",
     "[NPC] Ubik Von Neumann: You may only open one of the boxes.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：這局之中，你最終僅擁有開啟一只箱盒的權限。",
-    "[NPC] Ubik Von Neumann: You selected the [first\\/second\\/third] box.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你選定了第 [first\\/second\\/third] 個盒子。",
     "[NPC] Ubik Von Neumann: Hopefully you didn't think too much about this choice, as it is quite irrelevant.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}（Ubik Von Neumann）：盼望你剛才沒為這第一步選盒消耗過多腦細胞——反正打從一開始怎麼選其實都無關緊要。",
     "[NPC] Ubik Von Neumann: I myself know where the IQ Point is. Watch as I open a box that I know is empty.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：畢竟身為莊家的我早對「智商點數」置於何處瞭若指掌——瞧好囉，且看我故意先掀開其中一只確定必為空盒的箱子。",
     "[NPC] Ubik Von Neumann: As the empty box stands revealed, consider your next move carefully.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：眼下這只空盒已攤開在眾人面前；接下來這至關重要的一手抉擇，還請細細推敲一番。",
     "[NPC] Ubik Von Neumann: Will you keep the box you opened, or will you switch to the other?": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你決定頑固死守起初先選的那只盒子，還是果斷動手改換成另一只？",
     "[NPC] Ubik Von Neumann: Please choose the box you want to open.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：請從剩餘選項中指出你最終決意揭曉的箱盒。",
-    "[NPC] Ubik Von Neumann: You chose the [first\\/second\\/third] box. Let's open another box.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你選擇了第 [first\\/second\\/third] 個盒子。我們再開另一個盒子吧。",
     "[NPC] Ubik Von Neumann: This box is already opened.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}（Ubik Von Neumann）：……這個箱子早已掀開驗證過是空的了。",
     "[NPC] Ubik Von Neumann: You may not have 100 IQ after all...": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：看這反應……搞不好你連原本說好的 100 智商門檻都堪憂呀……",
     "[NPC] Ubik Von Neumann: You have chosen to keep the box you originally selected.": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}（Ubik Von Neumann）：看來你已打定主意，決意堅持原本最初選定的那只箱盒。",
@@ -13151,7 +13131,6 @@
     "[NPC] Alixer: Come to me if you want some Potion Effects to help you in your journey!": "[NPC] {DIALOGUE_NPC_ALIXER}：想在賓果旅程中獲得藥水效果的幫助，就來找我！",
     "[NPC] Alixer: I can give you better effects depending on your Bingo Level.": "[NPC] {DIALOGUE_NPC_ALIXER}：你的賓果等級越高，我能提供的效果就越好。",
     "[NPC] Alixer: Splish...": "[NPC] {DIALOGUE_NPC_ALIXER}（Alixer）：啪嘰……水花一濺——",
-    "BUFF! You have gained [potion effect]! Press TAB or type \\/effects to view your active effects!": "增益！你獲得了 [potion effect]！按下 TAB 或輸入 \\/effects 查看你目前的生效效果！",
     "[NPC] Alixer: Splash...": "[NPC] {DIALOGUE_NPC_ALIXER}：啪啦……靈藥漫開——",
     "[NPC] Alixer: Sploosh!": "[NPC] {DIALOGUE_NPC_ALIXER}：嘩啦啦！大功告成！",
     "[NPC] Alixer: Good Luck!!": "[NPC] {DIALOGUE_NPC_ALIXER}：祝你一路好運連連、戰無不勝！！",
@@ -13331,10 +13310,6 @@
     "[NPC] Mazakala: Please leave us alone.": "[NPC] {DIALOGUE_NPC_MAZAKALA}（Mazakala）：還請快步挪開，讓我們好好把機密推演談個水落石出。",
     "[NPC] Arbadak: You are being very rude.": "[NPC] {DIALOGUE_NPC_ARBADAK}（Arbadak）：閣下如此不知進退的舉動實屬無禮至極。",
     "[NPC] Mazakala: You are being very rude.": "[NPC] {DIALOGUE_NPC_MAZAKALA}（Mazakala）：執意打擾老學者清談實屬太過無禮了！",
-    "☄ You placed an Arachne's Calling! (1\\/4)": "☄ 你放下了「阿拉克妮的呼喚（Arachne's Calling）」！(1\\/4)",
-    "☄ You placed an Arachne's Calling! (2\\/4)": "☄ 你放下了「阿拉克妮的呼喚（Arachne's Calling）」！(2\\/4)",
-    "☄ You placed an Arachne's Calling! (3\\/4)": "☄ 你放下了「阿拉克妮的呼喚（Arachne's Calling）」！(3\\/4)",
-    "☄ You placed an Arachne's Calling! Something is awakening! (4\\/4)": "☄ 你放下了「阿拉克妮的呼喚（Arachne's Calling）」！某股力量正在甦醒！(4\\/4)",
     "☄ You placed an Arachne's Crystal! Something is awakening!": "☄ 你獻上了一顆「阿拉克妮水晶（Arachne's Crystal）」！某股駭人的存在正在深處甦醒……",
     "$[c]SkyBlock 0.23.2 Release Candidate": "$[c]SkyBlock 0.23.2 正式候選發布版本（Release Candidate）",
     "$[c]SkyBlock 0.19.12 Update": "$[c]SkyBlock 0.19.12 版本大型更新",
@@ -13349,7 +13324,6 @@
     "[NPC] Angler Angus: Fish Bait seems to give a really effective ☂ Fishing Speed boost!": "[NPC] {DIALOGUE_NPC_ANGLER_ANGUS}：這批魚餌用起來特別給力，能實打實地提升你的 ☂ {STAT_FISHING_SPEED}（Fishing Speed）呢！",
     "[NPC] Angler Angus: All Baits serve some specialized purpose, so be sure to keep some on you at all times!": "[NPC] {DIALOGUE_NPC_ANGLER_ANGUS}：每一款魚餌各自都有獨門妙用，出門冒險時記得隨時在身邊多備上幾種才保險！",
     "[NPC] Angler Angus: If you have any questions about Bait, you can view my Bait Guide at any time!": "[NPC] {DIALOGUE_NPC_ANGLER_ANGUS}：日後要是對任何魚餌的門道還有疑問，隨時回來翻閱我寫的《魚餌圖鑑指南》準沒錯！",
-    "[NPC] Angler Angus: You can also use \\/bait as a shortcut if you aren't feeling like paying me a visit!": "[NPC] {DIALOGUE_NPC_ANGLER_ANGUS}：如果懶得特地跑來找我，也能隨時輸入 /bait 捷徑指令查看喔！",
     "[NPC] Argofay Doorholder: You can enter here only if you obtained the Supreme Timecharm.": "[NPC] {DIALOGUE_NPC_ARGOFAY_DOORHOLDER}（Argofay Doorholder）：唯獨已經取得「至高時光護符（Supreme Timecharm）」的旅者，方具備資格踏進這扇大門。",
     "[NPC] Argofay Doorholder: Oh! Very well then, you may enter.": "[NPC] {DIALOGUE_NPC_ARGOFAY_DOORHOLDER}：喔喔！既然如此便毫無異議了，請儘管步入其中吧。",
     "[NPC] Argofay Doorholder: Wizardman is waiting for you in his bureau.": "[NPC] {DIALOGUE_NPC_ARGOFAY_DOORHOLDER}：{DIALOGUE_NPC_WIZARDMAN}早就在他那間事務局裡頭恭候你大駕囉。",
@@ -14529,7 +14503,6 @@
     "[NPC] Don Expresso: THIS OLD MITHRIL IS STALE! DON'T EVER FEED THIS TO ME AGAIN!": "[NPC] {DIALOGUE_NPC_DON_EXPRESSO}（Don Expresso）：這批秘銀都放不新鮮了！以後別再拿這種東西給我吃！",
     "# Tasty Mithril pieces were removed from a different event!": "已移除 # 塊來自其他{UI_EVENT}的{ITEM_TASTY_MITHRIL}（Tasty Mithril）！",
     "[NPC] Don Expresso: I FORGOT TO BRING A SNACK": "[NPC] {DIALOGUE_NPC_DON_EXPRESSO}（Don Expresso）：我忘了帶點心！",
-    "[NPC] Don Expresso: 0\\/10, WOULD NOT RECOMMEND, TAKING TOO LONG": "[NPC] {DIALOGUE_NPC_DON_EXPRESSO}：0/10 負評，絕不推薦，出餐未免也等太久了！",
     "[NPC] Don Expresso: WHAT ARE YOU GUYS WAITING FOR": "[NPC] {DIALOGUE_NPC_DON_EXPRESSO}（Don Expresso）：你們還在等什麼？",
     "[NPC] Don Expresso: I AM LEAVING A BAD RATING FOR THIS PLACE ON MINEADVISOR": "[NPC] {DIALOGUE_NPC_DON_EXPRESSO}（Don Expresso）：我要去{SITE_MINEADVISOR}（MineAdvisor）給這裡留負評。",
     "[NPC] Don Expresso: I WANT TO SPEAK TO YOUR MANAGER": "[NPC] {DIALOGUE_NPC_DON_EXPRESSO}（Don Expresso）：我要找你們經理！",
@@ -14743,7 +14716,6 @@
     "You feel a tremor from beneath the earth!": "你感覺到地底傳來一陣震動！",
     "The ground begins to shake as an End Stone Protector rises from below!": "大地驟然轟鳴震顫——一尊巍峨巨大的「終界石守護者（End Stone Protector）」正自地底深處破土崛起！",
     "[NPC] Fetchur: im looking for some stuff, dont remember the name tbh": "[NPC] {DIALOGUE_NPC_FETCHUR}（Fetchur）：我在找個東西，說真的，我忘了它叫什麼",
-    "[NPC] Fetchur: its\\/theyre [Fetchur's hint]": "[NPC] {DIALOGUE_NPC_FETCHUR}：就是那玩意兒嘛——[{DIALOGUE_NPC_FETCHUR}的提示]",
     "[NPC] Fetchur: you didnt find my things yet?": "[NPC] {DIALOGUE_NPC_FETCHUR}（Fetchur）：還沒找到我要的東西喔？",
     "[NPC] Fetchur: i didnt ask for this bro": "[NPC] {DIALOGUE_NPC_FETCHUR}（Fetchur）：欸，我要的又不是這個",
     "[NPC] Fetchur: why you giving me something completely different": "[NPC] {DIALOGUE_NPC_FETCHUR}（Fetchur）：你怎麼拿個八竿子打不著的東西來",
@@ -14765,7 +14737,6 @@
     "[NPC] Fafnir: They should be in their shack up in the trees.": "[NPC] {DIALOGUE_NPC_FAFNIR}：這時候人多半正待在高高架在林梢樹冠間那座專屬木屋裡。",
     "[NPC] Fafnir: They're always working there.": "[NPC] {DIALOGUE_NPC_FAFNIR}：他幾乎一年四季都窩在樹屋上埋頭擺弄煉金坩堝呢。",
     "SOUL! You unlocked an Enigma Soul!": "靈魂覺醒！你解鎖了一顆謎語之魂（Enigma Soul）！",
-    "You have found #\\/52 Souls in the Rift Dimension!": "你已在虛空裂隙次元尋獲 #\\/52 顆靈魂！",
     "Your Enigma Cloak now has +#ф Rift Time!": "你的謎團斗篷（Enigma Cloak）現已獲得 +#ф {STAT_RIFT_TIME}！",
     "THANKFUL! You received an Ephemeral Gratitude for accepting": "感激涕零！你獲頒了一枚「短暫的謝意（Ephemeral Gratitude）」，只因你接應並完成",
     "a commission so quickly!": "一樁訪客委託的動作實在太神速了！",
@@ -14809,7 +14780,6 @@
     "[NPC] Finance Rabbit: Nothing to see here.": "[NPC] {DIALOGUE_NPC_FINANCE_RABBIT}（Finance Rabbit）：機密帳冊重地閒人止步——這兒半點沒什麼值得你伸長脖子窺探的好看內容。",
     "[NPC] Finance Rabbit: We went to school for this.": "[NPC] {DIALOGUE_NPC_FINANCE_RABBIT}（Finance Rabbit）：別瞎懷疑專業——我們可全是實實在在拿著頂尖商學院文憑歷練出身的財務兔喔！",
     "YUM! You ate a Feast Burger with a Side of Deepfries!": "油香四溢！你大口吃下了這份飽足感破表的「盛宴漢堡配炸薯條（Feast Burger with a Side of Deepfries）」！",
-    "You have consumed #\\/5 Feast Burgers.": "你已享用 #\\/5 份饗宴漢堡。",
     "[NPC] Gerald: Hmm, you're not quite ready yet.": "[NPC] {DIALOGUE_NPC_GERALD}（Gerald）：唔……瞧你的火候好像還差那麼一截呢。",
     "[NPC] Gerald: Go talk to the Fishing Merchant in the Fishing Outpost, get geared up, and get fishin'!": "[NPC] {DIALOGUE_NPC_GERALD}：先去釣魚哨站找「釣魚商人（Fishing Merchant）」打點好裝備，動身去甩幾竿吧！",
     "[NPC] Gerald: Come back once you've reached Fishing Skill V and I'll tell you how you can get to a new island!": "[NPC] {DIALOGUE_NPC_GERALD}：等你把{SKILL_FISHING}技能練到等級 V 再回來找我，到時候我就告訴你如何前往一座全新島嶼！",
@@ -15240,8 +15210,6 @@
     "[NPC] Guildford: There is some fantastic scenery around this land. I like to race back and forth!": "[NPC] {DIALOGUE_NPC_GUILDFORD}：這片大陸四周盡是令人屏息的絕美景致——我平日最愛的娛樂便是在其間穿梭競速！",
     "[NPC] Guildford: You can speak to me any time and I'll set up a race with the settings you choose.": "[NPC] {DIALOGUE_NPC_GUILDFORD}：無論何時只要來與我攀談，我都能依你指定的{UI_SETTINGS}為閣下即時架設一場專屬競速賽。",
     "[NPC] Guildford: If you do well in the races I will reward you!": "[NPC] {DIALOGUE_NPC_GUILDFORD}：只要你在競速中跑出亮眼佳績，我便會大方獻上相應豐厚獎賞！",
-    "You dug out a Griffin Burrow! (#\\/4)": "你挖出了一個獅鷲洞穴！ (#\\/4)",
-    "You finished the Griffin burrow chain! (4\\/4)": "你完成了獅鷲洞穴鏈！ (4\\/4)",
     "Wow! You dug out # coins!": "漂亮！你一鏟子掘出了 # 枚閃亮硬幣！",
     "Defeat the burrow defenders in order to dig it!": "必須先行解決守護此地穴的神話魔物，方能進一步開挖寶藏！",
     "Danger! You dug out a [mob]!": "小心危險！你竟然一鍬刨出了一頭 [mob]！",
@@ -18798,7 +18766,6 @@
     "Requires the last 3 digits of pi to enter!": "必須唸出圓周率（π）的最後三位數字方可踏入此地！",
     "Requires fishing for update to enter!": "必須釣起並盼到下次版本大更新上線（fishing for update）方可踏入此地！",
     "Requires Vampiric Timecharm to enter!": "必須持有「吸血鬼時光護符（Vampiric Timecharm）」方可踏入此地！",
-    "Requires \\/secretentrancetothemountaintop to enter!": "需要輸入 \\/secretentrancetothemountaintop 才能進入！",
     "Requires 15 Quadrillion Gold Collection to enter!": "必須達成 1.5 京（15 Quadrillion）黃金收藏後方可踏入此地！",
     "A massive Titanoboa surfaces. Its body stretches as far as the eye can see.": "一條體型懾人心魄的巨獸「泰坦巨蟒（Titanoboa）」緩緩盤旋浮上水面——牠蜿蜒龐大的蛇軀簡直一路延伸至視線極遠處的盡頭。",
     "[NPC] Tilus: blub punch bulb lantern bulb": "[NPC] {DIALOGUE_NPC_TILUS}（Tilus）：咕嚕噗嚕……捶打泡澡泡泡燈咕嚕（Blub punch bulb lantern bulb）",
@@ -18999,7 +18966,6 @@
     "[NPC] Weird Sailor: anyway... i have a train to catch": "[NPC] {DIALOGUE_NPC_WEIRD_SAILOR}（Weird Sailor）：算了不扯那些……我急著趕搭一班火車呢",
     "[NPC] Weird Sailor: im goin 2 da circus": "[NPC] {DIALOGUE_NPC_WEIRD_SAILOR}：這趟我是正要動身前往馬戲團演戲報到的喔",
     "[NPC] Weird Sailor: u can join me if u like": "[NPC] {DIALOGUE_NPC_WEIRD_SAILOR}（Weird Sailor）：你要是感興趣的話，也大可以一塊兒入夥上馬戲團逗熱鬧啊",
-    "[NPC] Weird Sailor: bai (⌐■_■)\\/": "[NPC] {DIALOGUE_NPC_WEIRD_SAILOR}：掰囉 (⌐■_■)\\/",
     "[NPC] Vreike: I heard that Ashera might know who the supplier is.": "[NPC] {DIALOGUE_NPC_VREIKE}：我打聽到的線索是：{DIALOGUE_NPC_ASHERA}（Ashera）那位或許知道幕後供貨商究為何人。",
     "[NPC] Violetta: My math homework is way too hard!": "[NPC] {DIALOGUE_NPC_VIOLETTA}：我的數學作業也太難了吧！",
     "[NPC] Violetta: Prime Minister Barry should do my homework!!!": "[NPC] {DIALOGUE_NPC_VIOLETTA}：首相{MAYOR_BARRY}應該幫我寫作業！！！",
@@ -19373,7 +19339,6 @@
     "[That's a lot of yap.]": "[太多廢話了。]",
     "[That's impossible, I went there a long time ago.]": "[不可能，我很久以前就去過了。]",
     "[That's not very polite]": "[這不太禮貌]",
-    "[The \\/report command. Noted.]": "[\\/report 指令，我記下了。]",
     "[The culprit?]": "[罪魁禍首？]",
     "[The End Island]": "[終界島]",
     "[The future? When exactly?]": "[未來？具體什麼時候？]",
@@ -19445,8 +19410,6 @@
     "[You want me to cook for you?]": "[要我煮飯給你吃嗎？]",
     "[You're joking, right?]": "[你在開玩笑吧？]",
     "[Your brother sent me.]": "[是你哥哥派我來的。]",
-    "\\/sh fast fairy souls": "\\/sh 快速精靈之魂路徑",
-    "\\/skyblocker config fairy souls helper": "\\/skyblocker 設定精靈之魂助手",
     "A desert with a lot of plant life.": "擁有大量植物的沙漠。",
     "A Dropship! Take it down before it's too late!": "運輸船！在為時已晚之前把它拿下來！",
     "A Event: New Year's Celebration! A": "活動：新年慶典！一個",
@@ -19493,7 +19456,6 @@
     "Buy your first Pet!": "購買你的第一隻寵物！",
     "Can only be consumed during the Grand Feast!": "只能在盛宴期間食用！",
     "Can you stop looking in my inventory please?": "可以別再翻我的物品欄了嗎？",
-    "Can't find your SkyBlock info! Try \\/play skyblock!": "找不到你的 SkyBlock 資訊！試試\\/play SkyBlock！",
     "Cannot join that island on a Stranded profile!": "無法以擱淺遊戲檔案加入島嶼！",
     "Catch Cave Frogs.": "捕捉洞穴青蛙。",
     "Catch the 12 species of Trophy Frog.": "捕捉 12 品種的獎杯青蛙。",
@@ -19799,7 +19761,6 @@
     "There are no Fishing Hotspots here!": "這附近沒有任何釣魚熱點！",
     "There are not any Pests on your Garden right now! Keep farming!": "你的花園裡目前沒有任何害蟲！繼續安心耕作吧！",
     "This area is covered with Emerald Slimes!": "該區域覆蓋著翡翠史萊姆！",
-    "This item can be reclaimed! Use \\/reclaim to take back what's rightfully yours!": "此物品可以領回！使用 \\/reclaim 取回本就屬於你的東西吧！",
     "This Mineshaft Portal doesn't belong to you!": "這個礦坑傳送門不屬於你！",
     "Those orbs strengthen Kuudra! Shoot them down with your cannons!": "那些球體強化了{BOSS_KUUDRA}！用你的大砲將他們擊落！",
     "Throw a Frogcoin into the pond for good luck!": "將青蛙幣扔進池塘以獲得好運！",
@@ -20078,7 +20039,7 @@
     "✆ Aranya ✆": "✆ {DIALOGUE_NPC_ARANYA}（Aranya） ✆",
     "[NPC] Biblio: You can use /guides to view all of the guides you've learned about.": "[NPC] {DIALOGUE_NPC_BIBLIO}（Biblio）：用 /guides 就能查看你已讀過的所有指南。",
     "[NPC] Brigette: If you ever receive a suspicious message in-game, you should report the player with the /report command.": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：如果在遊戲裡收到可疑的訊息，可以用 /report 指令檢舉該玩家。",
-    "Select an option: [The /report command. Noted.]": "選擇一個選項：［/report 指令，記住了。］",
+    "Select an option: [The /report command. Noted.]": "選擇一個選項：[/report 指令，記住了。]",
     "RING...": "鈴……",
     "Talk to Jimmy": "跟{DIALOGUE_NPC_JIMMY}（Jimmy）交談",
     "[NPC] Brigette: ...": "[NPC] {DIALOGUE_NPC_BRIGETTE}（Brigette）：……",
@@ -20614,7 +20575,64 @@
     "[NPC] Loras: It's a possibility we cannot ignore.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：這是我們無法忽視的可能性。",
     "[NPC] Loras: We must be prepared for whatever comes.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：無論將來發生什麼，我們都必須做好準備。",
     "[NPC] Loras: Thank you for lending an ear to my life's work.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：謝謝你願意傾聽我畢生的研究成果。",
-    "[NPC] Loras: Now, I must return to my studies.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：現在，我得回去繼續研究了。"
+    "[NPC] Loras: Now, I must return to my studies.": "[NPC] {DIALOGUE_NPC_LORAS}（Loras）：現在，我得回去繼續研究了。",
+    "[BOSS] The Watcher: I'm starting to get tired of seeing you around here..": "[BOSS] {BOSS_THE_WATCHER}：老是看到你們在這裡晃，我都快看膩了……",
+    "[BOSS] The Watcher: Ah, we meet again. As I foresaw..": "[BOSS] {BOSS_THE_WATCHER}：啊，我們又見面了。正如我所預見的那樣……",
+    "[BOSS] The Watcher: Let's see how you can handle this!": "[BOSS] {BOSS_THE_WATCHER}：看你們這回要怎麼應付！",
+    "[BOSS] The Watcher: Not bad...": "[BOSS] {BOSS_THE_WATCHER}：還不賴……",
+    "[BOSS] The Watcher: You have failed to prove yourself, and have paid with your lives.": "[BOSS] {BOSS_THE_WATCHER}：你們沒能證明自己的實力，為此賠上了性命。",
+    "[BOSS] The Watcher: You will make an excellent addition to my collection.": "[BOSS] {BOSS_THE_WATCHER}：你們將成為我收藏中極為出色的新成員。",
+    "[BOSS] The Watcher: You have failed to prove yourself, and have paid with your lives. You will make an excellent addition to my collection.": "[BOSS] {BOSS_THE_WATCHER}：你們沒能證明自己的實力，為此賠上了性命。你們將成為我收藏中極為出色的新成員。",
+    "[STATUE] Oruo the Omniscient": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}",
+    "[STATUE] Oruo the Omniscient: I am Oruo the Omniscient. I have lived many lives. I have learned all there is to know.": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：我是{DIALOGUE_NPC_ORUO_THE_OMNISCIENT}。我歷經無數輪迴，早已通曉世間萬物。",
+    "[STATUE] Oruo the Omniscient: Though I sit stationary in this prison that is The Catacombs, my knowledge knows no bounds.": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：儘管我靜坐於{LOC_THE_CATACOMBS}這座牢籠之中，我的學識卻無窮無盡。",
+    "[STATUE] Oruo the Omniscient: Prove your knowledge by answering 3 questions and I shall reward you in ways that transcend time!": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：回答 3 道問題以證明你的學識，我便會賜予你超越時間的獎賞！",
+    "[STATUE] Oruo the Omniscient: Answer incorrectly, and your moment of ineptitude will live on for generations.": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：若是答錯了，你無知的一刻將流傳千古。",
+    "[STATUE] Oruo the Omniscient: 2 questions left... Then you will have proven your worth to me!": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：還剩 2 題……答對便能向我證明你的價值！",
+    "[STATUE] Oruo the Omniscient: One more question!": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：還剩最後一題！",
+    "[STATUE] Oruo the Omniscient: I bestow upon you all the power of a hundred years!": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：我將百年之力盡數賜予你！",
+    "[STATUE] Oruo the Omniscient: You've already proven enough to me! No need to press more of my buttons!": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：你已經向我證明得夠多了！別再亂按我的按鈕了！",
+    "[STATUE] Oruo the Omniscient: Enough! My buttons are not to be pressed with such lack of grace!": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：夠了！我的按鈕可不是讓人這樣粗魯亂按的！",
+    "[STATUE] Oruo the Omniscient: I've had enough of you and your party fiddling with my buttons. Scram!": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：我受夠你和你的隊友一直亂玩我的按鈕了。快滾！",
+    "[STATUE] Oruo the Omniscient: Yikes": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：哎呀",
+    "[STATUE] Oruo the Omniscient: Yikes!": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：哎呀！",
+    "What is the status of The Watcher?": "{BOSS_THE_WATCHER}（The Watcher）的身分是什麼？",
+    "What is the status of Bonzo?": "{BOSS_BONZO}（Bonzo）的身分是什麼？",
+    "What is the status of Scarf?": "{BOSS_SCARF}（Scarf）的身分是什麼？",
+    "What is the status of The Professor?": "{BOSS_PROFESSOR}（The Professor）的身分是什麼？",
+    "What is the status of Thorn?": "{BOSS_THORN}（Thorn）的身分是什麼？",
+    "What is the status of Livid?": "{BOSS_LIVID}（Livid）的身分是什麼？",
+    "What is the status of Sadan?": "{BOSS_SADAN}（Sadan）的身分是什麼？",
+    "What is the status of Maxor?": "{BOSS_MAXOR}（Maxor）的身分是什麼？",
+    "What is the status of Goldor?": "{BOSS_GOLDOR}（Goldor）的身分是什麼？",
+    "What is the status of Storm?": "{BOSS_STORM}（Storm）的身分是什麼？",
+    "What is the status of Necron?": "{BOSS_NECRON}（Necron）的身分是什麼？",
+    "What is the status of Maxor, Storm, Goldor, and Necron?": "{BOSS_MAXOR}、{BOSS_STORM}、{BOSS_GOLDOR}與{BOSS_NECRON}的身分是什麼？",
+    "Which brother is on the Spider's Den?": "哪一位兄弟待在{LOC_SPIDER_S_DEN}（Spider's Den）？",
+    "What is the name of Rick's brother?": "{DIALOGUE_NPC_RICK}（Rick）的兄弟叫什麼名字？",
+    "What is the name of the vendor in the Hub who sells stained glass?": "在主城販售染色玻璃的商人叫什麼名字？",
+    "What is the name of the person that upgrades pets?": "負責升級寵物的人叫什麼名字？",
+    "What is the name of the lady of the Nether?": "地獄女爵叫什麼名字？",
+    "Which villager in the Village gives you a Rogue Sword?": "{LOC_VILLAGE}中哪一位村民會送你一把盜賊之劍（Rogue Sword）？",
+    "How many unique minions are there?": "總共有多少種獨特的僕從？",
+    "How many total Fairy Souls are there?": "總共有多少顆精靈之魂（Fairy Souls）？",
+    "What SkyBlock year is it?": "現在是 SkyBlock 第幾年？",
+    "Which of these enemies does not spawn in the Spider's Den?": "以下哪一種敵人不會在{LOC_SPIDER_S_DEN}（Spider's Den）生成？",
+    "Which of these monsters only spawns at night?": "以下哪一種怪物只會在夜晚生成？",
+    "Which of these is not a dragon in The End?": "以下哪一種不是{LOC_THE_END}（The End）裡的巨龍？",
+    "[NPC] Elle: What just happened!? Is this Kuudra's real lair?": "[NPC] {NPC_ELLE}：剛才發生什麼事了！？這裡才是{BOSS_KUUDRA}真正的巢穴嗎？",
+    "The Catacombs - Entrance": "{LOC_THE_CATACOMBS} - 入口（Entrance）",
+    "CRACK! The explosion from Mount Jerry forced long lost items to resurface in the Glacial Cave!": "喀嚓！傑瑞火山的噴發震出了冰河洞穴中失落已久的寶物！",
+    "Event: New Year's Celebration!": "活動：新年慶典！",
+    "CLICK HERE to get your SPECIAL new year cake!": "點擊這裡領取你的特別新年蛋糕！",
+    "You claimed a New Year Cake!": "你領取了一塊新年蛋糕！",
+    "BUY SNOW CANNON (Click)": "購買雪加農砲（點擊）",
+    "Claim the Fishing Rod from Fisherwoman Enid!": "向漁婦{DIALOGUE_NPC_ENID}（Enid）領取釣竿！",
+    "You claimed Fishing Rod!": "你領取了釣竿！",
+    "You must first get approval to go here from Susan!": "你必須先獲得{DIALOGUE_NPC_SUSAN}（Susan）的許可才能進入這裡！",
+    "Enter the Security Hall": "進入{LOC_SECURITY_HALL}",
+    "Warped to Security Hall!": "已傳送至{LOC_SECURITY_HALL}！",
+    "You are being transferred to the HUB for being AFK!": "由於你處於掛機狀態，正在將你傳送回主城！"
   },
   "patterns": [
     {
@@ -24928,6 +24946,578 @@
       "capture_tokens": {
         "keeper": "npc"
       }
+    },
+    {
+      "regex": "^\\[STATUE\\] Oruo the Omniscient: (?<player>[A-Za-z0-9_]{1,16}) answered Question #(?<num>[1-3]) correctly!$",
+      "zh_tw": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：${player} 答對了第 #${num} 題！",
+      "sample_en": "[STATUE] Oruo the Omniscient: O_Frost_O answered Question #1 correctly!"
+    },
+    {
+      "regex": "^\\[STATUE\\] Oruo the Omniscient: (?<player>[A-Za-z0-9_]{1,16}) answered the final question correctly!$",
+      "zh_tw": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：${player} 答對了最後一題！",
+      "sample_en": "[STATUE] Oruo the Omniscient: O_Frost_O answered the final question correctly!"
+    },
+    {
+      "regex": "^\\[STATUE\\] Oruo the Omniscient: Yikes! (?<player>[A-Za-z0-9_]{1,16}) answered Question #(?<num>[1-3]) wrong!$",
+      "zh_tw": "[STATUE] {DIALOGUE_NPC_ORUO_THE_OMNISCIENT}：哎呀！${player} 答錯了第 #${num} 題！",
+      "sample_en": "[STATUE] Oruo the Omniscient: Yikes! O_Frost_O answered Question #1 wrong!"
+    },
+    {
+      "regex": "^How many Fairy Souls are there in (?:the )?(?<zone>Hub|The Hub|Spider's Den|The End|The Farming Islands|Crimson Isle|The Park|Jerry's Workshop|Deep Caverns|Gold Mine|Dungeon Hub)\\?$",
+      "zh_tw": "${zone}裡共有多少顆精靈之魂（Fairy Souls）？",
+      "sample_en": "How many Fairy Souls are there in the Spider's Den?"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): The reward is not in my chest!$",
+      "zh_tw": "[NPC] ${npc}：獎勵不在我的箱子裡！",
+      "sample_en": "[NPC] Hope: The reward is not in my chest!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): The reward isn't in any of our chests[.!]$",
+      "zh_tw": "[NPC] ${npc}：獎勵不在我們任何一個人的箱子裡。",
+      "sample_en": "[NPC] Hope: The reward isn't in any of our chests."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): My chest doesn't have the reward\\. We are all telling the truth[.!]$",
+      "zh_tw": "[NPC] ${npc}：我的箱子裡沒有獎勵。我們全都在說實話。",
+      "sample_en": "[NPC] Hope: My chest doesn't have the reward. We are all telling the truth."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): My chest doesn't have the reward we are all telling the truth[.!]$",
+      "zh_tw": "[NPC] ${npc}：我的箱子裡沒有獎勵，我們全都在說實話。",
+      "sample_en": "[NPC] Hope: My chest doesn't have the reward we are all telling the truth."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): My chest has the reward and I'm telling the truth!?$",
+      "zh_tw": "[NPC] ${npc}：獎勵就在我的箱子裡，我說的是實話！",
+      "sample_en": "[NPC] Hope: My chest has the reward and I'm telling the truth!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): At least one of them is lying, and the reward is not in (?<other>[A-Za-z]+)'s chest[.!]$",
+      "zh_tw": "[NPC] ${npc}：他們之中至少有一人在說謊，而且獎勵不在 ${other} 的箱子裡！",
+      "sample_en": "[NPC] Hope: At least one of them is lying, and the reward is not in Gwendolyn's chest!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): Both of them are telling the truth\\. Also, (?<other>[A-Za-z]+) has the reward in their chest[.!]$",
+      "zh_tw": "[NPC] ${npc}：他們兩個都在說實話。而且獎勵就在 ${other} 的箱子裡！",
+      "sample_en": "[NPC] Hope: Both of them are telling the truth. Also, Gwendolyn has the reward in their chest!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): One of us is telling the truth!$",
+      "zh_tw": "[NPC] ${npc}：我們之中有一個人說的是實話！",
+      "sample_en": "[NPC] Hope: One of us is telling the truth!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): They are both telling the truth[.,] [Tt]he reward isn't in (?<other>[A-Za-z]+)'s chest[.!]$",
+      "zh_tw": "[NPC] ${npc}：他們兩個都在說實話，獎勵不在 ${other} 的箱子裡。",
+      "sample_en": "[NPC] Hope: They are both telling the truth. The reward isn't in Gwendolyn's chest."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): We are all telling the truth!$",
+      "zh_tw": "[NPC] ${npc}：我們全都在說實話！",
+      "sample_en": "[NPC] Hope: We are all telling the truth!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): (?<other>[A-Za-z]+) is telling the truth and the reward is in (?:his|her|their) chest[.!]$",
+      "zh_tw": "[NPC] ${npc}：${other} 說的是實話，而且獎勵就在他的箱子裡。",
+      "sample_en": "[NPC] Hope: Alvaro is telling the truth and the reward is in his chest."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): My chest doesn't have the reward\\. At least one of the others is telling the truth!$",
+      "zh_tw": "[NPC] ${npc}：我的箱子裡沒有獎勵。另外兩人之中至少有一人在說實話！",
+      "sample_en": "[NPC] Hope: My chest doesn't have the reward. At least one of the others is telling the truth!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): One of the others is lying\\.$",
+      "zh_tw": "[NPC] ${npc}：另外兩人之中有一人在說謊。",
+      "sample_en": "[NPC] Hope: One of the others is lying."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): They are both telling the truth[.,] [Tt]he reward is in (?<other>[A-Za-z]+)'s chest[.!]$",
+      "zh_tw": "[NPC] ${npc}：他們兩個都在說實話，獎勵就在 ${other} 的箱子裡。",
+      "sample_en": "[NPC] Hope: They are both telling the truth, the reward is in Gwendolyn's chest."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): They are both lying, the reward is in my chest!$",
+      "zh_tw": "[NPC] ${npc}：他們兩個都在說謊，獎勵在我的箱子裡！",
+      "sample_en": "[NPC] Hope: They are both lying, the reward is in my chest!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): The reward is in my chest\\.$",
+      "zh_tw": "[NPC] ${npc}：獎勵在我的箱子裡。",
+      "sample_en": "[NPC] Hope: The reward is in my chest."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): The reward is not in my chest\\. They are both lying\\.$",
+      "zh_tw": "[NPC] ${npc}：獎勵不在我的箱子裡。他們兩個都在說謊。",
+      "sample_en": "[NPC] Hope: The reward is not in my chest. They are both lying."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): (?<other>[A-Za-z]+) is telling the truth\\.$",
+      "zh_tw": "[NPC] ${npc}：${other} 說的是實話。",
+      "sample_en": "[NPC] Hope: Alvaro is telling the truth."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): Both of them are telling the truth\\.$",
+      "zh_tw": "[NPC] ${npc}：他們兩個都在說實話。",
+      "sample_en": "[NPC] Hope: Both of them are telling the truth."
+    },
+    {
+      "regex": "^\\[NPC\\] (?<npc>[A-Za-z]+): My chest has the reward\\.$",
+      "zh_tw": "[NPC] ${npc}：我的箱子裡有獎勵。",
+      "sample_en": "[NPC] Hope: My chest has the reward."
+    },
+    {
+      "regex": "^(?<player>[A-Za-z0-9_]{1,16}) has been eaten by Kuudra!$",
+      "zh_tw": "${player} 被{BOSS_KUUDRA}吞下肚了！",
+      "sample_en": "O_Frost_O has been eaten by Kuudra!"
+    },
+    {
+      "regex": "^(?<player>[A-Za-z0-9_]{1,16}) destroyed one of Kuudra's pods!$",
+      "zh_tw": "${player} 摧毀了{BOSS_KUUDRA}的一顆囊苞！",
+      "sample_en": "O_Frost_O destroyed one of Kuudra's pods!"
+    },
+    {
+      "regex": "^Tentacle destroyed by (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "觸手已被 ${player} 摧毀！",
+      "sample_en": "Tentacle destroyed by O_Frost_O!"
+    },
+    {
+      "regex": "^Blobbercyst killed by (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "${player} 擊殺了{DIALOGUE_NPC_BLOBBERCYST}！",
+      "sample_en": "Blobbercyst killed by O_Frost_O!"
+    },
+    {
+      "regex": "^The Wandering Blazes hit you (?<count>[0-9,]+) times, its strength increases!$",
+      "zh_tw": "{MOB_KUUDRA_WANDERING_BLAZE}擊中了你 ${count} 次，牠的{STAT_STRENGTH}獲得提升了！",
+      "sample_en": "The Wandering Blazes hit you 3 times, its strength increases!"
+    },
+    {
+      "regex": "^(?:\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3})\\]\\s+)?(?<player>[A-Za-z0-9_]{1,16}) entered The Catacombs, (?<floor>Entrance|(?:Master Mode )?Floor [IVX]+)!$",
+      "zh_tw": "${player} 進入了{LOC_THE_CATACOMBS}（${floor}）！",
+      "sample_en": "[VIP] O_Frost_O entered The Catacombs, Entrance!"
+    },
+    {
+      "regex": "^The Catacombs - (?<floor>(?:Master Mode )?Floor [IVX]+)$",
+      "zh_tw": "{LOC_THE_CATACOMBS} - ${floor}",
+      "sample_en": "The Catacombs - Floor VII"
+    },
+    {
+      "regex": "^DUNGEON BUFF! You found a (?<blessing>Blessing of (?:Power|Wisdom|Life|Stone|Time)) (?<tier>[IVX]+)!(?: \\((?<time>[^)]+)\\))?$",
+      "zh_tw": "地下城增益！你發現了${blessing} ${tier}！",
+      "capture_tokens": {
+        "blessing": "dungeon_blessing"
+      },
+      "sample_en": "DUNGEON BUFF! You found a Blessing of Stone V! (05s)"
+    },
+    {
+      "regex": "^Granted you (?<buffs>.+?)\\.$",
+      "zh_tw": "已賦予你 ${buffs}。",
+      "sample_en": "Granted you +20.4 & +1.1x Defense and +30 Damage."
+    },
+    {
+      "regex": "^Your Kill Combo has expired! You reached a (?<count>[0-9,]+) Kill Combo!$",
+      "zh_tw": "你的連殺紀錄已結束！你達成了 ${count} 連殺！",
+      "sample_en": "Your Kill Combo has expired! You reached a 21 Kill Combo!"
+    },
+    {
+      "regex": "^Team Score: (?<score>[0-9,]+) \\((?<grade>[A-Z][+]?)\\)$",
+      "zh_tw": "隊伍分數：${score}（${grade}）",
+      "sample_en": "Team Score: 102 (C)"
+    },
+    {
+      "regex": "^\\+(?<xp>[0-9,]+(?:\\.[0-9]+)?) Catacombs Experience$",
+      "zh_tw": "+${xp} 地下墓穴經驗值",
+      "sample_en": "+30.4 Catacombs Experience"
+    },
+    {
+      "regex": "^\\+(?<xp>[0-9,]+(?:\\.[0-9]+)?) (?<cls>Healer|Mage|Berserk|Archer|Tank) Experience$",
+      "zh_tw": "+${xp} ${cls}經驗值",
+      "capture_tokens": {
+        "cls": "dungeon_class"
+      },
+      "sample_en": "+28.7 Berserk Experience"
+    },
+    {
+      "regex": "^GIFT! You found a (?<gift>White|Green|Red) Gift! \\((?<cur>[0-9]+)/(?<max>[0-9]+)\\)$",
+      "zh_tw": "禮物！你找到了一顆 ${gift} Gift！（${cur}/${max}）",
+      "sample_en": "GIFT! You found a White Gift! (1/20)"
+    },
+    {
+      "regex": "^WOAH! (?:\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3})\\]\\s+)?(?<player>[A-Za-z0-9_]{1,16}) summoned a Reindrake from the depths!$",
+      "zh_tw": "哇！${player} 從深淵召喚出了一頭馴鹿龍（Reindrake）！",
+      "sample_en": "WOAH! [MVP+] dizzqaz summoned a Reindrake from the depths!"
+    },
+    {
+      "regex": "^☃ (?<player>[A-Za-z0-9_]{1,16}) mounted a Snow Cannon!$",
+      "zh_tw": "☃ ${player} 坐上了雪加農砲！",
+      "sample_en": "☃ zhangdesa mounted a Snow Cannon!"
+    },
+    {
+      "regex": "^RARE DROP! (?<item>.+?) \\(\\+(?<mf>[0-9,]+)%?\\s*(?:[^\\x00-\\x7F]\\s*)?Magic Find\\)$",
+      "zh_tw": "稀有掉落！${item}（+${mf} {STAT_MAGIC_FIND}）",
+      "capture_types": {
+        "item": "item"
+      },
+      "sample_en": "RARE DROP! Machine Gun Shortbow (+73 Magic Find)"
+    },
+    {
+      "regex": "^HOPPITY'S HUNT You found a (?<egg>.+? Egg) (?<loc>.+?)!$",
+      "zh_tw": "霍皮蒂尋蛋活動：你在 ${loc} 找到了 ${egg}！",
+      "sample_en": "HOPPITY'S HUNT You found a Chocolate Brunch Egg near the lumber piles!"
+    },
+    {
+      "regex": "^HOPPITY'S HUNT You found (?<rabbit>[A-Za-z0-9 '.-]+) \\((?<rarity>COMMON|UNCOMMON|RARE|EPIC|LEGENDARY|MYTHIC|DIVINE)\\)!$",
+      "zh_tw": "霍皮蒂尋蛋活動：你找到了 ${rabbit}（${rarity}）！",
+      "sample_en": "HOPPITY'S HUNT You found Ollie (COMMON)!"
+    },
+    {
+      "regex": "^Your (?<pet>.+?) leveled up to level (?<lvl>[0-9]+)!$",
+      "zh_tw": "你的 ${pet} 升級到了第 ${lvl} 級！",
+      "sample_en": "Your Bee leveled up to level 22!"
+    },
+    {
+      "regex": "^Slay (?<boss>.+?) (?<tier>[IVX]+) to unlock this boss!$",
+      "zh_tw": "擊殺 ${boss} ${tier} 即可解鎖此首領！",
+      "sample_en": "Slay Tarantula Broodfather II to unlock this boss!"
+    },
+    {
+      "regex": "^☠ (?<player>[A-Za-z0-9_]{1,16}) was killed by (?<mob>.+?)\\.$",
+      "zh_tw": "☠ ${player} 被 ${mob} 擊殺了。",
+      "sample_en": "☠ Deffizha was killed by Crypt Ghoul."
+    },
+    {
+      "regex": "^\\[NPC\\] Dulin: Hello, (?<player>[A-Za-z0-9_]{1,16})\\. Thank you for coming\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_DULIN}：你好，${player}。謝謝你願意前來。",
+      "sample_en": "[NPC] Dulin: Hello, O_Frost_O. Thank you for coming."
+    },
+    {
+      "regex": "^\\[NPC\\] Dulin: Nice to see you here, (?<player>[A-Za-z0-9_]{1,16})\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_DULIN}：很高興在這裡見到你，${player}。",
+      "sample_en": "[NPC] Dulin: Nice to see you here, O_Frost_O."
+    },
+    {
+      "regex": "^\\[NPC\\] Dulin: Hey (?<player>[A-Za-z0-9_]{1,16})! Have you found time to explore the Glacite Tunnels yet\\?$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_DULIN}：嗨，${player}！你抽空去探索{LOC_GLACITE_TUNNELS}了嗎？",
+      "sample_en": "[NPC] Dulin: Hey O_Frost_O! Have you found time to explore the Glacite Tunnels yet?"
+    },
+    {
+      "regex": "^\\[NPC\\] King (?<king>[A-Za-z ]+): I see you've found yourself in my cavernous kingdom\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_KING} ${king}：看來你已來到我的洞窟王國。",
+      "sample_en": "[NPC] King Brammor: I see you've found yourself in my cavernous kingdom."
+    },
+    {
+      "regex": "^\\[NPC\\] King (?<king>[A-Za-z ]+): All work here is rewarded, complete commissions and I will bestow you with riches!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_KING} ${king}：在這裡，付出就有回報。完成{UI_MINING_COMMISSIONS}，我會重重賞你！",
+      "sample_en": "[NPC] King Brammor: All work here is rewarded, complete commissions and I will bestow you with riches!"
+    },
+    {
+      "regex": "^\\[NPC\\] (?<dwarf>[A-Za-z ]+): Today the King is (?<king>[A-Za-z ]+)\\.$",
+      "zh_tw": "[NPC] ${dwarf}：今天是 ${king} 當{DIALOGUE_NPC_KING}。",
+      "sample_en": "[NPC] Emissary: Today the King is Brammor."
+    },
+    {
+      "regex": "^\\[NPC\\] Pablo: ✆ Are you available\\? I desperately need a (?<item>.+?) today\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_PABLO}：✆ 現在有空嗎？我今天急需一朵 ${item}！",
+      "capture_types": {
+        "item": "item"
+      },
+      "sample_en": "[NPC] Pablo: ✆ Are you available? I desperately need a Enchanted Dandelion today."
+    },
+    {
+      "regex": "^\\[NPC\\] Agatha: ✆ Hey, the results for my latest contest are in! You reached the (?<bracket>.+?) bracket with (?<points>[0-9,]+) points!$",
+      "zh_tw": "[NPC] {NPC_AGATHA}：✆ 嘿，我最新一場競賽的結果出爐囉！你在競賽中以 ${points} 分進入了 ${bracket} 組別！",
+      "sample_en": "[NPC] Agatha: ✆ Hey, the results for my latest contest are in! You reached the Gold bracket with 1,250 points!"
+    },
+    {
+      "regex": "^\\[NPC\\] Ubik Von Neumann: The previous revolution had (?<count>[0-9,]+) participants with an average choice of (?<avg>[0-9.,]+)\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：上一輪時光迴轉共有 ${count} 位參與者，平均選擇值為 ${avg}。",
+      "sample_en": "[NPC] Ubik Von Neumann: The previous revolution had 420 participants with an average choice of 33.5."
+    },
+    {
+      "regex": "^\\[NPC\\] Ubik Von Neumann: Your choice was (?<choice>[0-9.,]+)\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你的選擇是 ${choice}。",
+      "sample_en": "[NPC] Ubik Von Neumann: Your choice was 22."
+    },
+    {
+      "regex": "^\\[NPC\\] Ubik Von Neumann: You selected the (?<ord>first|second|third) box\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你選定了第 ${ord} 個盒子。",
+      "sample_en": "[NPC] Ubik Von Neumann: You selected the first box."
+    },
+    {
+      "regex": "^\\[NPC\\] Ubik Von Neumann: You chose the (?<ord>first|second|third) box\\. Let's open another box\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_UBIK_VON_NEUMANN}：你選擇了第 ${ord} 個盒子。我們再開另一個盒子吧。",
+      "sample_en": "[NPC] Ubik Von Neumann: You chose the second box. Let's open another box."
+    },
+    {
+      "regex": "^\\[NPC\\] Researcher Timmy: Sadly it'll stop raining in about (?<mins>[0-9,]+) minutes? from now\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_RESEARCHER_TIMMY}：可惜啊……這場雨大約再過 ${mins} 分鐘後就會停了。",
+      "sample_en": "[NPC] Researcher Timmy: Sadly it'll stop raining in about 5 minutes from now."
+    },
+    {
+      "regex": "^\\[NPC\\] Researcher Timmy: Luckily it'll start raining in about (?<mins>[0-9,]+) minutes? from now\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_RESEARCHER_TIMMY}：運氣真好——算算差不多再過 ${mins} 分鐘就會開始下雨了！",
+      "sample_en": "[NPC] Researcher Timmy: Luckily it'll start raining in about 10 minutes from now."
+    },
+    {
+      "regex": "^\\[NPC\\] Dr\\. Edwin: Come back in about (?<secs>[0-9,]+) seconds\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_DR_EDWIN}：大約再過 ${secs} 秒再回來找我吧。",
+      "sample_en": "[NPC] Dr. Edwin: Come back in about 30 seconds."
+    },
+    {
+      "regex": "^\\[NPC\\] Carrolyn: Nice, only (?<count>[0-9,]+) Cactus to go\\.$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_CARROLYN}：不錯，只差 ${count} 盆{ITEM_EXPORT_CACTUS}了！",
+      "sample_en": "[NPC] Carrolyn: Nice, only 12 Cactus to go."
+    },
+    {
+      "regex": "^\\[NPC\\] Brian: The rarity of your item will be upgraded in (?<count>[0-9,]+) trials!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_BRIAN}：再通過 ${count} 場試煉，你的物品稀有度就會提升！",
+      "sample_en": "[NPC] Brian: The rarity of your item will be upgraded in 3 trials!"
+    },
+    {
+      "regex": "^\\[NPC\\] Chef: Joey ate (?<count>[0-9,]+) hot dogs!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_CHEF}：{DIALOGUE_NPC_JOEY_MCPIZZA}吃了 ${count} 根熱狗！",
+      "sample_en": "[NPC] Chef: Joey ate 42 hot dogs!"
+    },
+    {
+      "regex": "^\\[NPC\\] Marcia: A day which lasted (?<hours>[0-9,]+) hours, by the way!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_MARCIA}：順帶一提，他口中的「一天」已經持續了 ${hours} 個小時！",
+      "sample_en": "[NPC] Marcia: A day which lasted 72 hours, by the way!"
+    },
+    {
+      "regex": "^\\[NPC\\] Hungry Hiker: Could you get me (?<count>[0-9,]+) of this food\\?$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_HUNGRY_HIKER}：可以麻煩你幫我拿 ${count} 份這種食物嗎？",
+      "sample_en": "[NPC] Hungry Hiker: Could you get me 16 of this food?"
+    },
+    {
+      "regex": "^\\[NPC\\] Simon: SkyBlock is turning (?<years>[0-9,]+) years old today!$",
+      "zh_tw": "[NPC] {DIALOGUE_NPC_SIMON}：SkyBlock 今天滿 ${years} 歲了！",
+      "sample_en": "[NPC] Simon: SkyBlock is turning 7 years old today!"
+    },
+    {
+      "regex": "^\\[NPC\\] Lone Adventurer: (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {NPC_LONE_ADVENTURER}：${player}！",
+      "sample_en": "[NPC] Lone Adventurer: O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Lone Adventurer: Hey (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {NPC_LONE_ADVENTURER}：嗨，${player}！",
+      "sample_en": "[NPC] Lone Adventurer: Hey O_Frost_O!"
+    },
+    {
+      "regex": "^\\[NPC\\] Lone Adventurer: Hey (?<player>[A-Za-z0-9_]{1,16}), how are you doing\\?$",
+      "zh_tw": "[NPC] {NPC_LONE_ADVENTURER}：嗨，${player}，你最近過得如何？",
+      "sample_en": "[NPC] Lone Adventurer: Hey O_Frost_O, how are you doing?"
+    },
+    {
+      "regex": "^\\[NPC\\] Lone Adventurer: Greetings (?<player>[A-Za-z0-9_]{1,16})!$",
+      "zh_tw": "[NPC] {NPC_LONE_ADVENTURER}：問安，${player}！",
+      "sample_en": "[NPC] Lone Adventurer: Greetings O_Frost_O!"
+    },
+    {
+      "regex": "^I suppose this is your very own kingdom in a sense, (?<player>[A-Za-z0-9_]{1,16})\\? Splendid\\.$",
+      "zh_tw": "這麼說來，這裡也算是你自己的王國吧，${player}？真不錯。",
+      "sample_en": "I suppose this is your very own kingdom in a sense, O_Frost_O? Splendid."
+    },
+    {
+      "regex": "^Sup, (?<player>[A-Za-z0-9_]{1,16})\\? I am Jotraeline Greatforge, your one stop shop for refueling and upgrading Drills\\.$",
+      "zh_tw": "嗨，${player}！我是{DIALOGUE_NPC_JOTRAELINE_GREATFORGE}，要替{ITEM_DRILL}補油或升級零件找我就對了！",
+      "sample_en": "Sup, O_Frost_O? I am Jotraeline Greatforge, your one stop shop for refueling and upgrading Drills."
+    },
+    {
+      "regex": "^Bigfoot hit you with Stomp for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage!$",
+      "zh_tw": "大腳怪（Bigfoot）以「踐踏」對你造成 ${dmg} 點傷害！",
+      "sample_en": "Bigfoot hit you with Stomp for 4,200 damage!"
+    },
+    {
+      "regex": "^L\\.A\\.S\\.R\\. hit you with Laser Eyes for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage!$",
+      "zh_tw": "L.A.S.R. 以「雷射眼」對你造成 ${dmg} 點傷害！",
+      "sample_en": "L.A.S.R. hit you with Laser Eyes for 3,500 damage!"
+    },
+    {
+      "regex": "^Mutant Giant hit you with Laser Eyes for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage!$",
+      "zh_tw": "變異巨人以「雷射眼」對你造成 ${dmg} 點傷害！",
+      "sample_en": "Mutant Giant hit you with Laser Eyes for 5,000 damage!"
+    },
+    {
+      "regex": "^Mutant Giant hit you with Stomp for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage!$",
+      "zh_tw": "變異巨人以「踐踏」對你造成 ${dmg} 點傷害！",
+      "sample_en": "Mutant Giant hit you with Stomp for 5,000 damage!"
+    },
+    {
+      "regex": "^Mutant Giant hit you with Sword of 50,000 Truths for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage!$",
+      "zh_tw": "變異巨人以「五萬真理之劍」對你造成 ${dmg} 點傷害！",
+      "sample_en": "Mutant Giant hit you with Sword of 50,000 Truths for 8,000 damage!"
+    },
+    {
+      "regex": "^The Diamond Giant hit you with Sword of 10,000 Truths for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage!$",
+      "zh_tw": "鑽石巨人以「一萬真理之劍」對你造成 ${dmg} 點傷害！",
+      "sample_en": "The Diamond Giant hit you with Sword of 10,000 Truths for 6,000 damage!"
+    },
+    {
+      "regex": "^The Chaos Guardians?'s Body Slam hit you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage\\.$",
+      "zh_tw": "混沌守護者的「猛撞」對你造成 ${dmg} 點傷害。",
+      "sample_en": "The Chaos Guardian's Body Slam hit you for 1,500 damage."
+    },
+    {
+      "regex": "^The Chaos Guardians?'s Lightning struck you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage\\.$",
+      "zh_tw": "混沌守護者的「閃電」對你造成 ${dmg} 點傷害。",
+      "sample_en": "The Chaos Guardian's Lightning struck you for 1,500 damage."
+    },
+    {
+      "regex": "^The Chaos Guardians?'s Overcharge struck you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage\\.$",
+      "zh_tw": "混沌守護者的「超載」對你造成 ${dmg} 點傷害。",
+      "sample_en": "The Chaos Guardian's Overcharge struck you for 1,500 damage."
+    },
+    {
+      "regex": "^The Healthy Guardians?'s Body Slam hit you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage\\.$",
+      "zh_tw": "健壯守護者的「猛撞」對你造成 ${dmg} 點傷害。",
+      "sample_en": "The Healthy Guardian's Body Slam hit you for 1,200 damage."
+    },
+    {
+      "regex": "^The Laser Guardians?'s Body Slam hit you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage\\.$",
+      "zh_tw": "雷射守護者的「猛撞」對你造成 ${dmg} 點傷害。",
+      "sample_en": "The Laser Guardian's Body Slam hit you for 1,200 damage."
+    },
+    {
+      "regex": "^The Laser Guardians?'s Focus Laser hit you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage\\.$",
+      "zh_tw": "雷射守護者的「聚焦雷射」對你造成 ${dmg} 點傷害。",
+      "sample_en": "The Laser Guardian's Focus Laser hit you for 2,000 damage."
+    },
+    {
+      "regex": "^The Protector Guardians?'s TNT Rain hit you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage\\.$",
+      "zh_tw": "護衛守護者的「TNT 雨」對你造成 ${dmg} 點傷害。",
+      "sample_en": "The Protector Guardian's TNT Rain hit you for 1,800 damage."
+    },
+    {
+      "regex": "^The Reinforced Guardians?'s Body Slam hit you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage\\.$",
+      "zh_tw": "強化守護者的「猛撞」對你造成 ${dmg} 點傷害。",
+      "sample_en": "The Reinforced Guardian's Body Slam hit you for 1,400 damage."
+    },
+    {
+      "regex": "^Arachne used Venom Shot on you hitting you for (?<dmg>[0-9,]+(?:\\.[0-9]+)?) damage and infecting you with venom\\.$",
+      "zh_tw": "{BOSS_ARACHNE}對你施放了「毒液射擊」，造成 ${dmg} 點傷害並使你中毒！",
+      "sample_en": "Arachne used Venom Shot on you hitting you for 350 damage and infecting you with venom."
+    },
+    {
+      "regex": "^ENERGY BALL: You are sending (?<mana>[0-9,]+) mana to Technoblade!$",
+      "zh_tw": "能量球：你正向 Technoblade 傳送 ${mana} 點魔力！",
+      "sample_en": "ENERGY BALL: You are sending 2,500 mana to Technoblade!"
+    },
+    {
+      "regex": "^Zapped (?<count>[0-9,]+) blocks! UNDO$",
+      "zh_tw": "已清除 ${count} 個方塊！[復原]",
+      "sample_en": "Zapped 64 blocks! UNDO"
+    },
+    {
+      "regex": "^Unzapped (?<count>[0-9,]+) blocks away!$",
+      "zh_tw": "已復原剛才清除的 ${count} 個方塊！",
+      "sample_en": "Unzapped 64 blocks away!"
+    },
+    {
+      "regex": "^Gave your Garden (?<xp>[0-9,]+) experience!$",
+      "zh_tw": "已為你的{LOC_THE_GARDEN}增加 ${xp} 點經驗值！",
+      "sample_en": "Gave your Garden 250 experience!"
+    },
+    {
+      "regex": "^HUNT - (?<count>[0-9,]+) of your Hunting Traps caught something!$",
+      "zh_tw": "{SKILL_HUNTING} — 你有 ${count} 座狩獵陷阱捕獲了目標！",
+      "sample_en": "HUNT - 2 of your Hunting Traps caught something!"
+    },
+    {
+      "regex": "^You can only place a maximum of (?<max>[0-9,]+) minions!$",
+      "zh_tw": "你的島嶼最多同時只能放置 ${max} 隻僕從！",
+      "sample_en": "You can only place a maximum of 24 minions!"
+    },
+    {
+      "regex": "^Minions limit: (?<max>[0-9,]+)$",
+      "zh_tw": "僕從數量上限：${max}",
+      "sample_en": "Minions limit: 24"
+    },
+    {
+      "regex": "^Your (?<count>[0-9,]+) Mycelium has turned into Dirt!$",
+      "zh_tw": "你領地內的 ${count} 格菌絲土已變回泥土！",
+      "sample_en": "Your 15 Mycelium has turned into Dirt!"
+    },
+    {
+      "regex": "^You deposited (?<count>[0-9,]+) Chums? in your own bucket!$",
+      "zh_tw": "你已向自己的水桶投入了 ${count} 份誘餌！",
+      "sample_en": "You deposited 10 Chums in your own bucket!"
+    },
+    {
+      "regex": "^(?<count>[0-9,]+) Tasty Mithril pieces were removed from a different event!$",
+      "zh_tw": "已移除 ${count} 塊來自其他{UI_EVENT}的{ITEM_TASTY_MITHRIL}！",
+      "sample_en": "12 Tasty Mithril pieces were removed from a different event!"
+    },
+    {
+      "regex": "^Wow! You dug out (?<coins>[0-9,]+) coins!$",
+      "zh_tw": "哇！你挖出了 ${coins} 枚硬幣！",
+      "sample_en": "Wow! You dug out 25,000 coins!"
+    },
+    {
+      "regex": "^You have (?<count>[0-9,]+) Grubber Stacks!$",
+      "zh_tw": "你目前累積了 ${count} 層格拉伯疊層（Grubber Stacks）！",
+      "sample_en": "You have 5 Grubber Stacks!"
+    },
+    {
+      "regex": "^You crossed checkpoint (?<num>[0-9]+) out of (?<total>[0-9]+)!$",
+      "zh_tw": "你通過了第 ${num}/${total} 號檢查點！",
+      "sample_en": "You crossed checkpoint 3 out of 10!"
+    },
+    {
+      "regex": "^Pay (?<coins>[0-9,]+) coins for the info\\?$",
+      "zh_tw": "要花費 ${coins} 枚硬幣購買這項情報嗎？",
+      "sample_en": "Pay 5,000 coins for the info?"
+    },
+    {
+      "regex": "^Visit Udium in the Hub's Wizard Tower to get them \\((?<count>[0-9,]+)\\) back!$",
+      "zh_tw": "前往主城巫師塔找{DIALOGUE_NPC_UDIUM}即可領回全部（${count}）件物品！",
+      "sample_en": "Visit Udium in the Hub's Wizard Tower to get them (4) back!"
+    },
+    {
+      "regex": "^You placed a Trap near a Shard location! \\((?<cur>[0-9]+)/(?<max>[0-9]+) traps placed\\)$",
+      "zh_tw": "你在碎片位置附近設置了陷阱！（已設置 ${cur}/${max} 個陷阱）",
+      "sample_en": "You placed a Trap near a Shard location! (2/5 traps placed)"
+    },
+    {
+      "regex": "^You have the maximum number of this block allowed on your island\\. \\((?<cur>[0-9,]+)/(?<max>[0-9,]+)\\)$",
+      "zh_tw": "你在此島嶼上放置此種方塊已達上限。（${cur}/${max}）",
+      "sample_en": "You have the maximum number of this block allowed on your island. (1000/1000)"
+    },
+    {
+      "regex": "^You have found (?<cur>[0-9]+)/(?<max>[0-9]+) Souls in the Rift Dimension!$",
+      "zh_tw": "你已在{LOC_THE_RIFT}尋獲 ${cur}/${max} 顆靈魂！",
+      "sample_en": "You have found 12/52 Souls in the Rift Dimension!"
+    },
+    {
+      "regex": "^You have consumed (?<cur>[0-9]+)/(?<max>[0-9]+) Feast Burgers\\.$",
+      "zh_tw": "你已享用 ${cur}/${max} 份饗宴漢堡。",
+      "sample_en": "You have consumed 3/5 Feast Burgers."
+    },
+    {
+      "regex": "^You dug out a Griffin Burrow! \\((?<cur>[0-9]+)/(?<max>[0-9]+)\\)$",
+      "zh_tw": "你挖出了一個獅鷲洞穴！（${cur}/${max}）",
+      "sample_en": "You dug out a Griffin Burrow! (2/4)"
+    },
+    {
+      "regex": "^SPLASH! Your rabbit (?<name>.+?) has been squashed!$",
+      "zh_tw": "噗嘰！你的兔子 ${name} 被壓扁了！",
+      "sample_en": "SPLASH! Your rabbit Flopsy has been squashed!"
+    },
+    {
+      "regex": "^Your previous personal best was (?<best>.+?)\\.$",
+      "zh_tw": "你先前的個人最佳紀錄是 ${best}。",
+      "sample_en": "Your previous personal best was 01:23.456."
+    },
+    {
+      "regex": "^This command has been ran (?<count>[0-9,]+) times!$",
+      "zh_tw": "此指令已被執行過 ${count} 次！",
+      "sample_en": "This command has been ran 42 times!"
+    },
+    {
+      "regex": "^Hopefully those players felt bad (?<count>[0-9,]+) times about it\\. >:\\[$",
+      "zh_tw": "但願那些玩家也為此感到愧疚了 ${count} 次。>:[",
+      "sample_en": "Hopefully those players felt bad 42 times about it. >:["
     }
   ],
   "capture_token_sets": {
@@ -25787,7 +26377,8 @@
       "Keeper of Gold": "DIALOGUE_NPC_KEEPER_OF_GOLD",
       "Keeper of Diamond": "DIALOGUE_NPC_KEEPER_OF_DIAMOND",
       "Keeper of Emerald": "DIALOGUE_NPC_KEEPER_OF_EMERALD",
-      "Keeper of Lapis": "DIALOGUE_NPC_KEEPER_OF_LAPIS"
+      "Keeper of Lapis": "DIALOGUE_NPC_KEEPER_OF_LAPIS",
+      "Oruo the Omniscient": "DIALOGUE_NPC_ORUO_THE_OMNISCIENT"
     },
     "collection": {
       "Acacia Log": "DIALOGUE_ITEM_ACACIA_LOG",
@@ -26759,6 +27350,20 @@
       "Lapis Sword": "ITEM_SCAVENGED_LAPIS_SWORD",
       "Diamond Axe": "ITEM_SCAVENGED_DIAMOND_AXE",
       "Golden Hammer": "ITEM_SCAVENGED_GOLDEN_HAMMER"
+    },
+    "dungeon_class": {
+      "Healer": "DUNGEON_CLASS_HEALER",
+      "Mage": "DUNGEON_CLASS_MAGE",
+      "Berserk": "DUNGEON_CLASS_BERSERK",
+      "Archer": "DUNGEON_CLASS_ARCHER",
+      "Tank": "DUNGEON_CLASS_TANK"
+    },
+    "dungeon_blessing": {
+      "Blessing of Power": "BLESSING_OF_POWER",
+      "Blessing of Wisdom": "BLESSING_OF_WISDOM",
+      "Blessing of Life": "BLESSING_OF_LIFE",
+      "Blessing of Stone": "BLESSING_OF_STONE",
+      "Blessing of Time": "BLESSING_OF_TIME"
     }
   },
   "review_patterns": {

@@ -27,12 +27,12 @@ public class DialogueDictionary {
     private static final Pattern COLOR_STRIP_PATTERN = Pattern.compile("§[0-9a-fklmnorA-FKLMNOR]");
     private static final Pattern OUTER_FORMAT_PATTERN = Pattern.compile("^((?:\\s|§[0-9a-fklmnorA-FKLMNOR])*)(.*?)((?:\\s|§[0-9a-fk-orA-FK-OR])*)$", Pattern.DOTALL);
     private static final Pattern NPC_PREFIX_PATTERN = Pattern.compile(
-            "^((?:§[0-9a-fklmnorA-FKLMNOR])*)\\[(NPC|BOSS)\\]((?:\\s|§[0-9a-fklmnorA-FKLMNOR])+)([^:：\\n]+?)((?:§[0-9a-fklmnorA-FKLMNOR])*)([:：](?:\\s|§[0-9a-fklmnorA-FKLMNOR])*(.*))?$",
+            "^((?:§[0-9a-fklmnorA-FKLMNOR])*)\\[(NPC|BOSS|STATUE)\\]((?:\\s|§[0-9a-fklmnorA-FKLMNOR])+)([^:：\\n]+?)((?:§[0-9a-fklmnorA-FKLMNOR])*)([:：](?:\\s|§[0-9a-fklmnorA-FKLMNOR])*(.*))?$",
             Pattern.DOTALL
     );
     private static final Pattern BRACKET_OPTION_PATTERN = Pattern.compile("^\\[([^\\[\\]]{2,})\\]$");
     private static final Pattern NAMED_SPEAKER = Pattern.compile(
-            "^(?:§[0-9a-fk-orA-FK-OR])*[\\[【](?:NPC|BOSS)[\\]】]\\s*((?:§[0-9a-fk-orA-FK-OR])*[^:：\\n]+?)([:：].*)$",
+            "^(?:§[0-9a-fk-orA-FK-OR])*[\\[【](?:NPC|BOSS|STATUE)[\\]】]\\s*((?:§[0-9a-fk-orA-FK-OR])*[^:：\\n]+?)([:：].*)$",
             Pattern.DOTALL);
     private static final Pattern MULTI_SPACE = Pattern.compile("\\s+");
 
@@ -281,7 +281,7 @@ public class DialogueDictionary {
 
         if (core.isEmpty()) return raw;
         String cleanCore = normalizeKey(core);
-        if (cleanCore.isEmpty() || cleanCore.equals("[NPC]") || cleanCore.equals("[BOSS]")) {
+        if (cleanCore.isEmpty() || cleanCore.equals("[NPC]") || cleanCore.equals("[BOSS]") || cleanCore.equals("[STATUE]")) {
             return raw;
         }
 
@@ -334,7 +334,7 @@ public class DialogueDictionary {
 
         if (core.isEmpty()) return raw;
         String cleanCore = normalizeKey(core);
-        if (cleanCore.isEmpty() || cleanCore.equals("[NPC]") || cleanCore.equals("[BOSS]") || countAsciiLetters(cleanCore) < 3) {
+        if (cleanCore.isEmpty() || cleanCore.equals("[NPC]") || cleanCore.equals("[BOSS]") || cleanCore.equals("[STATUE]") || countAsciiLetters(cleanCore) < 3) {
             return raw;
         }
 
@@ -500,7 +500,7 @@ public class DialogueDictionary {
         return null;
     }
 
-    private String resolveMappedToken(String set, String value) {
+    String resolveMappedToken(String set, String value) {
         if (tokenDictionary == null) return value;
         Map<String, String> aliases = captureTokenSets.get(set);
         if (aliases == null) return value;

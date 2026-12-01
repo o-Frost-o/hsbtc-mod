@@ -209,7 +209,13 @@ public class TranslationCore {
     private static final Pattern COLOR_CODE_PATTERN = Pattern.compile("§[0-9a-fklmnorA-FKLMNOR]");
     private static final Pattern CJK_CHAR_PATTERN = Pattern.compile("[\\u4e00-\\u9fff]");
     private static final Pattern SCOREBOARD_META_PATTERN = Pattern.compile("^\\d{2}/\\d{2}/\\d{2}(?:\\s+[mML][\\w-]+)?$");
-    private static final Pattern PLAYER_CHAT_PATTERN = Pattern.compile("^(?:\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3})\\]\\s+)?[A-Za-z0-9_]{2,16}:\\s+.*");
+    private static final Pattern PLAYER_CHAT_PATTERN = Pattern.compile(
+            "^(?:\\[\\d+[^\\]]*\\]\\s+)?(?:[^\\x00-\\x7F]\\s+)?(?:\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3}|OWNER|S|V|GUILD|PARTY|CO-OP|OFFICER)\\]\\s+)*[A-Za-z0-9_]{2,16}:\\s+.*");
+    private static final Pattern RANKED_PLAYER_CHAT_PATTERN = Pattern.compile(
+            "^(?:(?:\\[\\d+[^\\]]*\\]\\s+)(?:[^\\x00-\\x7F]\\s+)?(?:\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3}|OWNER|S|V|GUILD|PARTY|CO-OP|OFFICER)\\]\\s+)*|(?:\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3}|OWNER|S|V|GUILD|PARTY|CO-OP|OFFICER)\\]\\s+)+)[A-Za-z0-9_]{2,16}:\\s+.*");
+    private static final Pattern CHAT_NOISE_PATTERN = Pattern.compile(
+            "^(?:\\[(?:VIP|MVP)\\+*|(?:\\[(?:VIP\\+{0,1}|MVP\\+{0,2}|YOUTUBE|ADMIN|MOD|HELPER|PIG\\+{3})\\]\\s+)?[A-Za-z0-9_]{2,16}\\s+joined the lobby!|Click to show social options for [A-Za-z0-9_]{2,16}|\\[Skyblocker\\].*)$",
+            Pattern.CASE_INSENSITIVE);
     private static final Pattern HOLOGRAM_SINGLE_TOKEN_PATTERN = Pattern.compile("^[A-Za-z0-9_]{3,16}$");
     private static final Pattern HOLOGRAM_COUNTER_PATTERN = Pattern.compile("^(?:\\d[\\d,.]*\\s*(?:ms|s|Players?)|\\[\\d+\\])$", Pattern.CASE_INSENSITIVE);
 
@@ -281,6 +287,12 @@ public class TranslationCore {
         this.interceptionManager = interceptionManager;
         this.textTraverser = textTraverser;
         this.config = config;
+        if (dialogueDictionary != null) {
+            dialogueDictionary.setCaptureLocalizer((type, value) -> {
+                String mapped = dialogueDictionary.resolveMappedToken(type, value);
+                return !mapped.equals(value) ? mapped : this.localizeCapture(type, value);
+            });
+        }
         if (loreLineDictionary != null) loreLineDictionary.setCaptureLocalizer(this::localizeCapture);
         menuDictionary.setCaptureLocalizer(this::localizeCapture);
     }
@@ -412,7 +424,7 @@ public class TranslationCore {
     }
 
     private static final Pattern NPC_SPEECH =
-            Pattern.compile("^\\[(?:NPC|BOSS)]\\s+[^:：\\n]+[:：]\\s*(.*)$", Pattern.DOTALL);
+            Pattern.compile("^\\[(?:NPC|BOSS|STATUE)]\\s+[^:：\\n]+[:：]\\s*(.*)$", Pattern.DOTALL);
     private static final Pattern ENGLISH_REFERENCE = Pattern.compile("（[A-Za-z][^）]*）");
     private static final Pattern ENGLISH_PROSE = Pattern.compile(
             "(?i)\\b(?:the|and|your|you|with|from|for|will|are|has|this|that|into)\\s+[a-z]{2,}\\b");
@@ -423,7 +435,7 @@ public class TranslationCore {
         return ENGLISH_PROSE.matcher(ENGLISH_REFERENCE.matcher(plain).replaceAll("")).find();
     }
 
-    private static boolean hasUntranslatedNpcBody(String original, String localized) {
+    public static boolean hasUntranslatedNpcBody(String original, String localized) {
         var source = NPC_SPEECH.matcher(COLOR_CODE_PATTERN.matcher(original).replaceAll("").strip());
         var target = NPC_SPEECH.matcher(COLOR_CODE_PATTERN.matcher(localized).replaceAll("").strip());
         return source.matches() && target.matches()
@@ -452,7 +464,14 @@ public class TranslationCore {
         if (category == ComponentCategory.CHAT) {
             String original = component.getString();
             String clean = COLOR_CODE_PATTERN.matcher(original).replaceAll("").stripLeading();
-            if (clean.startsWith("[NPC]") || clean.startsWith("[BOSS]")) {
+            if (!isSpeakerPrefix(clean) && RANKED_PLAYER_CHAT_PATTERN.matcher(clean).matches()) {
+                return component;
+            }
+            if (original.indexOf('\n') >= 0
+                    && (core.dialogueDictionary == null || core.dialogueDictionary.translate(original).equals(original))) {
+                return translateMultilineChat(component);
+            }
+            if (isSpeakerPrefix(clean)) {
                 return DynamicItemCombiner.translateStyledLine(component, s -> core.translateAndCapture(s, category));
             }
 
@@ -463,6 +482,37 @@ public class TranslationCore {
             }
         }
         return core.getTextTraverser().translateRecursive(component, s -> core.translateAndCapture(s, category));
+    }
+
+    private static boolean isSpeakerPrefix(String clean) {
+        return clean.startsWith("[NPC]") || clean.startsWith("[BOSS]") || clean.startsWith("[STATUE]");
+    }
+
+    private static Component translateMultilineChat(Component message) {
+        List<MutableComponent> lines = new ArrayList<>();
+        lines.add(Component.empty());
+        message.visit((style, literal) -> {
+            String[] parts = literal.split("\\n", -1);
+            for (int index = 0; index < parts.length; index++) {
+                if (index > 0) lines.add(Component.empty());
+                if (!parts[index].isEmpty()) {
+                    lines.getLast().append(Component.literal(parts[index]).setStyle(style));
+                }
+            }
+            return Optional.empty();
+        }, Style.EMPTY);
+
+        MutableComponent translatedMessage = Component.empty();
+        boolean changed = false;
+        for (int index = 0; index < lines.size(); index++) {
+            if (index > 0) translatedMessage.append("\n");
+            MutableComponent line = lines.get(index);
+            if (line.getString().isEmpty()) continue;
+            Component translated = translateComponent(line, ComponentCategory.CHAT);
+            changed |= !translated.getString().equals(line.getString());
+            translatedMessage.append(translated);
+        }
+        return changed ? translatedMessage : message;
     }
 
     /** Translates logical book lines across style boundaries, retaining clickable text styles. */
@@ -551,9 +601,14 @@ public class TranslationCore {
         if (CJK_CHAR_PATTERN.matcher(clean).find()) return false;
         if ("mc.hypixel.net".equalsIgnoreCase(clean) || "www.hypixel.net".equalsIgnoreCase(clean)) return false;
         if (SCOREBOARD_META_PATTERN.matcher(clean).matches()) return false;
-        if (category == ComponentCategory.CHAT && !clean.startsWith("[NPC]") && !clean.startsWith("[BOSS]")
-                && PLAYER_CHAT_PATTERN.matcher(clean).matches()) {
-            return false;
+        if (category == ComponentCategory.CHAT && !isSpeakerPrefix(clean)) {
+            if (CHAT_NOISE_PATTERN.matcher(clean).matches()
+                    || (clean.contains("Hypixel Level:") && clean.contains("Achievement Points:"))) {
+                return false;
+            }
+            if (!clean.startsWith("CROWD:") && PLAYER_CHAT_PATTERN.matcher(clean).matches()) {
+                return false;
+            }
         }
         if (category == ComponentCategory.ENTITY_TAGS
                 && (HOLOGRAM_SINGLE_TOKEN_PATTERN.matcher(clean).matches()

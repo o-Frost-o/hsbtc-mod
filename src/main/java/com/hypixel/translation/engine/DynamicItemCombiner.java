@@ -920,7 +920,12 @@ public class DynamicItemCombiner {
     }
 
     private static boolean charsMatch(char src, char dst) {
-        return src == dst || (src == ':' && dst == '：');
+        return src == dst
+                || (src == ':' && dst == '：')
+                || (src == '[' && dst == '［')
+                || (src == ']' && dst == '］')
+                || (src == '(' && dst == '（')
+                || (src == ')' && dst == '）');
     }
 
     private static boolean isProtectedBoundarySpace(String src, Style[] srcStyles, int i, int M) {

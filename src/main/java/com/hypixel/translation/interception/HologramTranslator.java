@@ -44,8 +44,20 @@ public class HologramTranslator {
         if (menu != null && !menu.translatePerson(plain).equals(plain)) {
             return DynamicItemCombiner.translateStyledLine(component, menu::translatePerson);
         }
-        if (dialogueDict != null && !dialogueDict.translate(plain).equals(plain)) {
-            return DynamicItemCombiner.translateStyledLine(component, dialogueDict::translate);
+        if (dialogueDict != null) {
+            String dialogueTranslated = dialogueDict.translate(plain);
+            if (!dialogueTranslated.equals(plain)) {
+                if (ModConfig.getInstance().isUntranslatedCapture()
+                        && TranslationCore.hasUntranslatedNpcBody(plain, dialogueTranslated)
+                        && TranslationCore.shouldCaptureUntranslated(plain, ComponentCategory.ENTITY_TAGS)) {
+                    UntranslatedCaptureQueue queue = core != null ? core.getUntranslatedQueue() : null;
+                    if (queue != null) {
+                        queue.capture(plain, "hologram");
+                    }
+                }
+                return DynamicItemCombiner.translateStyledLine(
+                        component, s -> s.equals(plain) ? dialogueTranslated : dialogueDict.translate(s));
+            }
         }
 
         return traverser.translateRecursive(component, s -> {
@@ -78,7 +90,7 @@ public class HologramTranslator {
             if (translated.equals(s) && itemDict != null) {
                 Matcher om = OUTER_FORMAT.matcher(s);
                 if (om.matches() && !om.group(2).isEmpty()) {
-                    String coreName = om.group(2).replaceAll("§[0-9a-fk-or]", "").trim();
+                    String coreName = om.group(2).replaceAll("§[0-9a-fk-orA-FK-OR]", "").trim();
                     ItemTranslationRecord npcRec = itemDict.get(coreName.toUpperCase(Locale.ROOT).replace(' ', '_') + "_NPC");
                     if (npcRec == null) {
                         ItemTranslationRecord byEn = itemDict.getByEnglishName(coreName);

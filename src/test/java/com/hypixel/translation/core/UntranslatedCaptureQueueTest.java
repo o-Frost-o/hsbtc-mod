@@ -130,5 +130,15 @@ public class UntranslatedCaptureQueueTest extends BaseE2ETest {
         assertEquals(10, smallQueue.size());
         assertTrue(smallQueue.getRecords().values().stream()
                 .anyMatch(r -> r.cleanText().equals("[BOSS] The Watcher: New unseen boss line!") && "CHAT".equals(r.category())));
+
+        // Even when full of non-dialogue CHAT or MENU_TOOLTIP entries, [NPC]/[BOSS]/[STATUE] dialogues still win eviction
+        UntranslatedCaptureQueue chatFilledQueue = new UntranslatedCaptureQueue(5);
+        for (int i = 0; i < 5; i++) {
+            chatFilledQueue.capture("Generic notice " + i, ComponentCategory.CHAT);
+        }
+        chatFilledQueue.capture("[STATUE] Oruo the Omniscient: Brand new unseen quiz line!", ComponentCategory.CHAT);
+        assertEquals(5, chatFilledQueue.size());
+        assertTrue(chatFilledQueue.getRecords().values().stream()
+                .anyMatch(r -> r.cleanText().equals("[STATUE] Oruo the Omniscient: Brand new unseen quiz line!")));
     }
 }

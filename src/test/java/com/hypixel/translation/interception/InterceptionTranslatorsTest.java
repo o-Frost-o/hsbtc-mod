@@ -394,13 +394,12 @@ public class InterceptionTranslatorsTest extends BaseE2ETest {
         assertTrue(watcherZh.contains("預見"), "Expected Watcher 0.27.2 greeting translated: " + watcherZh);
         assertEquals(watcherRaw, ChatTranslator.translateChatMessage(Component.literal(watcherRaw), true).getString());
 
-        // 2. Typographic normalization (ASCII ' and ... match curly ’ and … in dictionary)
+        // 2. Typographic normalization (ASCII ' and ... match curly ’ and … in dictionary; verify BODY translated, not just boss name)
         String bonzoZh = prod.translate("[BOSS] Bonzo: Gratz for making it this far, but I'm basically unbeatable.");
-        assertNotEquals("[BOSS] Bonzo: Gratz for making it this far, but I'm basically unbeatable.", bonzoZh);
-        assertTrue(bonzoZh.matches(".*[\\u4e00-\\u9fff].*"), "Bonzo ASCII apostrophe must match: " + bonzoZh);
+        assertTrue(bonzoZh.contains("邦佐") && bonzoZh.contains("無敵"), "Bonzo ASCII apostrophe body must translate: " + bonzoZh);
 
         String goldorZh = prod.translate("[BOSS] Goldor: Little ants, plotting and scheming, thinking they are invincible...");
-        assertTrue(goldorZh.matches(".*[\\u4e00-\\u9fff].*"), "Goldor ASCII ellipsis must match: " + goldorZh);
+        assertTrue(goldorZh.contains("戈爾德") && goldorZh.contains("螻蟻"), "Goldor ASCII ellipsis body must translate: " + goldorZh);
 
         // 3. Wither King (no "The"), Livid opening + clone patterns, Maxor, Sadan, Arachne
         assertTrue(prod.translate("[BOSS] Wither King: You... again?").contains("凋零之王"));
@@ -443,5 +442,113 @@ public class InterceptionTranslatorsTest extends BaseE2ETest {
         assertFalse(TranslationCore.shouldCaptureUntranslated("172ms", ComponentCategory.ENTITY_TAGS));
         assertFalse(TranslationCore.shouldCaptureUntranslated("[127]", ComponentCategory.ENTITY_TAGS));
         assertTrue(TranslationCore.shouldCaptureUntranslated("Mysterious Floating Lore", ComponentCategory.ENTITY_TAGS));
+    }
+
+    @Test
+    @DisplayName("Verify [STATUE], Three Weirdos, Watcher 2-dot/fail, multiline chat, hologram body capture, player chat filter, item localizer, and option ClickEvent alignment")
+    void testStatueMultilineHologramCapturePlayerFilterAndOptionAlignment() {
+        ModConfig config = ModConfig.getInstance();
+        boolean prevCapture = config.isUntranslatedCapture();
+        boolean prevAlt = config.isEnableAltShiftPreview();
+        config.setUntranslatedCapture(true);
+        config.setEnableAltShiftPreview(true);
+        com.hypixel.translation.core.TranslationCore core = com.hypixel.translation.core.TranslationCore.getInstance();
+        DialogueDictionary prod = core.getDialogueDictionary();
+        try {
+            // 1. [STATUE] Oruo the Omniscient (exact, dynamic, fallback, bare guard, Alt preview)
+            assertEquals("[STATUE]", prod.translate("[STATUE]"));
+            String oruoIntro = prod.translate("[STATUE] Oruo the Omniscient: I am Oruo the Omniscient. I have lived many lives. I have learned all there is to know.");
+            assertTrue(oruoIntro.contains("全知者歐魯歐") && oruoIntro.contains("輪迴"), "Oruo intro failed: " + oruoIntro);
+            String oruoCorrect = prod.translate("[STATUE] Oruo the Omniscient: O_Frost_O answered Question #2 correctly!");
+            assertTrue(oruoCorrect.contains("全知者歐魯歐") && oruoCorrect.contains("O_Frost_O") && oruoCorrect.contains("#2"),
+                    "Oruo question pattern failed: " + oruoCorrect);
+            String oruoFallback = prod.translate("[STATUE] Oruo the Omniscient: Unmapped statue trivia statement.");
+            assertTrue(oruoFallback.contains("全知者歐魯歐") && oruoFallback.contains("Unmapped statue trivia statement."),
+                    "Oruo fallback failed: " + oruoFallback);
+            Component oruoComp = Component.literal("§4[STATUE] Oruo the Omniscient§f: One more question!");
+            assertTrue(ChatTranslator.isNpcDialogue(oruoComp));
+            assertEquals(oruoComp.getString(), ChatTranslator.translateChatMessage(oruoComp, true).getString());
+            assertTrue(ChatTranslator.translateChatMessage(oruoComp, false).getString().contains("最後一題"));
+
+            // 2. Watcher 2-dot & failure variants, Three Weirdos, Kuudra, logs & static-placeholder patterns
+            assertTrue(prod.translate("[BOSS] The Watcher: I'm starting to get tired of seeing you around here..").contains("看膩"));
+            assertTrue(prod.translate("[BOSS] The Watcher: You will make an excellent addition to my collection.").contains("收藏"));
+            assertTrue(prod.translate("[NPC] Hope: At least one of them is lying, and the reward is not in Gwendolyn's chest!").contains("Gwendolyn"));
+            assertTrue(prod.translate("[NPC] Elle: What just happened!? Is this Kuudra's real lair?").contains("庫德拉"));
+            assertTrue(prod.translate("O_Frost_O has been eaten by Kuudra!").contains("吞下肚"));
+            assertTrue(prod.translate("[NPC] Dulin: Hello, O_Frost_O. Thank you for coming.").contains("O_Frost_O"));
+            assertTrue(prod.translate("DUNGEON BUFF! You found a Blessing of Stone V! (05s)").contains("磐石祝福"));
+            assertTrue(prod.translate("Your Kill Combo has expired! You reached a 21 Kill Combo!").contains("21 連殺"));
+            assertTrue(prod.translate("Bigfoot hit you with Stomp for 4,200 damage!").contains("4,200"));
+            assertTrue(prod.translate("Select an option: [The /report command. Noted.]").contains("[/report"));
+            assertTrue(prod.translate("Select an option: [Yeah.]").contains("["));
+
+            // 3. Item localization in DialogueDictionary via TranslationCore captureLocalizer
+            String rareDrop = prod.translate("RARE DROP! Hyperion (+73 Magic Find)");
+            assertTrue(rareDrop.contains("亥伯龍") && rareDrop.contains("73"), "Expected ItemDictionary lookup in dialogue pattern: " + rareDrop);
+
+            // 4. Multi-line chat message splits on \n and preserves ClickEvent
+            ClickEvent deliveryClick = new ClickEvent.RunCommand("/pickupstash");
+            Component multiLine = Component.literal("§6You have §e4 §6unclaimed deliveries!\n")
+                    .append(Component.literal("§eClick here or talk to Jerry to claim them!")
+                            .setStyle(Style.EMPTY.withClickEvent(deliveryClick)));
+            Component multiOut = TranslationCore.translateComponent(multiLine, ComponentCategory.CHAT);
+            String multiStr = multiOut.getString();
+            assertTrue(multiStr.contains("\n") && multiStr.contains("4") && multiStr.contains("傑瑞"),
+                    "Expected multi-line chat to translate both lines: " + multiStr);
+            assertTrue(multiOut.visit((style, text) -> deliveryClick.equals(style.getClickEvent())
+                    ? Optional.of(true) : Optional.empty(), Style.EMPTY).orElse(false),
+                    "Expected ClickEvent preserved on second line of multiline chat");
+
+            Component catacombsEntry = Component.literal("-----------------------------\n[VIP] O_Frost_O entered The Catacombs, Entrance!\n-----------------------------");
+            String catEntryOut = TranslationCore.translateComponent(catacombsEntry, ComponentCategory.CHAT).getString();
+            assertTrue(catEntryOut.contains("地下墓穴") && catEntryOut.contains("O_Frost_O"),
+                    "Expected Catacombs multi-line entry banner translated: " + catEntryOut);
+
+            // 5. HologramTranslator captures partially translated [BOSS] floating hologram when body is unknown
+            String unseenHolo = "[BOSS] The Watcher: Unseen floating watcher test speech 9981.";
+            Component holoOut = HologramTranslator.translate(Component.literal(unseenHolo), null);
+            assertTrue(holoOut.getString().contains("守望者"), "Expected boss name translated in hologram: " + holoOut.getString());
+            assertTrue(core.getUntranslatedQueue().getRecords().values().stream()
+                    .anyMatch(r -> r.cleanText().equals(unseenHolo)),
+                    "Expected partially translated [BOSS] hologram body to be captured into UntranslatedCaptureQueue");
+
+            // 6. SkyBlock player chat + hover card noise is ignored and never captured
+            String hoverCard = "[VIP] DivineBlaze_\nHypixel Level: 120\nAchievement Points: 2,500\nGuild: None\n\nClick to view DivineBlaze_'s profile!";
+            Component sbPlayerChat = Component.empty()
+                    .append(Component.literal("[220] α ").withStyle(ChatFormatting.GRAY))
+                    .append(Component.literal("[VIP] DivineBlaze_").setStyle(
+                            Style.EMPTY.withHoverEvent(new HoverEvent.ShowText(Component.literal(hoverCard)))))
+                    .append(Component.literal(": unique player chat xyz991"));
+            int beforeCount = core.getUntranslatedQueue().size();
+            Component playerOut = TranslationCore.translateComponent(sbPlayerChat, ComponentCategory.CHAT);
+            assertEquals(sbPlayerChat.getString(), playerOut.getString());
+            assertEquals(beforeCount, core.getUntranslatedQueue().size(),
+                    "Player chat and its hover card must not add any capture entries");
+            assertFalse(TranslationCore.shouldCaptureUntranslated("[MVP", ComponentCategory.CHAT));
+            assertFalse(TranslationCore.shouldCaptureUntranslated("[MVP+] Geret19 joined the lobby!", ComponentCategory.CHAT));
+            assertFalse(TranslationCore.shouldCaptureUntranslated("Click to show social options for daturasniffer", ComponentCategory.CHAT));
+            assertFalse(TranslationCore.shouldCaptureUntranslated(hoverCard, ComponentCategory.CHAT));
+            assertTrue(TranslationCore.shouldCaptureUntranslated("CROWD: Brand new crowd chant!", ComponentCategory.CHAT));
+
+            // 7. Multi-option Select an option preserves distinct ClickEvents on each option
+            ClickEvent click0 = new ClickEvent.RunCommand("/selectnpcoption 0");
+            ClickEvent click1 = new ClickEvent.RunCommand("/selectnpcoption 1");
+            Component multiOpt = Component.literal("Select an option: ")
+                    .append(Component.literal("[Yes]").setStyle(Style.EMPTY.withClickEvent(click0)))
+                    .append(Component.literal(" "))
+                    .append(Component.literal("[Huh?]").setStyle(Style.EMPTY.withClickEvent(click1)));
+            Component optOut = TranslationCore.translateComponent(multiOpt, ComponentCategory.CHAT);
+            assertEquals("選擇一個選項：[好] [蛤？]", optOut.getString());
+            assertTrue(optOut.visit((style, text) -> click0.equals(style.getClickEvent()) && text.contains("好")
+                    ? Optional.of(true) : Optional.empty(), Style.EMPTY).orElse(false),
+                    "Option 0 ClickEvent must stay aligned on [好]");
+            assertTrue(optOut.visit((style, text) -> click1.equals(style.getClickEvent()) && text.contains("蛤")
+                    ? Optional.of(true) : Optional.empty(), Style.EMPTY).orElse(false),
+                    "Option 1 ClickEvent must stay aligned on [蛤？]");
+        } finally {
+            config.setUntranslatedCapture(prevCapture);
+            config.setEnableAltShiftPreview(prevAlt);
+        }
     }
 }

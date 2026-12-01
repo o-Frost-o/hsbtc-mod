@@ -55,7 +55,8 @@ public class UntranslatedCaptureQueue {
         String tag = (categoryTag != null && !categoryTag.isBlank()) ? categoryTag : "GENERAL";
         String hash = sha256(clean);
         if (queue.size() >= maxCapacity && !queue.containsKey(hash)) {
-            if (!"CHAT".equalsIgnoreCase(tag) || !evictLowPriorityEntry()) {
+            int incomingPriority = priorityOf(tag, clean);
+            if (incomingPriority <= 0 || !evictLowerPriorityEntry(incomingPriority)) {
                 return; // Gracefully drop excess entries to avoid memory leaks
             }
         }
@@ -140,13 +141,32 @@ public class UntranslatedCaptureQueue {
         return loaded;
     }
 
-    private boolean evictLowPriorityEntry() {
-        for (Map.Entry<String, UntranslatedRecord> entry : queue.entrySet()) {
-            UntranslatedRecord rec = entry.getValue();
-            if (rec != null && ("hologram".equalsIgnoreCase(rec.category())
-                    || "scoreboard".equalsIgnoreCase(rec.category()))) {
-                if (queue.remove(entry.getKey(), rec)) {
-                    return true;
+    private static int priorityOf(String category, String cleanText) {
+        if (cleanText != null && (cleanText.startsWith("[NPC]") || cleanText.startsWith("[BOSS]")
+                || cleanText.startsWith("[STATUE]") || cleanText.startsWith("Select an option:")
+                || cleanText.startsWith("Click an option:"))) {
+            return 3;
+        }
+        if ("CHAT".equalsIgnoreCase(category)) {
+            return 2;
+        }
+        if ("hologram".equalsIgnoreCase(category)
+                || "scoreboard".equalsIgnoreCase(category)
+                || "ENTITY_TAGS".equalsIgnoreCase(category)
+                || "TAB_LIST".equalsIgnoreCase(category)) {
+            return 0;
+        }
+        return 1;
+    }
+
+    private boolean evictLowerPriorityEntry(int incomingPriority) {
+        for (int targetPriority = 0; targetPriority < incomingPriority; targetPriority++) {
+            for (Map.Entry<String, UntranslatedRecord> entry : queue.entrySet()) {
+                UntranslatedRecord rec = entry.getValue();
+                if (rec != null && priorityOf(rec.category(), rec.cleanText()) == targetPriority) {
+                    if (queue.remove(entry.getKey(), rec)) {
+                        return true;
+                    }
                 }
             }
         }
