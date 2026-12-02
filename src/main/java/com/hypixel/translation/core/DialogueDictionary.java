@@ -36,13 +36,24 @@ public class DialogueDictionary {
             Pattern.DOTALL);
     private static final Pattern MULTI_SPACE = Pattern.compile("\\s+");
     private static final Pattern ELLIPSIS_SPACING = Pattern.compile("\\s*\\.{2,}\\s*");
-    private static final Pattern MULTI_DOTS = Pattern.compile("\\.{2,}");
+    private static final Pattern REGEX_ELLIPSIS_OUTSIDE_QUOTE = Pattern.compile("(?:\\\\ | |\\\\s[*+?]?)*(?:\\\\\\.){2,}(?:\\\\ | |\\\\s[*+?]?)*");
+    private static final Pattern LEADING_OBFUSCATED_WRAPPER = Pattern.compile(
+            "^((?:\\s|§[0-9a-fA-Fl-oL-O])*§[kK](?:§[0-9a-fA-Fk-oK-O])*[^§\\s]{1,4}(?:§[rR])?(?:\\s|§[0-9a-fA-Fk-oK-OrR])+)(.+)$",
+            Pattern.DOTALL);
+    private static final Pattern TRAILING_OBFUSCATED_WRAPPER = Pattern.compile(
+            "^(.+?)((?:\\s|§[0-9a-fA-Fk-oK-OrR])+(?:§[0-9a-fA-Fl-oL-O])*§[kK](?:§[0-9a-fA-Fk-oK-O])*[^§\\s]{1,4}(?:\\s|§[0-9a-fA-Fk-oK-OrR])*)$",
+            Pattern.DOTALL);
 
     public static final String TOKEN_SETS = "capture_token_sets";
     private static final Map<String, DialogueDictionary> BUNDLED_CACHE = new ConcurrentHashMap<>();
 
-    public record DialogueRule(Pattern pattern, String zhTemplate, boolean verbatim, Map<String, String> types,
-                               Map<String, String> tokenSets) {}
+    public record DialogueRule(Pattern pattern, Pattern ellipsisPattern, String zhTemplate, boolean verbatim,
+                               Map<String, String> types, Map<String, String> tokenSets) {
+        public DialogueRule(Pattern pattern, String zhTemplate, boolean verbatim, Map<String, String> types,
+                            Map<String, String> tokenSets) {
+            this(pattern, buildCanonicalEllipsisPattern(pattern), zhTemplate, verbatim, types, tokenSets);
+        }
+    }
 
     private final Map<String, String> exactDialogues = new ConcurrentHashMap<>();
     private final Map<String, String> exactLowerDialogues = new ConcurrentHashMap<>();
@@ -288,22 +299,65 @@ public class DialogueDictionary {
         }
 
         if (core.isEmpty()) return raw;
+        String translated = translateCore(core);
+        if (translated != null) {
+            return lead + translated + trail;
+        }
+
+        // Fallback for Hypixel announcements wrapped in inline obfuscated §k decorative markers (e.g. "§b§k§lA§r ...")
+        if (raw.indexOf('§') >= 0 && (raw.contains("§k") || raw.contains("§K"))) {
+            String obfLead = "";
+            String obfTrail = "";
+            String unwrapped = raw;
+            Matcher leadObf = LEADING_OBFUSCATED_WRAPPER.matcher(unwrapped);
+            if (leadObf.matches()) {
+                obfLead = leadObf.group(1);
+                unwrapped = leadObf.group(2);
+            }
+            Matcher trailObf = TRAILING_OBFUSCATED_WRAPPER.matcher(unwrapped);
+            if (trailObf.matches()) {
+                unwrapped = trailObf.group(1);
+                obfTrail = trailObf.group(2);
+            }
+            if (!obfLead.isEmpty() || !obfTrail.isEmpty()) {
+                Matcher innerOuter = OUTER_FORMAT_PATTERN.matcher(unwrapped);
+                String innerLead = "";
+                String innerCore = unwrapped;
+                String innerTrail = "";
+                if (innerOuter.matches()) {
+                    innerLead = innerOuter.group(1);
+                    innerCore = innerOuter.group(2);
+                    innerTrail = innerOuter.group(3);
+                }
+                if (!innerCore.isEmpty()) {
+                    String innerHit = translateCore(innerCore);
+                    if (innerHit != null) {
+                        return obfLead + innerLead + innerHit + innerTrail + obfTrail;
+                    }
+                }
+            }
+        }
+
+        return raw;
+    }
+
+    private String translateCore(String core) {
         String cleanCore = normalizeKey(core);
         if (cleanCore.isEmpty() || cleanCore.equals("[NPC]") || cleanCore.equals("[BOSS]") || cleanCore.equals("[STATUE]")) {
-            return raw;
+            return null;
         }
 
         // 1. Direct full-string match (handles full lines as well as exact option/button labels)
         String manual = matchReviewed(cleanCore);
-        if (manual != null) return lead + addNpcReference(core, manual) + trail;
+        if (manual != null) return addNpcReference(core, manual);
         String direct = lookupExact(cleanCore);
         if (direct != null) {
-            return lead + addNpcReference(core, resolveTemplate(direct)) + trail;
+            return addNpcReference(core, resolveTemplate(direct));
         }
 
         String dynamic = translatePatternOrNpc(core, cleanCore);
         if (dynamic != null) {
-            return lead + dynamic + trail;
+            return dynamic;
         }
 
         // Interactive option brackets e.g. "[Uh, yeah. I'm the best.]" or "[Click Here]"
@@ -313,11 +367,11 @@ public class DialogueDictionary {
             String innerHit = translateFragment(inner);
             if (innerHit != null) {
                 String innerColorPrefix = extractLeadingColor(core.substring(1));
-                return lead + "[" + innerColorPrefix + innerHit + "]" + trail;
+                return "[" + innerColorPrefix + innerHit + "]";
             }
         }
 
-        return raw;
+        return null;
     }
 
     /**
@@ -490,15 +544,17 @@ public class DialogueDictionary {
     }
 
     private String matchPattern(String cleanText) {
-        String hit = matchPatternOnce(cleanText);
+        String hit = matchPatternOnce(cleanText, false);
         if (hit != null || !cleanText.contains("..")) return hit;
-        String normalized = MULTI_DOTS.matcher(cleanText).replaceAll("...");
-        return normalized.equals(cleanText) ? null : matchPatternOnce(normalized);
+        String canonical = canonicalEllipsisKey(cleanText);
+        return matchPatternOnce(canonical, true);
     }
 
-    private String matchPatternOnce(String cleanText) {
+    private String matchPatternOnce(String cleanText, boolean ellipsisFallback) {
         for (DialogueRule rule : patternRules) {
-            Matcher m = rule.pattern().matcher(cleanText);
+            Pattern candidate = ellipsisFallback ? rule.ellipsisPattern() : rule.pattern();
+            if (candidate == null) continue;
+            Matcher m = candidate.matcher(cleanText);
             if (m.matches()) {
                 CaptureTemplate.Rendered result = CaptureTemplate.bind(rule.zhTemplate(), m, this::resolveTemplate,
                         (role, value) -> {
@@ -516,6 +572,54 @@ public class DialogueDictionary {
             }
         }
         return null;
+    }
+
+    private static Pattern buildCanonicalEllipsisPattern(Pattern compiled) {
+        if (compiled == null) return null;
+        String regex = compiled.pattern();
+        if (!regex.contains("..") && !regex.contains("\\.\\.")) {
+            return null;
+        }
+        StringBuilder sb = new StringBuilder(regex.length());
+        int pos = 0;
+        boolean hasEllipsis = false;
+        while (pos < regex.length()) {
+            int qStart = regex.indexOf("\\Q", pos);
+            if (qStart < 0) {
+                String seg = regex.substring(pos);
+                String norm = REGEX_ELLIPSIS_OUTSIDE_QUOTE.matcher(seg).replaceAll("\\\\.\\\\.\\\\.");
+                if (!norm.equals(seg) || seg.contains("\\.\\.")) hasEllipsis = true;
+                sb.append(norm);
+                break;
+            }
+            if (qStart > pos) {
+                String seg = regex.substring(pos, qStart);
+                String norm = REGEX_ELLIPSIS_OUTSIDE_QUOTE.matcher(seg).replaceAll("\\\\.\\\\.\\\\.");
+                if (!norm.equals(seg) || seg.contains("\\.\\.")) hasEllipsis = true;
+                sb.append(norm);
+            }
+            int qEnd = regex.indexOf("\\E", qStart + 2);
+            if (qEnd < 0) {
+                String lit = regex.substring(qStart + 2);
+                String normLit = ELLIPSIS_SPACING.matcher(lit).replaceAll("...");
+                if (lit.contains("..")) hasEllipsis = true;
+                sb.append("\\Q").append(normLit);
+                break;
+            }
+            String lit = regex.substring(qStart + 2, qEnd);
+            String normLit = ELLIPSIS_SPACING.matcher(lit).replaceAll("...");
+            if (lit.contains("..")) hasEllipsis = true;
+            sb.append("\\Q").append(normLit).append("\\E");
+            pos = qEnd + 2;
+        }
+        if (!hasEllipsis) return null;
+        String canonical = sb.toString();
+        if (canonical.equals(regex)) return compiled;
+        try {
+            return Pattern.compile(canonical, compiled.flags());
+        } catch (Exception ignored) {
+            return compiled;
+        }
     }
 
     String resolveMappedToken(String set, String value) {

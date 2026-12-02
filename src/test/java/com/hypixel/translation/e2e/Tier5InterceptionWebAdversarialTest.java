@@ -366,39 +366,57 @@ public class Tier5InterceptionWebAdversarialTest extends BaseE2ETest {
         ComponentCategory[] categories = ComponentCategory.values();
         InterceptionMode[] modes = InterceptionMode.values();
 
-        for (int i = 0; i < numThreads; i++) {
-            final int threadId = i;
-            executor.submit(() -> {
-                try {
-                    for (int j = 0; j < opsPerThread; j++) {
-                        ComponentCategory cat = categories[(threadId + j) % categories.length];
-                        InterceptionMode mode = modes[(threadId + j) % modes.length];
+        boolean origPreview = config.isEnableAltShiftPreview();
+        boolean origSub = config.isShowEnglishSubtitle();
+        try {
+            for (int i = 0; i < numThreads; i++) {
+                final int threadId = i;
+                executor.submit(() -> {
+                    try {
+                        for (int j = 0; j < opsPerThread; j++) {
+                            ComponentCategory cat = categories[(threadId + j) % categories.length];
+                            InterceptionMode mode = modes[(threadId + j) % modes.length];
 
-                        config.setInterceptionMode(cat, mode);
-                        InterceptionMode read = config.getInterceptionMode(cat);
-                        assertNotNull(read);
+                            config.setInterceptionMode(cat, mode);
+                            InterceptionMode read = config.getInterceptionMode(cat);
+                            assertNotNull(read);
 
-                        config.setEnableAltShiftPreview(j % 2 == 0);
-                        boolean preview = config.isEnableAltShiftPreview();
-                        assertEquals(preview, config.isEnableAltShiftPreview());
+                            config.setEnableAltShiftPreview(j % 2 == 0);
+                            config.isEnableAltShiftPreview();
 
-                        config.setShowEnglishSubtitle(j % 3 == 0);
-                        boolean sub = config.isShowEnglishSubtitle();
-                        assertEquals(sub, config.isShowEnglishSubtitle());
+                            config.setShowEnglishSubtitle(j % 3 == 0);
+                            config.isShowEnglishSubtitle();
+                        }
+                    } catch (Throwable t) {
+                        errors.incrementAndGet();
+                    } finally {
+                        latch.countDown();
                     }
-                } catch (Throwable t) {
-                    errors.incrementAndGet();
-                } finally {
-                    latch.countDown();
-                }
-            });
+                });
+            }
+
+            boolean completed = latch.await(10, TimeUnit.SECONDS);
+            executor.shutdown();
+
+            assertTrue(completed);
+            assertEquals(0, errors.get(), "Concurrent access to ModConfig produced errors");
+
+            // Post-contention single-writer consistency check
+            config.setEnableAltShiftPreview(true);
+            assertTrue(config.isEnableAltShiftPreview());
+            config.setEnableAltShiftPreview(false);
+            assertFalse(config.isEnableAltShiftPreview());
+            config.setShowEnglishSubtitle(true);
+            assertTrue(config.isShowEnglishSubtitle());
+            config.setShowEnglishSubtitle(false);
+            assertFalse(config.isShowEnglishSubtitle());
+        } finally {
+            config.setEnableAltShiftPreview(origPreview);
+            config.setShowEnglishSubtitle(origSub);
+            for (ComponentCategory cat : categories) {
+                config.setInterceptionMode(cat, InterceptionMode.DISPLAY);
+            }
         }
-
-        boolean completed = latch.await(10, TimeUnit.SECONDS);
-        executor.shutdown();
-
-        assertTrue(completed);
-        assertEquals(0, errors.get(), "Concurrent access to ModConfig produced errors");
     }
 
     // =========================================================================

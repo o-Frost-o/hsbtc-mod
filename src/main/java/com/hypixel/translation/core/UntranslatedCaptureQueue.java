@@ -16,6 +16,7 @@ import java.security.MessageDigest;
 import java.util.Collections;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.function.Predicate;
 import java.util.regex.Pattern;
 
 /**
@@ -75,6 +76,20 @@ public class UntranslatedCaptureQueue {
 
     public void clear() {
         queue.clear();
+    }
+
+    public int prune(Predicate<UntranslatedRecord> keep) {
+        if (keep == null) return 0;
+        int removed = 0;
+        for (Map.Entry<String, UntranslatedRecord> entry : queue.entrySet()) {
+            UntranslatedRecord rec = entry.getValue();
+            if (rec == null || !keep.test(rec)) {
+                if (queue.remove(entry.getKey(), rec)) {
+                    removed++;
+                }
+            }
+        }
+        return removed;
     }
 
     public Map<String, UntranslatedRecord> getRecords() {

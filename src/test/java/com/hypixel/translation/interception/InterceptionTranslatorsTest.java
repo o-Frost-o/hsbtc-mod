@@ -607,5 +607,96 @@ public class InterceptionTranslatorsTest extends BaseE2ETest {
         assertTrue(prod.translate("You are the 1st player to obtain this item!").contains("1"));
         assertTrue(prod.translate("You placed a Trap near a Shard location! (6/10 traps placed)").contains("6/10"));
         assertTrue(prod.translate("You dug out a Griffin Burrow! (3/5)").contains("3/5"));
+
+        // 5. Bidirectional dynamic pattern ellipsis (.. <-> ..., spacing around ...) and inline §-inside-ellipsis
+        String velyna1 = prod.translate("[NPC] Velyna: 1,500 Intelligence! That's... ok I guess!");
+        assertTrue(velyna1.contains("1,500") && velyna1.contains("算可以吧"), "Velyna ellipsis spacing failed: " + velyna1);
+        String velyna2 = prod.translate("[NPC] Velyna: 1,500 Intelligence! That's.. ok I guess!");
+        assertTrue(velyna2.contains("1,500") && velyna2.contains("算可以吧"), "Velyna 2-dot spacing failed: " + velyna2);
+        String rabbitUncle = prod.translate("[NPC] Rabbit Uncle: O_Frost_O... you have to hire me. Please.");
+        assertTrue(rabbitUncle.contains("O_Frost_O") && rabbitUncle.contains("求你了"), "Rabbit Uncle ellipsis spacing failed: " + rabbitUncle);
+        String jakeNoSpace = prod.translate("[NPC] Jake: ..BETH?? AND O_Frost_O, WHAT ARE YOU GUYS DOING IN HERE???");
+        assertTrue(jakeNoSpace.contains("O_Frost_O") && jakeNoSpace.contains("這裡"), "Jake 2-dot no-space failed: " + jakeNoSpace);
+        String colorInDots = prod.translate("§c[BOSS] The Watcher§f: Ah, we meet again. As I foresaw§7.§8.§7.");
+        assertTrue(colorInDots.contains("守望者") && colorInDots.contains("預見"), "Color inside ellipsis failed: " + colorInDots);
+
+        isolated.registerPattern("^Wait\\.\\. (?<who>[A-Za-z]+)$", "等等……${who}");
+        assertEquals("等等……Alice", isolated.translate("Wait... Alice"));
+        assertEquals("等等……Alice", isolated.translate("Wait...Alice"));
+        assertEquals("Wait. Alice", isolated.translate("Wait. Alice"), "Single period must never match ellipsis pattern");
+
+        // 6. Inline obfuscated §k decorative wrapper fallback
+        String partyBanner = prod.translate("§b§k§lA§r §aEveryone is having a party in the §bVillage§a!");
+        assertTrue(partyBanner.startsWith("§b§k§lA§r ") && partyBanner.contains("村莊"),
+                "Inline §k wrapper must be preserved while translating announcement: " + partyBanner);
+        String cakeBanner = prod.translate("§b§k§lA§r §dCLICK HERE to get your SPECIAL new year cake!");
+        assertTrue(cakeBanner.startsWith("§b§k§lA§r ") && cakeBanner.contains("新年蛋糕"),
+                "Inline §k new year cake banner failed: " + cakeBanner);
+
+        // 7. Newly supplemented Watcher/Boss/Catacombs/log/converted-placeholder entries
+        assertTrue(prod.translate("[BOSS] The Watcher: We're always watching. Come down from there!").contains("一直盯著"));
+        assertTrue(prod.translate("[BOSS] The Watcher: This one looks like a fighter.").contains("很會打"));
+        assertTrue(prod.translate("[BOSS] The Watcher: Hmm... This one!").contains("就這個"));
+        assertTrue(prod.translate("[BOSS] The Watcher: Ouch, just kidding...").contains("騙你們"));
+        assertTrue(prod.translate("[BOSS] Goldor: Don't think you can hide from me").contains("戈爾德"));
+        assertTrue(prod.translate("[NPC] Mort: ✆ Could you maybe give me a Spirit Mask?").contains("靈魂面具"));
+        assertTrue(prod.translate("[NPC] Frosty: I noticed you don't have a Snow Cannon, would you like to buy another?").contains("雪球加農砲"));
+        assertTrue(prod.translate("You hear the sound of something opening...").contains("機關開啟"));
+        assertTrue(prod.translate("Click HERE to re-queue into The Catacombs!").contains("地下墓穴"));
+        assertTrue(prod.translate("Complete the Quiz").contains("測驗"));
+        assertTrue(prod.translate("The Flamethrower hit you for 1,283.8 damage!").contains("1,283.8"));
+        assertTrue(prod.translate("The Tripwire Trap hit you for 1,480.2 damage!").contains("1,480.2"));
+        assertTrue(prod.translate("Request join for Dungeon Hub #3 (mini98DQ)...").contains("mini98DQ"));
+        assertTrue(prod.translate("Used Ragnarok!").contains("Ragnarok"));
+        assertTrue(prod.translate("+50 Kill Combo").contains("50 連殺"));
+        assertTrue(prod.translate("Warped to Community Center!").contains("Community Center"));
+        assertTrue(prod.translate("Elizabeth gave you 75 SkyBlock Gems!").contains("75"));
+        assertTrue(prod.translate("DUPLICATE RABBIT! +5,771,605 Chocolate").contains("5,771,605"));
+        assertTrue(prod.translate("One or more items didn't fit in your inventory and were added to your material stash! Click here to pick them up!").contains("儲藏庫"));
+        assertTrue(prod.translate("☺ A Golden Jerry appeared!").contains("傑瑞"));
+        assertTrue(prod.translate("[NPC] Pablo: I need a Enchanted Dandelion.").contains("巴勃羅"));
+        assertTrue(prod.translate("[NPC] Rezzus: For this event, you are on the Red team!").contains("雷祖斯"));
+        assertTrue(prod.translate("[NPC] Jacob: ✆ Howdy, just telling ya there are contests today for Wheat, Carrot, and Potato!").contains("雅各布"));
+        assertTrue(prod.translate("[NPC] Rusty: Ever wondered how I find all the things that other players lost? I outsource it. Right now, someone is looking for their Wheat. Can you find that for me?").contains("拉斯蒂"));
+        assertTrue(prod.translate("You have just received 1 coin as interest in your personal bank account!").contains("1"));
+        assertTrue(prod.translate("Since you've been away you earned 500 coins as interest in your personal bank account!").contains("500"));
+
+        // 8. Styled multi-sibling Watcher component preserves colors, and multi-sibling unknown CHAT captures full line (not fragments)
+        Component styledWatcher = Component.literal("[BOSS] The Watcher").withStyle(ChatFormatting.RED)
+                .append(Component.literal(": ").withStyle(ChatFormatting.WHITE))
+                .append(Component.literal("Ah, we meet again. As I foresaw..").withStyle(ChatFormatting.WHITE));
+        Component styledWatcherOut = TranslationCore.translateComponent(styledWatcher, ComponentCategory.CHAT);
+        assertTrue(styledWatcherOut.getString().contains("守望者（The Watcher）") && styledWatcherOut.getString().contains("預見"));
+        List<Style> watcherStyles = collectCharStyles(styledWatcherOut);
+        assertEquals(TextColor.fromLegacyFormat(ChatFormatting.RED), watcherStyles.get(0).getColor());
+        assertEquals(TextColor.fromLegacyFormat(ChatFormatting.WHITE), watcherStyles.get(watcherStyles.size() - 1).getColor());
+
+        ModConfig config = ModConfig.getInstance();
+        boolean prevCapture = config.isUntranslatedCapture();
+        config.setUntranslatedCapture(true);
+        try {
+            // Tagged [S] / Guild channel player chat and bare [NPC] must never be captured
+            assertFalse(TranslationCore.shouldCaptureUntranslated("[NPC]", ComponentCategory.CHAT));
+            assertFalse(TranslationCore.shouldCaptureUntranslated("[BOSS]", ComponentCategory.CHAT));
+            assertFalse(TranslationCore.shouldCaptureUntranslated("[STATUE]", ComponentCategory.CHAT));
+            assertFalse(TranslationCore.shouldCaptureUntranslated("[S] [12930] [MVP+] lovixey: ok bro", ComponentCategory.CHAT));
+            assertFalse(TranslationCore.shouldCaptureUntranslated("Guild > [MVP+] TestUser: hello", ComponentCategory.CHAT));
+
+            int beforeSize = core.getUntranslatedQueue().size();
+            Component unrankedSplit = Component.literal("RandomGuy").append(Component.literal(": unique chat xyz774"));
+            assertEquals(unrankedSplit.getString(), TranslationCore.translateComponent(unrankedSplit, ComponentCategory.CHAT).getString());
+            assertEquals(beforeSize, core.getUntranslatedQueue().size(), "Unranked split player chat must not leak fragments into capture queue");
+
+            Component unknownNotice = Component.literal("§eMystery ").append(Component.literal("§6Event ").append(Component.literal("§etriggered unique9921!")));
+            TranslationCore.translateComponent(unknownNotice, ComponentCategory.CHAT);
+            assertTrue(core.getUntranslatedQueue().getRecords().values().stream()
+                            .anyMatch(r -> r.cleanText().equals("Mystery Event triggered unique9921!")),
+                    "Multi-sibling untranslated CHAT notice must capture full line, not fragments");
+            assertTrue(core.getUntranslatedQueue().getRecords().values().stream()
+                            .noneMatch(r -> r.cleanText().equals("Mystery") || r.cleanText().equals("Event")),
+                    "Multi-sibling untranslated CHAT notice must NOT pollute queue with sibling fragments");
+        } finally {
+            config.setUntranslatedCapture(prevCapture);
+        }
     }
 }

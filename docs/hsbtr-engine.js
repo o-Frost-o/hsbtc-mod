@@ -172,31 +172,63 @@
         return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     }
 
-    /** Translates a subset of Java Pattern syntax (including \Q...\E) into JS RegExp safely. */
+    /** Translates a subset of Java Pattern syntax (including \Q...\E, (?i), and identity escapes) into JS RegExp safely. */
     function compileJavaRegex(pattern) {
+        let flags = 'u';
+        let src = String(pattern || '');
+        if (src.startsWith('(?i)')) {
+            flags += 'i';
+            src = src.slice(4);
+        }
+        if (src.includes('(?i:')) {
+            flags += 'i';
+            src = src.replace(/\(\?i:/g, '(?:');
+        }
         let out = '';
         let i = 0;
         let inQuote = false;
-        while (i < pattern.length) {
-            if (!inQuote && pattern[i] === '\\' && pattern[i + 1] === 'Q') {
+        let inCharClass = false;
+        while (i < src.length) {
+            if (!inQuote && !inCharClass && src[i] === '\\' && src[i + 1] === 'Q') {
                 inQuote = true;
                 i += 2;
                 continue;
             }
-            if (inQuote && pattern[i] === '\\' && pattern[i + 1] === 'E') {
+            if (inQuote && src[i] === '\\' && src[i + 1] === 'E') {
                 inQuote = false;
                 i += 2;
                 continue;
             }
             if (inQuote) {
-                out += escapeRegExp(pattern[i]);
+                out += escapeRegExp(src[i]);
                 i++;
-            } else {
-                out += pattern[i];
-                i++;
+                continue;
             }
+            if (src[i] === '\\' && i + 1 < src.length) {
+                const next = src[i + 1];
+                if (!inCharClass && " '!,:-%/#&@~=_`\"<>".includes(next)) {
+                    out += next;
+                    i += 2;
+                    continue;
+                }
+                if (inCharClass && " '!,:%/#&@~=_`\"<>".includes(next)) {
+                    out += next;
+                    i += 2;
+                    continue;
+                }
+                out += '\\' + next;
+                i += 2;
+                continue;
+            }
+            if (src[i] === '[' && !inCharClass) {
+                inCharClass = true;
+            } else if (src[i] === ']' && inCharClass) {
+                inCharClass = false;
+            }
+            out += src[i];
+            i++;
         }
-        return new RegExp(out, 'u');
+        return new RegExp(out, flags);
     }
 
     function stripLegacyColor(text) {

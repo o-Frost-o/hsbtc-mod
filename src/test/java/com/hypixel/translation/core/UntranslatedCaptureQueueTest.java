@@ -141,4 +141,20 @@ public class UntranslatedCaptureQueueTest extends BaseE2ETest {
         assertTrue(chatFilledQueue.getRecords().values().stream()
                 .anyMatch(r -> r.cleanText().equals("[STATUE] Oruo the Omniscient: Brand new unseen quiz line!")));
     }
+
+    @Test
+    @DisplayName("Verify prune removes stale or filtered entries while retaining valid untranslated records")
+    void testPruneRemovesStaleEntries() {
+        UntranslatedCaptureQueue q = new UntranslatedCaptureQueue(10);
+        q.capture("[MVP", ComponentCategory.CHAT);
+        q.capture("[NPC]", ComponentCategory.CHAT);
+        q.capture("Brand new unseen system notice!", ComponentCategory.CHAT);
+        assertEquals(3, q.size());
+
+        int removed = q.prune(rec -> TranslationCore.shouldCaptureUntranslated(rec.rawText(), ComponentCategory.CHAT));
+        assertEquals(2, removed);
+        assertEquals(1, q.size());
+        assertTrue(q.getRecords().values().stream()
+                .anyMatch(r -> r.cleanText().equals("Brand new unseen system notice!")));
+    }
 }
