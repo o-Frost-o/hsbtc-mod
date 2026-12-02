@@ -20,6 +20,9 @@ public class LoreParser {
     private static final Pattern STAT_LINE_PATTERN = Pattern.compile(
             "^((?:§[0-9a-fklmnorA-FKLMNOR])+)?((?:[^\\x00-\\x7F]+\\s+)(?:§[0-9a-fklmnorA-FKLMNOR]+)*)?([A-Za-z][A-Za-z ]*?)((?:§[0-9a-fklmnorA-FKLMNOR])+)?\\s*:\\s*(.*)$"
     );
+    private static final Pattern ICON_STAT_LINE_PATTERN = Pattern.compile(
+            "^((?:\\s|§[0-9a-fklmnorA-FKLMNOR])*)([^\\x00-\\x7F\\s\\u4e00-\\u9fff]+\\s+" + FC + ")([A-Za-z][A-Za-z ]*?)(" + FC + "\\s+" + FC + ")([+-]?\\d[\\d,]*(?:\\.\\d+)?%?(?:\\s*(?:\\([^)]*\\)|\\[[^\\]]*\\]))*" + FC + ")$"
+    );
     private static final Pattern ENCHANT_TOKEN_PATTERN = Pattern.compile("(?<![A-Za-z0-9])([A-Za-z][A-Za-z' -]{1,30}?)\\s+([IVXLCDM]+|\\d+)(?![A-Za-z0-9])");
 
     private static final Pattern CATA_REQ_PATTERN = Pattern.compile(
@@ -92,13 +95,43 @@ public class LoreParser {
             Map.entry("Speed", "速度"),
             Map.entry("Mining Speed", "採礦速度"),
             Map.entry("Mining Fortune", "採礦幸運"),
+            Map.entry("Ore Fortune", "礦石幸運"),
+            Map.entry("Block Fortune", "方塊幸運"),
+            Map.entry("Dwarven Metal Fortune", "矮人金屬幸運"),
+            Map.entry("Gemstone Fortune", "寶石幸運"),
             Map.entry("Mining Spread", "挖掘擴散"),
             Map.entry("Gemstone Spread", "寶石擴散"),
             Map.entry("Pristine", "無瑕"),
             Map.entry("Breaking Power", "破壞力"),
             Map.entry("Farming Fortune", "農耕幸運"),
+            Map.entry("Wheat Fortune", "小麥幸運"),
+            Map.entry("Carrot Fortune", "胡蘿蔔幸運"),
+            Map.entry("Potato Fortune", "馬鈴薯幸運"),
+            Map.entry("Pumpkin Fortune", "南瓜幸運"),
+            Map.entry("Melon Fortune", "西瓜幸運"),
+            Map.entry("Mushroom Fortune", "蘑菇幸運"),
+            Map.entry("Cactus Fortune", "仙人掌幸運"),
+            Map.entry("Sugar Cane Fortune", "甘蔗幸運"),
+            Map.entry("Nether Wart Fortune", "地獄疙瘩幸運"),
+            Map.entry("Cocoa Beans Fortune", "可可豆幸運"),
+            Map.entry("Sunflower Fortune", "向日葵幸運"),
+            Map.entry("Moonflower Fortune", "月光花幸運"),
+            Map.entry("Wild Rose Fortune", "野玫瑰幸運"),
             Map.entry("Foraging Fortune", "伐木幸運"),
+            Map.entry("Wood Fortune", "木材幸運"),
+            Map.entry("Oak Fortune", "橡木幸運"),
+            Map.entry("Birch Fortune", "樺木幸運"),
+            Map.entry("Spruce Fortune", "杉木幸運"),
+            Map.entry("Dark Oak Fortune", "黑橡木幸運"),
+            Map.entry("Acacia Fortune", "相思木幸運"),
+            Map.entry("Jungle Fortune", "叢林木幸運"),
+            Map.entry("Fig Fortune", "無花果木幸運"),
+            Map.entry("Mangrove Fortune", "紅樹林木幸運"),
             Map.entry("Sweep", "橫掃"),
+            Map.entry("Respiration", "水下呼吸"),
+            Map.entry("Pull", "拉扯力"),
+            Map.entry("Hunter Fortune", "狩獵幸運"),
+            Map.entry("Hunting Wisdom", "狩獵智慧"),
             Map.entry("Ferocity", "兇暴"),
             Map.entry("Sea Creature Chance", "海怪機率"),
             Map.entry("Double Hook Chance", "雙倍上鉤機率"),
@@ -527,6 +560,15 @@ public class LoreParser {
             }
         }
 
+        // 5b. Colonless Icon Stat Line used in Stats & Equipment UI (e.g. "  Cocoa Beans Fortune 37", "  Magic Find 23.4")
+        Matcher ism = ICON_STAT_LINE_PATTERN.matcher(line);
+        if (ism.matches()) {
+            String label = ism.group(3).trim();
+            if (isStrictKnownStatLabel(label)) {
+                return safeGroup(ism, 1) + safeGroup(ism, 2) + translateStatLabel(label) + safeGroup(ism, 4) + safeGroup(ism, 5);
+            }
+        }
+
         // 6. Enchantments Line (matched cleanly across all 146+ SkyBlock enchantments)
         String enchTranslated = tryTranslateEnchantmentLine(line);
         if (enchTranslated != null) {
@@ -781,6 +823,21 @@ public class LoreParser {
             out = romanParser.translateRomanLine(out, false);
         }
         return out;
+    }
+
+    private boolean isStrictKnownStatLabel(String label) {
+        if (STAT_LABELS.containsKey(label)
+                && !"Obtained".equals(label)
+                && !"Capacity".equals(label)
+                && !"Duration".equals(label)
+                && !"Max Bonus".equals(label)) {
+            return true;
+        }
+        if (tokenDict != null) {
+            String tokenKey = "STAT_" + label.toUpperCase(Locale.ROOT).replace(" ", "_");
+            return tokenDict.containsToken(tokenKey);
+        }
+        return false;
     }
 
     private boolean isStatLine(String label, String rest) {

@@ -29,10 +29,10 @@ import static org.junit.jupiter.api.Assertions.*;
 @DisplayName("R3: No Local Model Translation Constraint E2E Suite")
 public class R3NoLocalModelE2ETest extends BaseE2ETest {
 
-    private static final String ACTIVE_PRISM_JAR_PATH =
-            "D:\\PrismLauncher\\instances\\26.2\\minecraft\\mods\\hypixel_skyblock_translation-1.0.0.jar";
-    private static final String DEFAULT_PRISM_JAR_PATH =
-            "C:\\Users\\User\\AppData\\Roaming\\PrismLauncher\\instances\\26.2\\minecraft\\mods\\hypixel_skyblock_translation-1.0.0.jar";
+    private static final String ACTIVE_PRISM_MODS_DIR =
+            "D:\\PrismLauncher\\instances\\26.2\\minecraft\\mods";
+    private static final String DEFAULT_PRISM_MODS_DIR =
+            "C:\\Users\\User\\AppData\\Roaming\\PrismLauncher\\instances\\26.2\\minecraft\\mods";
 
     private static final Set<String> MODEL_WEIGHT_EXTENSIONS = Set.of(
             ".gguf", ".onnx", ".safetensors", ".pt", ".pth", ".ckpt",
@@ -98,11 +98,12 @@ public class R3NoLocalModelE2ETest extends BaseE2ETest {
     }
 
     private static Path resolveModJar() {
-        Path activeJar = Path.of(ACTIVE_PRISM_JAR_PATH);
+        String jarName = resolveActiveModJarName();
+        Path activeJar = Path.of(ACTIVE_PRISM_MODS_DIR, jarName);
         if (Files.exists(activeJar)) return activeJar;
-        Path prismJar = Path.of(DEFAULT_PRISM_JAR_PATH);
+        Path prismJar = Path.of(DEFAULT_PRISM_MODS_DIR, jarName);
         if (Files.exists(prismJar)) return prismJar;
-        return resolveProjectPath("build/libs/hypixel_skyblock_translation-1.0.0.jar");
+        return resolveProjectPath("build/libs/" + jarName);
     }
 
     private static boolean isExcludedPath(Path projectRoot, Path candidate) {

@@ -33,6 +33,7 @@ public class TokenDictionary {
     private final Map<String, String> resolutionCache = new ConcurrentHashMap<>();
     private volatile List<TokenRecord> sortedByEnCache = null;
     private volatile TrieNode trieRootCache = null;
+    private volatile Map<String, String> mobBossLookupCache = null;
     private final AtomicLong version = new AtomicLong(0);
     private final Gson gson = new GsonBuilder().setPrettyPrinting().create();
 
@@ -304,10 +305,49 @@ public class TokenDictionary {
         return sb.toString();
     }
 
+    /**
+     * Exact case-insensitive lookup for registered mob or boss tokens (e.g. "Voidling Fanatic",
+     * "Crypt Lurker"), preferring clean MOB_ / boss translations over bilingual pet labels.
+     * Returns null if no mob/boss token matches.
+     */
+    public String lookupMobOrBoss(String englishName) {
+        if (englishName == null || englishName.isBlank()) return null;
+        return getOrBuildMobBossLookup().get(englishName.trim().toLowerCase(Locale.ROOT));
+    }
+
+    private Map<String, String> getOrBuildMobBossLookup() {
+        Map<String, String> map = mobBossLookupCache;
+        if (map != null) {
+            return map;
+        }
+        Map<String, String> built = new HashMap<>();
+        Map<String, Integer> scores = new HashMap<>();
+        for (TokenRecord token : tokens.values()) {
+            String cat = token.category();
+            if (!"mob".equals(cat) && !"boss".equals(cat)) continue;
+            String en = token.en();
+            if (en == null || en.isBlank()) continue;
+            String resolved = resolveString(token.zh_tw());
+            if (resolved == null || resolved.isBlank() || resolved.equals(en)) continue;
+            String key = en.trim().toLowerCase(Locale.ROOT);
+            int score = "boss".equals(cat) ? 4 : (token.tokenId().startsWith("MOB_") ? 3 : 1);
+            if (!resolved.contains("（")) score += 2;
+            Integer prev = scores.get(key);
+            if (prev == null || score >= prev) {
+                built.put(key, resolved);
+                scores.put(key, score);
+            }
+        }
+        Map<String, String> immutable = Collections.unmodifiableMap(built);
+        mobBossLookupCache = immutable;
+        return immutable;
+    }
+
     public void clearCache() {
         resolutionCache.clear();
         sortedByEnCache = null;
         trieRootCache = null;
+        mobBossLookupCache = null;
         version.incrementAndGet();
     }
 

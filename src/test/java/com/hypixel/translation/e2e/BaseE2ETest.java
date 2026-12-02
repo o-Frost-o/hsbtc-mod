@@ -177,6 +177,30 @@ public abstract class BaseE2ETest {
         return Component.literal(text).setStyle(style);
     }
 
+    public static String resolveActiveModVersion() {
+        for (Path candidate : List.of(
+                Path.of("gradle.properties"),
+                Path.of("C:\\Users\\User\\teamwork_projects\\hypixel_skyblock_translation\\gradle.properties"))) {
+            if (Files.exists(candidate)) {
+                try {
+                    for (String line : Files.readAllLines(candidate, StandardCharsets.UTF_8)) {
+                        String trimmed = line.trim();
+                        if (trimmed.startsWith("mod_version=")) {
+                            String v = trimmed.substring("mod_version=".length()).trim();
+                            if (!v.isEmpty()) return v;
+                        }
+                    }
+                } catch (IOException ignored) {
+                }
+            }
+        }
+        return com.hypixel.translation.command.ClientCommandsHandler.MOD_VERSION;
+    }
+
+    public static String resolveActiveModJarName() {
+        return "hypixel_skyblock_translation-" + resolveActiveModVersion() + ".jar";
+    }
+
     // =========================================================================
     // In-Memory Contract Implementations (Delegating to Production Singletons/Classes)
     // =========================================================================

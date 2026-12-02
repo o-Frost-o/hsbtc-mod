@@ -699,4 +699,225 @@ public class InterceptionTranslatorsTest extends BaseE2ETest {
             config.setUntranslatedCapture(prevCapture);
         }
     }
+
+    @Test
+    @DisplayName("Verify advanced mobs, modifier prefixes, and half-translated UI fixes (Generow, Stats & Equipment, Dragon Guide, Loadouts, Tab/ActionBar/Holograms)")
+    void testAdvancedMobsModifiersAndHalfTranslatedMenus() {
+        com.hypixel.translation.core.TranslationCore.initialize();
+        com.hypixel.translation.core.TranslationCore core = com.hypixel.translation.core.TranslationCore.getInstance();
+        com.hypixel.translation.core.TokenDictionary prodTokens = core.getTokenDictionary();
+
+        // 1. Advanced SkyBlock mobs & bosses via HologramTranslator
+        assertEquals("虛空狂熱者", HologramTranslator.translate(Component.literal("Voidling Fanatic"), null).getString());
+        assertEquals("虛空極端分子", HologramTranslator.translate(Component.literal("Voidling Extremist"), null).getString());
+        assertEquals("虛空信徒", HologramTranslator.translate(Component.literal("Voidling Devotee"), null).getString());
+        assertEquals("虛空激進派", HologramTranslator.translate(Component.literal("Voidling Radical"), null).getString());
+        assertEquals("虛空狂魔", HologramTranslator.translate(Component.literal("Voidcrazed Maniac"), null).getString());
+        assertEquals("重裝狂熱者", HologramTranslator.translate(Component.literal("Zealot Bruiser"), null).getString());
+        assertEquals("地穴潛行者", HologramTranslator.translate(Component.literal("Crypt Lurker"), null).getString());
+        assertEquals("地穴噬魂者", HologramTranslator.translate(Component.literal("Crypt Souleater"), null).getString());
+        assertEquals("地穴恐懼領主", HologramTranslator.translate(Component.literal("Crypt Dreadlord"), null).getString());
+        assertEquals("迷失冒險者", HologramTranslator.translate(Component.literal("Lost Adventurer"), null).getString());
+        assertEquals("憤怒考古學家", HologramTranslator.translate(Component.literal("Angry Archaeologist"), null).getString());
+        assertEquals("雪怪", HologramTranslator.translate(Component.literal("Yeti"), null).getString());
+        assertEquals("馴鹿龍", HologramTranslator.translate(Component.literal("Reindrake"), null).getString());
+        assertEquals("格林奇", HologramTranslator.translate(Component.literal("Grinch"), null).getString());
+        assertEquals("史萊姆", HologramTranslator.translate(Component.literal("Slime"), null).getString());
+        assertEquals("苦力怕", HologramTranslator.translate(Component.literal("Creeper"), null).getString());
+        assertEquals("深淵怪", HologramTranslator.translate(Component.literal("Fels"), null).getString());
+        assertEquals("寶箱怪", HologramTranslator.translate(Component.literal("Mimic"), null).getString());
+
+        // 2. Compositional Dungeon/SkyBlock mob modifier prefixes & inline nametags
+        assertEquals("強健的地穴潛行者", HologramTranslator.translate(Component.literal("Healthy Crypt Lurker"), null).getString());
+        assertEquals("治癒的地穴噬魂者", HologramTranslator.translate(Component.literal("Healing Crypt Souleater"), null).getString());
+        assertEquals("烈焰的地穴潛行者", HologramTranslator.translate(Component.literal("Flaming Crypt Lurker"), null).getString());
+        assertEquals("疾速的地穴恐懼領主", HologramTranslator.translate(Component.literal("Speedy Crypt Dreadlord"), null).getString());
+        assertEquals("風暴的地穴潛行者", HologramTranslator.translate(Component.literal("Stormy Crypt Lurker"), null).getString());
+        assertEquals("腐化疾速的地穴潛行者", HologramTranslator.translate(Component.literal("Corrupted Speedy Crypt Lurker"), null).getString());
+        assertEquals("黃金食屍鬼", HologramTranslator.translate(Component.literal("Golden Ghoul"), null).getString(),
+                "Exact mob name Golden Ghoul must win over generic Golden modifier");
+        assertEquals("§8[§7Lv50§8] §c✯ 強健的地穴潛行者 §a200k§f/§a200k§c❤",
+                HologramTranslator.translate(Component.literal("§8[§7Lv50§8] §c✯ Healthy Crypt Lurker §a200k§f/§a200k§c❤"), null).getString());
+
+        // Split-sibling bare mob name
+        Component splitMob = Component.literal("Healthy ").withStyle(ChatFormatting.RED)
+                .append(Component.literal("Crypt Lurker").withStyle(ChatFormatting.RED));
+        assertEquals("強健的地穴潛行者", HologramTranslator.translate(splitMob, null).getString());
+
+        // Anti-corruption guard: ambiguous single-word mob names must NOT corrupt English prose
+        assertEquals("Chill out in the shadow", prodTokens.translateText("Chill out in the shadow"));
+        assertEquals("Healthy food and Golden apple", HologramTranslator.translateMobString("Healthy food and Golden apple", prodTokens));
+
+        // 3. Generow (冬日贈禮) live-wrapped multi-paragraph tooltip with colored ꤥ icons
+        List<Component> generowTooltip = List.of(
+                Component.literal("Gift Milestones").withStyle(ChatFormatting.GOLD),
+                Component.literal("For the whole month of December, I'll").withStyle(ChatFormatting.GRAY),
+                Component.literal("reward you if you donate Gifts to").withStyle(ChatFormatting.GRAY),
+                Component.literal("different players!").withStyle(ChatFormatting.GRAY),
+                Component.empty(),
+                Component.literal("While holding a gift in your hand,").withStyle(ChatFormatting.GRAY),
+                Component.literal("you'll see a little ").withStyle(ChatFormatting.GRAY)
+                        .append(Component.literal("ꤥ GIFT").withStyle(ChatFormatting.GREEN))
+                        .append(Component.literal(" icon next").withStyle(ChatFormatting.GRAY)),
+                Component.literal("to the name of other players.").withStyle(ChatFormatting.GRAY),
+                Component.empty(),
+                Component.literal("GREEN ").withStyle(ChatFormatting.GREEN)
+                        .append(Component.literal("ꤥ").withStyle(ChatFormatting.GREEN))
+                        .append(Component.literal(" means you have not").withStyle(ChatFormatting.GRAY)),
+                Component.literal("gifted them yet this year, and ").withStyle(ChatFormatting.GRAY)
+                        .append(Component.literal("RED").withStyle(ChatFormatting.RED)),
+                Component.literal("ꤥ").withStyle(ChatFormatting.RED)
+                        .append(Component.literal(" means you have already gifted").withStyle(ChatFormatting.GRAY)),
+                Component.literal("that player.").withStyle(ChatFormatting.GRAY),
+                Component.empty(),
+                Component.literal("You can gift players by").withStyle(ChatFormatting.GRAY),
+                Component.literal("right-clicking them with any gift:").withStyle(ChatFormatting.GRAY),
+                Component.literal("white, green, or even red!").withStyle(ChatFormatting.GRAY),
+                Component.empty(),
+                Component.literal("Rewards are claimable once per").withStyle(ChatFormatting.GRAY),
+                Component.literal("Minecraft account!").withStyle(ChatFormatting.GRAY),
+                Component.empty(),
+                Component.literal("You can earn Gifts by playing on the").withStyle(ChatFormatting.GRAY),
+                Component.literal("Winter Island, like fishing or mining in").withStyle(ChatFormatting.GRAY),
+                Component.literal("the Glacial Cave, or participating in").withStyle(ChatFormatting.GRAY),
+                Component.literal("special events!").withStyle(ChatFormatting.GRAY),
+                Component.empty(),
+                Component.literal("Also don't forget to check out your").withStyle(ChatFormatting.GRAY),
+                Component.literal("Advent Calendar in your SkyBlock").withStyle(ChatFormatting.GRAY),
+                Component.literal("Menu!").withStyle(ChatFormatting.GRAY)
+        );
+        List<Component> generowOut = TooltipTranslator.translateContainerTooltip(null, generowTooltip, "Generow");
+        String generowJoined = generowOut.stream().map(Component::getString).reduce("", (a, b) -> a + "\n" + b);
+        String generowFlat = generowJoined.replace("\n", "");
+        assertTrue(generowFlat.contains("十二月期間"), "Generow December paragraph failed: " + generowJoined);
+        assertTrue(generowFlat.contains("禮物圖示"), "Generow gift icon paragraph failed: " + generowJoined);
+        assertTrue(generowFlat.contains("綠色") && generowFlat.contains("紅色"), "Generow GREEN/RED paragraph failed: " + generowJoined);
+        assertTrue(generowFlat.contains("右鍵點擊來贈送"), "Generow right-click paragraph failed: " + generowJoined);
+        assertTrue(generowFlat.contains("帳號僅限領取一次"), "Generow account paragraph failed: " + generowJoined);
+        assertTrue(generowFlat.contains("冬日島"), "Generow Winter Island paragraph failed: " + generowJoined);
+        assertTrue(generowFlat.contains("降臨節日曆"), "Generow Advent Calendar paragraph failed: " + generowJoined);
+        assertFalse(TranslationCore.hasUntranslatedProse(generowJoined),
+                "Generow tooltip must have zero untranslated English prose:\n" + generowJoined);
+
+        // 4. Stats & Equipment title, headings, descriptions, and colonless icon stats
+        assertEquals("裝備與屬性總覽",
+                TranslationCore.translateComponent(Component.literal("Stats & Equipment"), ComponentCategory.CONTAINER_UI).getString());
+        List<Component> statsTooltip = List.of(
+                Component.literal("Mining Stats").withStyle(ChatFormatting.BLUE),
+                Component.literal("Stats that influence what you can").withStyle(ChatFormatting.GRAY),
+                Component.literal("break, how quickly you can break it,").withStyle(ChatFormatting.GRAY),
+                Component.literal("and how many drops you receive").withStyle(ChatFormatting.GRAY),
+                Component.literal("when mining.").withStyle(ChatFormatting.GRAY),
+                Component.empty(),
+                Component.literal(" \ue015 Mining Speed 110"),
+                Component.literal(" \ue053 Mining Fortune 120"),
+                Component.literal(" \ue051 Cocoa Beans Fortune 37"),
+                Component.literal(" \ue01a Magic Find 23.4")
+        );
+        List<Component> statsOut = TooltipTranslator.translateContainerTooltip(null, statsTooltip, "Stats & Equipment");
+        String statsJoined = statsOut.stream().map(Component::getString).reduce("", (a, b) -> a + "\n" + b);
+        assertTrue(statsJoined.contains("採礦屬性") && statsJoined.contains("採礦速度 110")
+                        && statsJoined.contains("可可豆幸運 37") && statsJoined.contains("23.4"),
+                "Stats & Equipment tooltip failed:\n" + statsJoined);
+        assertFalse(TranslationCore.hasUntranslatedProse(statsJoined),
+                "Stats & Equipment must have zero untranslated prose:\n" + statsJoined);
+
+        // 5. Dragon Guide separated & typo-corrected paragraphs
+        List<Component> dragonTooltip = List.of(
+                Component.literal("Old Dragon").withStyle(ChatFormatting.GOLD),
+                Component.literal("They are slower but more healthy,"),
+                Component.literal("as Dragons never stop growing."),
+                Component.empty(),
+                Component.literal("In order to complete a Dragon"),
+                Component.literal("Summoning Ritual adventurers must"),
+                Component.literal("place 8 summoning eyes on the"),
+                Component.literal("pedestals beneath the dragon egg."),
+                Component.empty(),
+                Component.literal("Dragons are powerful creatures"),
+                Component.literal("who drop equally powerful loot, a"),
+                Component.literal("strong group of adventurers is"),
+                Component.literal("required to defeat one."),
+                Component.empty(),
+                Component.literal("Their Lightning and Fireball attacks"),
+                Component.literal("are the most powerful. They are"),
+                Component.literal("protecting the Dragon Realm from"),
+                Component.literal("invasions of other dimensions.")
+        );
+        List<Component> dragonOut = TooltipTranslator.translateContainerTooltip(null, dragonTooltip, "Dragon Guide");
+        String dragonJoined = dragonOut.stream().map(Component::getString).reduce("", (a, b) -> a + "\n" + b);
+        String dragonFlat = dragonJoined.replace("\n", "").replace(" ", "");
+        assertTrue(dragonFlat.contains("遠古巨龍") && dragonFlat.contains("永遠不會停止成長")
+                        && dragonFlat.contains("8顆召喚之眼") && dragonFlat.contains("閃電與火球攻擊"),
+                "Dragon Guide tooltip failed:\n" + dragonJoined);
+        assertFalse(TranslationCore.hasUntranslatedProse(dragonJoined),
+                "Dragon Guide must have zero untranslated prose:\n" + dragonJoined);
+
+        // 6. Loadouts, Jerry, SkyBlock Menu, Community Shop, Greater Backpack Soul Eater, Game Menu
+        assertEquals("(2/3) 裝備配置組",
+                TranslationCore.translateComponent(Component.literal("(2/3) Loadouts"), ComponentCategory.CONTAINER_UI).getString());
+        assertEquals("領取物品",
+                TranslationCore.translateComponent(Component.literal("Claim Item"), ComponentCategory.CONTAINER_UI).getString());
+        List<Component> jerryTooltip = List.of(
+                Component.literal("Deliveries"),
+                Component.literal("Any items that may be delivered to"),
+                Component.literal("yourself or your island will appear"),
+                Component.literal("here for collection!"),
+                Component.empty(),
+                Component.literal("You have 4 deliveries available to"),
+                Component.literal("collect!")
+        );
+        String jerryJoined = TooltipTranslator.translateContainerTooltip(null, jerryTooltip, "Jerry The Assistant")
+                .stream().map(Component::getString).reduce("", (a, b) -> a + "\n" + b);
+        String jerryFlat = jerryJoined.replace("\n", "").replace(" ", "");
+        assertTrue(jerryFlat.contains("顯示在此供你領取") && jerryFlat.contains("4份快遞待領取"),
+                "Jerry tooltip failed:\n" + jerryJoined);
+
+        List<Component> skyblockMenuTooltip = List.of(
+                Component.literal("Advent Calendar 2026"),
+                Component.literal("Status: Not active!"),
+                Component.literal("Obtain the Cookie Buff from Booster"),
+                Component.literal("Cookies in the hub's Community Shop.")
+        );
+        String sbMenuJoined = TooltipTranslator.translateContainerTooltip(null, skyblockMenuTooltip, "SkyBlock Menu")
+                .stream().map(Component::getString).reduce("", (a, b) -> a + "\n" + b);
+        String sbMenuFlat = sbMenuJoined.replace("\n", "").replace(" ", "");
+        assertTrue(sbMenuFlat.contains("降臨節日曆2026") && sbMenuFlat.contains("狀態：未啟用")
+                        && sbMenuFlat.contains("增益餅乾"),
+                "SkyBlock Menu tooltip failed:\n" + sbMenuJoined);
+
+        List<Component> soulEaterTooltip = List.of(
+                Component.literal("Soul Eater V"),
+                Component.literal("Your weapon gains 10x the Mob"),
+                Component.literal("Damage of the latest monster killed"),
+                Component.literal("and adds it as  Strength on your"),
+                Component.literal("next critical hit. (Max 5k outside"),
+                Component.literal("Dungeons)."),
+                Component.empty(),
+                Component.literal("Applicable on: Bow, Longsword, Sword"),
+                Component.literal("Requires Enchanting 36 to apply.")
+        );
+        String soulEaterJoined = TooltipTranslator.translateContainerTooltip(null, soulEaterTooltip, "Enchant Item")
+                .stream().map(Component::getString).reduce("", (a, b) -> a + "\n" + b);
+        String soulEaterFlat = soulEaterJoined.replace("\n", "").replace(" ", "");
+        assertTrue(soulEaterFlat.contains("10倍") && soulEaterFlat.contains("5k")
+                        && soulEaterFlat.contains("適用類型：弓、長劍、劍")
+                        && soulEaterFlat.contains("需要附魔等級36才能套用"),
+                "Soul Eater tooltip failed:\n" + soulEaterJoined);
+
+        // 7. Holograms, Tab List, Action Bar, Scoreboard
+        assertEquals("4 份待領快遞", HologramTranslator.translate(Component.literal("4 DELIVERIES"), null).getString());
+        assertEquals("實驗台", HologramTranslator.translate(Component.literal("EXPERIMENTATION TABLE"), null).getString());
+        assertEquals("雪球加農砲", HologramTranslator.translate(Component.literal("SNOW CANNON"), null).getString());
+        assertEquals("點擊此處移除", HologramTranslator.translate(Component.literal("Click HERE to remove"), null).getString());
+        assertEquals("玩家屬性", TranslationCore.translateComponent(Component.literal("Player Stats"), ComponentCategory.TAB_LIST).getString());
+        assertEquals("精華：", TranslationCore.translateComponent(Component.literal("Essence:"), ComponentCategory.TAB_LIST).getString());
+        assertEquals(" 馴鹿龍 0", TranslationCore.translateComponent(Component.literal(" Reindrake 0"), ComponentCategory.TAB_LIST).getString());
+        assertEquals(" 雪人佛羅斯蒂 1", TranslationCore.translateComponent(Component.literal(" Frosty 1"), ComponentCategory.TAB_LIST).getString());
+        assertEquals("以及其他 3 名玩家……", TranslationCore.translateComponent(Component.literal("and 3 other players..."), ComponentCategory.TAB_LIST).getString());
+        assertEquals("§D§L終界競速賽 00:08.184",
+                core.translateAndCapture("§D§LTHE END RACE §e00:08.184", ComponentCategory.ACTION_BAR));
+        assertEquals("§c§l魔力不足",
+                core.translateAndCapture("§c§lNOT ENOUGH MANA", ComponentCategory.ACTION_BAR));
+        assertEquals(" \ue067 酒館", ScoreboardTranslator.translate(Component.literal(" \ue067 Tavern")).getString());
+    }
 }

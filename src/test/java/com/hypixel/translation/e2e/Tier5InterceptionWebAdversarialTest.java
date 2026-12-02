@@ -461,7 +461,7 @@ public class Tier5InterceptionWebAdversarialTest extends BaseE2ETest {
         String fullOutput = feedbackList.stream().map(Component::getString).reduce("", (a, b) -> a + "\n" + b);
 
         assertTrue(fullOutput.contains("Hypixel SkyBlock 繁體中文模組"));
-        assertTrue(fullOutput.contains("1.0.0"));
+        assertTrue(fullOutput.contains(ClientCommandsHandler.MOD_VERSION));
         assertTrue(fullOutput.contains("詞彙對照表條數"));
         assertTrue(fullOutput.contains("道具庫項目數"));
         assertTrue(fullOutput.contains("未翻譯擷取佇列"));

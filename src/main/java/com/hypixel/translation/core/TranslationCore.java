@@ -6,6 +6,7 @@ import com.hypixel.translation.engine.DynamicItemCombiner;
 import com.hypixel.translation.engine.LoreParser;
 import com.hypixel.translation.engine.RomanNumeralParser;
 import com.hypixel.translation.engine.TextTraverser;
+import com.hypixel.translation.interception.HologramTranslator;
 import com.hypixel.translation.interception.InterceptionManager;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -635,6 +636,10 @@ public class TranslationCore {
                     || category == ComponentCategory.SCOREBOARD) {
                 result = dialogueDictionary.translateUiPhrase(raw);
             }
+        }
+
+        if (result.equals(raw) && category == ComponentCategory.ENTITY_TAGS) {
+            result = HologramTranslator.translateMobString(raw, tokenDictionary);
         }
 
         if (result.equals(raw) && tokenDictionary != null && category != ComponentCategory.CHAT

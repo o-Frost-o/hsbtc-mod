@@ -27,7 +27,19 @@ import java.net.URI;
  */
 public class ClientCommandsHandler {
     private static final Logger LOGGER = LoggerFactory.getLogger("HypixelSkyblockTranslation");
+    public static final String MOD_VERSION = "1.0.1-beta.1";
     public static final String WEB_TRANSLATION_URL = "https://o-frost-o.github.io/hsbtc-mod/";
+
+    public static String getRuntimeModVersion() {
+        try {
+            return net.fabricmc.loader.api.FabricLoader.getInstance()
+                    .getModContainer("hypixel_skyblock_translation")
+                    .map(c -> c.getMetadata().getVersion().getFriendlyString())
+                    .orElse(MOD_VERSION);
+        } catch (Throwable ignored) {
+            return MOD_VERSION;
+        }
+    }
 
     public static void register() {
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> {
@@ -95,7 +107,7 @@ public class ClientCommandsHandler {
         int reloadCount = core.getReloadCount();
 
         source.sendFeedback(Component.literal("§6====== [ Hypixel SkyBlock 繁體中文模組 (HSBTR) ] ======"));
-        source.sendFeedback(Component.literal("§7模組版本: §f1.0.0 (Minecraft 26.2 Fabric)"));
+        source.sendFeedback(Component.literal("§7模組版本: §f" + getRuntimeModVersion() + " (Minecraft 26.2 Fabric)"));
         source.sendFeedback(Component.literal("§7線上翻譯網站: §b" + WEB_TRANSLATION_URL));
         source.sendFeedback(Component.literal("§7詞彙對照表條數 (Tokens): §a" + tokenCount + " §7筆"));
         source.sendFeedback(Component.literal("§7道具庫項目數 (Items): §a" + itemCount + " §7筆"));

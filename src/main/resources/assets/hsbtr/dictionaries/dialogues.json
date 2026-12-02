@@ -20508,7 +20508,121 @@
     "That item cannot be sold!": "該物品無法出售！",
     "[WATCHDOG ANNOUNCEMENT]": "[Watchdog 公告]",
     "Blacklisted modifications are a bannable offense!": "使用黑名單模組將導致帳號遭到封禁！",
-    "[Click for Previous Tip] [Click for Next Tip] [Click to Disable Tips]": "[點擊查看上一則提示] [點擊查看下一則提示] [點擊停用提示]"
+    "[Click for Previous Tip] [Click for Next Tip] [Click to Disable Tips]": "[點擊查看上一則提示] [點擊查看下一則提示] [點擊停用提示]",
+    "EXPERIMENTATION TABLE": "實驗台",
+    "SNOW CANNON": "雪球加農砲",
+    "GATE KEEPER": "守門人",
+    "CITY PROJECT": "城市建設工程",
+    "READY!": "已就緒！",
+    "DANGEROUS!": "危險！",
+    "Empty Arena!": "空無一人的競技場！",
+    "Resets in an hour.": "將於一小時後重置。",
+    "Click HERE to remove": "點擊此處移除",
+    "Click to switch challenge!": "點擊切換挑戰！",
+    "THE END RACE": "終界競速賽",
+    "THE TRIAL OF SCORPIUS": "史考皮歐斯的審判",
+    "ALLEGED CRIMES": "指控罪名",
+    "STONKS AUCTION": "股票拍賣",
+    "CHICKEN RACING": "小雞競速賽",
+    "Fastest Times": "最快紀錄",
+    "Crystal Core Best Times": "水晶核心最佳紀錄",
+    "Precursor Ruins Best Times": "先驅遺跡最佳紀錄",
+    "No Pearls": "禁用終界珍珠",
+    "No Abilities": "禁用技能",
+    "With Return": "來回模式",
+    "No Return": "單程模式",
+    "No data found for you.": "查無你的紀錄資料。",
+    "Your best:": "你的最佳紀錄：",
+    "Spawned by:": "召喚者：",
+    "Time Remaining:": "剩餘時間：",
+    "SkyBlock Kills:": "SkyBlock 擊殺數：",
+    "From:": "來自：",
+    "⚑ DRAGON GUIDE": "⚑ 終界龍指南",
+    "Blood Key": "血紅鑰匙",
+    "Hunter Skin": "獵人造型",
+    "Browsing menus": "正在瀏覽選單",
+    "Just Chillin'": "悠閒放空中",
+    "YOU CHEATED": "你作弊了",
+    "This location isn't perfect! :(": "這個位置不太理想！:(",
+    "Do the same thing every day - that's my motto.": "每天重複做一樣的事──這就是我的座右銘。",
+    "Hey, you look nice today!": "嘿，你今天看起來不錯喔！",
+    "You have been doing really well recently!": "你最近表現得真好！",
+    "Your skin is... ok.": "你的外觀……還行啦。",
+    "Hey, wanna do something after work?": "嘿，下班後要不要一起找點樂子？",
+    "Thanks, you too!": "謝謝，你也是！",
+    "What was that?": "那是什麼聲音？",
+    "Not bad.": "還不賴。",
+    "Ha! I won": "哈！我贏了",
+    "Ahhh, I'm so alone...": "唉，我好孤單……",
+    "Thought I heard something...": "我好像聽到什麼聲音了……",
+    "Did you hear that new song?": "你有聽過那首新歌嗎？",
+    "Did you say something?": "你剛剛說什麼嗎？",
+    "Yeah right": "才怪咧",
+    "Shears!": "剪刀！",
+    "Nice weapon you have there!": "你手上那把武器真帥！",
+    "I almost died last week!": "我上週差點就掛掉了！",
+    "What about me??": "那我呢？？",
+    "Not sure": "不太確定",
+    "When is that?": "那是什麼時候？",
+    "Go, fight!": "去吧，戰鬥！",
+    "Very nice.": "真不錯。",
+    "You'll do.": "你就湊合著用吧。",
+    "I know": "我知道",
+    "Boooooooooop!": "啵──！",
+    "Bribery of Players": "賄賂玩家",
+    "Bribery of Public Officials": "賄賂公職人員",
+    "for sale!": "現正販售中！",
+    "Ranks Gifted:": "已贈送階級數：",
+    "Bed Wars Wins:": "起床戰爭勝場：",
+    "Bed Wars Level:": "起床戰爭等級：",
+    "Bed Wars Tokens:": "起床戰爭代幣：",
+    "Bed Wars Final Kills:": "起床戰爭最終擊殺：",
+    "Duels Wins:": "決鬥勝場：",
+    "Zombies Kills:": "殭屍末日擊殺：",
+    "NOT ENOUGH MANA": "魔力不足",
+    "Press R to Dismount": "按 R 鍵下座",
+    "Player Stats": "玩家屬性",
+    "Dungeon Stats": "地城屬性",
+    "Starlyn Contests": "星林競賽",
+    "SB Level": "SkyBlock 等級",
+    "No pet selected": "未選擇寵物",
+    "No party": "無隊伍",
+    "Soon!": "即將開始！",
+    "Essence:": "精華：",
+    "Ultimate:": "終極技能：",
+    "Your Milestone:": "你的里程碑：",
+    "Puzzles:": "謎題：",
+    "Fire Sales:": "限時特賣：",
+    "Stats:": "屬性：",
+    "Opened Rooms:": "已探索房間：",
+    "Pet Sitter:": "寵物保姆：",
+    "Unclaimed chests:": "未領取寶箱：",
+    "Pet:": "寵物：",
+    "Gems:": "寶石：",
+    "Downed:": "倒地次數：",
+    "North Stars:": "北極星：",
+    "Dungeon:": "地城：",
+    "Ends In:": "結束倒數：",
+    "Minions:": "僕從：",
+    "Dungeons:": "地城：",
+    "Team Healing Done:": "團隊治療量：",
+    "Protector:": "守護者：",
+    "Skills:": "技能：",
+    "Collection:": "收藏：",
+    "Discoveries:": "探索發現：",
+    "Starts in:": "開始倒數：",
+    "Interest:": "利息：",
+    "Eyes placed:": "已放置召喚之眼：",
+    "You are playing on": "你正在遊玩",
+    "Ranks, Boosters & MORE!": "階級、加成器與更多商品！",
+    "Not active! Obtain booster cookies from the community": "未啟用！請從主城社群商店取得",
+    "shop in the hub.": "增益餅乾。",
+    "No effects active. Drink Potions or splash them on the": "目前無生效效果。飲用或投擲藥水",
+    "ground to buff yourself!": "即可強化自身！",
+    "active effect. Use \"": "項生效效果。輸入「",
+    "\" to see it!": "」查看！",
+    "Games in this lobby are": "此大廳中的遊戲目前",
+    " None": " 無"
   },
   "patterns": [
     {
@@ -25286,6 +25400,54 @@
       "capture_tokens": {
         "crop": "jacob_contest_crop"
       }
+    },
+    {
+      "regex": "^(\\d+)\\s+DELIVER(?:Y|IES)$",
+      "zh_tw": "$1 份待領快遞"
+    },
+    {
+      "regex": "^Cluckpoint\\s+(\\d+)\\s+fastest times$",
+      "zh_tw": "第 $1 檢查點最快紀錄"
+    },
+    {
+      "regex": "^Hey! I'm a ([A-Za-z ]+?) Minion$",
+      "zh_tw": "嘿！我是一個 $1 僕從"
+    },
+    {
+      "regex": "^I can't reach any ([A-Za-z ]+)$",
+      "zh_tw": "我碰不到任何 $1"
+    },
+    {
+      "regex": "^THE END RACE\\s+([0-9:.]+)$",
+      "zh_tw": "終界競速賽 $1"
+    },
+    {
+      "regex": "^SHIFT to DISMOUNT\\s+([0-9.]+)s to FIRE$",
+      "zh_tw": "按 SHIFT 下座      $1 秒後可發射"
+    },
+    {
+      "regex": "^Press ([A-Z]) to Dismount$",
+      "zh_tw": "按 $1 鍵下座"
+    },
+    {
+      "regex": "^and (\\d+) other players\\.\\.\\.$",
+      "zh_tw": "以及其他 $1 名玩家……"
+    },
+    {
+      "regex": "^Starting in: ([0-9:]+)$",
+      "zh_tw": "即將開始：$1"
+    },
+    {
+      "regex": "^(\\d+) Hours?$",
+      "zh_tw": "$1 小時"
+    },
+    {
+      "regex": "^(\\d+)(?:st|nd|rd|th) Place$",
+      "zh_tw": "第 $1 名"
+    },
+    {
+      "regex": "^(\\d{4}) Advent Calendar:$",
+      "zh_tw": "$1 降臨節日曆："
     }
   ],
   "capture_token_sets": {

@@ -15,6 +15,9 @@ $ProjectRoot = $PSScriptRoot
 Set-Location -Path $ProjectRoot
 
 Write-Host "[1/4] Pre-building JAR, cleaning stale target JARs, and syncing dictionaries..." -ForegroundColor Cyan
+if (Test-Path -Path "$ProjectRoot\build\libs") {
+    Get-ChildItem -Path "$ProjectRoot\build\libs" -Filter "hypixel_skyblock_translation*.jar" | Remove-Item -Force
+}
 & "$ProjectRoot\gradlew.bat" jar
 if ($LASTEXITCODE -ne 0) {
     Write-Error "Gradle jar task failed with exit code $LASTEXITCODE"
@@ -27,6 +30,7 @@ if (Test-Path -Path $InstanceModsDir) {
 }
 $PreJarFile = Get-ChildItem -Path "$ProjectRoot\build\libs" -Filter "hypixel_skyblock_translation*.jar" |
     Where-Object { $_.Name -notlike "*-sources.jar" -and $_.Name -notlike "*-dev.jar" } |
+    Sort-Object LastWriteTime -Descending |
     Select-Object -First 1
 if ($PreJarFile) {
     Copy-Item -Path $PreJarFile.FullName -Destination $InstanceModsDir -Force
@@ -89,6 +93,7 @@ if ($LASTEXITCODE -ne 0) {
 Write-Host "[3/4] Deploying new JAR to PrismLauncher instance..." -ForegroundColor Cyan
 $JarFile = Get-ChildItem -Path "$ProjectRoot\build\libs" -Filter "hypixel_skyblock_translation*.jar" |
     Where-Object { $_.Name -notlike "*-sources.jar" -and $_.Name -notlike "*-dev.jar" } |
+    Sort-Object LastWriteTime -Descending |
     Select-Object -First 1
 
 if (-not $JarFile) {

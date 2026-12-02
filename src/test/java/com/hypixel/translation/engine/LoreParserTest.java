@@ -233,4 +233,26 @@ public class LoreParserTest extends BaseE2ETest {
         assertEquals("提供 10 傷害", resetDict.translate("Grants 10 damage"));
         assertFalse(resetDict.translate("Grants 10 damage").contains("§"));
     }
+
+    @Test
+    @DisplayName("Verify colonless icon stat lines used in Stats & Equipment UI")
+    void testColonlessIconStatLines() {
+        assertEquals(" \ue051 可可豆幸運 37", loreParser.translateLoreLine(" \ue051 Cocoa Beans Fortune 37"));
+        assertEquals(" \ue077 追蹤 10", loreParser.translateLoreLine(" \ue077 Tracking 10"));
+        assertEquals(" \ue021 海怪機率 20%", loreParser.translateLoreLine(" \ue021 Sea Creature Chance 20%"));
+        assertEquals(" \ue013 寵物幸運 26", loreParser.translateLoreLine(" \ue013 Pet Luck 26"));
+        assertEquals(" ☯ 戰鬥智慧 19", loreParser.translateLoreLine(" ☯ Combat Wisdom 19"));
+        assertEquals(" \ue053 寶石幸運 12", loreParser.translateLoreLine(" \ue053 Gemstone Fortune 12"));
+        assertEquals(" \ue015 採礦速度 110", loreParser.translateLoreLine(" \ue015 Mining Speed 110"));
+        assertEquals(" \ue051 農耕幸運 99", loreParser.translateLoreLine(" \ue051 Farming Fortune 99"));
+        assertEquals(" \ue025 寶藏機率 1.4%", loreParser.translateLoreLine(" \ue025 Treasure Chance 1.4%"));
+        assertEquals(" \ue00c 釣魚速度 10", loreParser.translateLoreLine(" \ue00c Fishing Speed 10"));
+        assertEquals(" \ue053 採礦幸運 120", loreParser.translateLoreLine(" \ue053 Mining Fortune 120"));
+        assertEquals(" ☯ 馴養智慧 1.2", loreParser.translateLoreLine(" ☯ Taming Wisdom 1.2"));
+        assertEquals(" \ue01a 魔法魔尋 23.4", loreParser.translateLoreLine(" \ue01a Magic Find 23.4"));
+        assertEquals("§6 \ue051 可可豆幸運 §f37", loreParser.translateLoreLine("§6 \ue051 Cocoa Beans Fortune §f37"));
+
+        // Non-stat labels must remain untouched
+        assertEquals(" \ue051 Random Unknown Label 42", loreParser.translateLoreLine(" \ue051 Random Unknown Label 42"));
+    }
 }

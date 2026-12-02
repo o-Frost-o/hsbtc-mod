@@ -49,10 +49,10 @@ public class R4SyncAndDeployE2ETest extends BaseE2ETest {
             "D:\\PrismLauncher\\instances\\26.2\\minecraft\\config\\hypixel_skyblock_translation");
     private static final Path PRISM_CONFIG_DICT_DIR = Path.of(
             "C:\\Users\\User\\AppData\\Roaming\\PrismLauncher\\instances\\26.2\\minecraft\\config\\hypixel_skyblock_translation");
-    private static final Path ACTIVE_PRISM_MOD_JAR = Path.of(
-            "D:\\PrismLauncher\\instances\\26.2\\minecraft\\mods\\hypixel_skyblock_translation-1.0.0.jar");
-    private static final Path PRISM_MOD_JAR = Path.of(
-            "C:\\Users\\User\\AppData\\Roaming\\PrismLauncher\\instances\\26.2\\minecraft\\mods\\hypixel_skyblock_translation-1.0.0.jar");
+    private static final Path ACTIVE_PRISM_MODS_DIR = Path.of(
+            "D:\\PrismLauncher\\instances\\26.2\\minecraft\\mods");
+    private static final Path PRISM_MODS_DIR = Path.of(
+            "C:\\Users\\User\\AppData\\Roaming\\PrismLauncher\\instances\\26.2\\minecraft\\mods");
 
     private static final List<String> CORE_DICT_FILES = List.of("tokens.json", "items.json", "dialogues.json");
 
@@ -70,9 +70,12 @@ public class R4SyncAndDeployE2ETest extends BaseE2ETest {
     }
 
     private static Path resolveModJar() {
-        if (Files.exists(ACTIVE_PRISM_MOD_JAR)) return ACTIVE_PRISM_MOD_JAR;
-        if (Files.exists(PRISM_MOD_JAR)) return PRISM_MOD_JAR;
-        return resolveProjectPath("build/libs/hypixel_skyblock_translation-1.0.0.jar");
+        String jarName = resolveActiveModJarName();
+        Path activeJar = ACTIVE_PRISM_MODS_DIR.resolve(jarName);
+        if (Files.exists(activeJar)) return activeJar;
+        Path prismJar = PRISM_MODS_DIR.resolve(jarName);
+        if (Files.exists(prismJar)) return prismJar;
+        return resolveProjectPath("build/libs/" + jarName);
     }
 
     private static List<String> expectedDictionaryFiles(Path bundledDir) {

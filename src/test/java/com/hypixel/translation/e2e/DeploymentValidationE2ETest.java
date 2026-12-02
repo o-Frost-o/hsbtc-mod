@@ -292,13 +292,14 @@ public class DeploymentValidationE2ETest extends BaseE2ETest {
         @Test
         @DisplayName("T2-DEP-03: Deployed Mod JAR Archive Integrity & Fabric Metadata")
         void testDeployedJarArchiveIntegrityAndFabricMetadata() throws IOException {
-            Path targetJar = resolvePrismInstanceDir().resolve("minecraft").resolve("mods").resolve("hypixel_skyblock_translation-1.0.0.jar");
+            String jarName = resolveActiveModJarName();
+            Path targetJar = resolvePrismInstanceDir().resolve("minecraft").resolve("mods").resolve(jarName);
             if (!Files.exists(targetJar)) {
-                targetJar = Path.of(DEFAULT_PRISM_MODS_PATH, "hypixel_skyblock_translation-1.0.0.jar");
+                targetJar = Path.of(DEFAULT_PRISM_MODS_PATH, jarName);
             }
             if (!Files.exists(targetJar)) {
                 // Fallback to build/libs if not yet deployed
-                targetJar = resolveProjectPath("build/libs/hypixel_skyblock_translation-1.0.0.jar");
+                targetJar = resolveProjectPath("build/libs/" + jarName);
             }
 
             assertTrue(Files.exists(targetJar), "Mod JAR must exist either in target mods dir or build/libs");
